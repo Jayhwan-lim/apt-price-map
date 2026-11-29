@@ -1,5 +1,5 @@
 {
-  "started": "2026-11-28T10:55:53+09:00",
+  "started": "2026-11-29T09:32:05+09:00",
   "written": 0,
   "rows": 0,
   "failures": [
@@ -229,5 +229,5 @@
   "result": "complete",
   "calls": 666,
   "remaining": 0,
-  "finished": "2026-11-28T11:27:23+09:00"
+  "finished": "2026-11-29T10:04:17+09:00"
 }
