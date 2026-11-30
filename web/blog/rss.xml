@@ -5,6 +5,364 @@
     <link>https://geuttaeneolma.com/blog/</link>
     <description>그땐 얼마?의 서울·경기 아파트 실거래가 데이터로 단지를 들여다보는 글</description>
     <language>ko</language>
+    <item><title>역세권 값, 노선 따라 2배? 같은 동네선 5% 안팎</title><link>https://geuttaeneolma.com/blog/2026-11-subway-line/</link><guid>https://geuttaeneolma.com/blog/2026-11-subway-line/</guid><pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate><description>서울 역세권 아파트 1,503곳을 가까운 역의 노선별로 나눠 봤다. 8호선과 1호선은 2배 차이였지만, 같은 동·연식·규모로 맞추자 노선 차이는 ±6%, 환승역 프리미엄은 1~5%로 줄었다.</description><content:encoded><![CDATA[<p>지난번 <a href="https://geuttaeneolma.com/blog/2026-11-station-premium/">역세권 프리미엄 글</a>에서 서울은 역 10분을 넘으면 14% 싸진다는 걸 봤다. 그때 감안할 것에 "같은 5분이라도 2호선 환승역과 경전철역은 값이 다를 것"이라고 적어 뒀다. 이번에는 그걸 쟀다. 역에서 가까운 건 같고, <strong>어느 역이냐</strong>만 다른 단지끼리다.</p>
+<p>처음 숫자는 그럴듯했다. 서울에서 역 10분(직선 700m) 안에 있는 단지를 가장 가까운 역의 노선으로 나누면, 8호선 역세권은 전용 3.3㎡당 6,515만 원, 1호선 역세권은 3,155만 원이었다. 2배가 넘는다. 그런데 <strong>같은 동, 비슷한 연식과 규모로 맞추자 노선 사이 차이는 ±6% 안으로 줄었다.</strong> 환승역 앞 단지가 단일 노선역 앞 단지보다 비싼 정도도 1~5%였다. 노선 차이라고 보였던 대부분은 동네 차이였다.</p>
+<h2>어떻게 비교했나</h2>
+<ul>
+<li>대상은 서울 아파트다. 역은 카카오 지도에서 찾은 <strong>가장 가까운 지하철역 하나</strong>, 거리는 직선거리다. 지도와 같은 기준(1분에 70m)으로 700m 안, 즉 ≈10분 안의 단지만 "역세권"으로 넣었다. 앞선 글에서 서울은 5~10분 단지도 5분 이내와 3%밖에 차이가 안 났기 때문이다.</li>
+<li>카카오는 환승역을 노선마다 따로 등록해 둔다(사당역 2호선, 사당역 4호선). 그래서 같은 이름으로 잡힌 노선을 모두 모아 그 역의 노선으로 봤다. 이름만 같고 다른 곳에 있는 역(5호선 양평역과 경의중앙선 양평역 같은 경우)은 그 역을 가리키는 단지들의 위치가 1.5km 넘게 떨어지면 다른 역으로 갈랐다.</li>
+<li>가격은 최근 1년(2025년 11월 28일~2026년 11월 27일 계약분, 11월 30일 아침까지 신고된 것) 실거래에서 직거래·해제 건을 뺐다. 전용 50~100㎡ 거래만 써서 단지마다 <strong>전용 3.3㎡당 가격 중앙값</strong>을 구했고, 이 구간 거래가 5건 이상인 단지만 넣었다. 서울 2,046곳 중 역 700m 안이 1,503곳이다. 이 중 환승역 앞이 308곳, 경전철역만 있는 곳이 60곳이다.</li>
+<li>용적률 500% 넘는 주상복합은 뺐고, 같은 단지가 이름만 달리 두 번 잡힌 경우는 하나로 합쳤다.</li>
+</ul>
+<h2>그냥 나누면 2배 차이</h2>
+<p>가장 가까운 역이 노선 하나뿐인 단지를 노선별로 묶은 숫자다. 환승역은 한 줄로 따로 뒀다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>가장 가까운 역</th>
+<th style="text-align: right;">단지</th>
+<th style="text-align: right;">전용 3.3㎡당 중앙값</th>
+<th style="text-align: right;">강남3구 비중</th>
+<th style="text-align: right;">준공 중앙값</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8호선</td>
+<td style="text-align: right;">53</td>
+<td style="text-align: right;">6,515만</td>
+<td style="text-align: right;">58%</td>
+<td style="text-align: right;">2000</td>
+</tr>
+<tr>
+<td>경의중앙선</td>
+<td style="text-align: right;">39</td>
+<td style="text-align: right;">6,032만</td>
+<td style="text-align: right;">0%</td>
+<td style="text-align: right;">2003</td>
+</tr>
+<tr>
+<td>3호선</td>
+<td style="text-align: right;">87</td>
+<td style="text-align: right;">5,956만</td>
+<td style="text-align: right;">36%</td>
+<td style="text-align: right;">2000</td>
+</tr>
+<tr>
+<td>5호선</td>
+<td style="text-align: right;">223</td>
+<td style="text-align: right;">5,791만</td>
+<td style="text-align: right;">13%</td>
+<td style="text-align: right;">2002</td>
+</tr>
+<tr>
+<td>2호선</td>
+<td style="text-align: right;">128</td>
+<td style="text-align: right;">5,639만</td>
+<td style="text-align: right;">8%</td>
+<td style="text-align: right;">2000</td>
+</tr>
+<tr>
+<td>신림선</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">5,071만</td>
+<td style="text-align: right;">0%</td>
+<td style="text-align: right;">1997</td>
+</tr>
+<tr>
+<td><strong>환승역(노선 2개+)</strong></td>
+<td style="text-align: right;">308</td>
+<td style="text-align: right;">4,997만</td>
+<td style="text-align: right;">15%</td>
+<td style="text-align: right;">1999</td>
+</tr>
+<tr>
+<td>9호선</td>
+<td style="text-align: right;">142</td>
+<td style="text-align: right;">4,948만</td>
+<td style="text-align: right;">16%</td>
+<td style="text-align: right;">1999</td>
+</tr>
+<tr>
+<td>6호선</td>
+<td style="text-align: right;">95</td>
+<td style="text-align: right;">3,972만</td>
+<td style="text-align: right;">0%</td>
+<td style="text-align: right;">2003</td>
+</tr>
+<tr>
+<td>7호선</td>
+<td style="text-align: right;">180</td>
+<td style="text-align: right;">3,692만</td>
+<td style="text-align: right;">5%</td>
+<td style="text-align: right;">2002</td>
+</tr>
+<tr>
+<td>4호선</td>
+<td style="text-align: right;">61</td>
+<td style="text-align: right;">3,390만</td>
+<td style="text-align: right;">2%</td>
+<td style="text-align: right;">2002</td>
+</tr>
+<tr>
+<td>우이신설선</td>
+<td style="text-align: right;">44</td>
+<td style="text-align: right;">3,199만</td>
+<td style="text-align: right;">0%</td>
+<td style="text-align: right;">2005</td>
+</tr>
+<tr>
+<td>1호선</td>
+<td style="text-align: right;">111</td>
+<td style="text-align: right;">3,155만</td>
+<td style="text-align: right;">0%</td>
+<td style="text-align: right;">2000</td>
+</tr>
+</tbody>
+</table></div>
+<p>이 표만 보면 8호선이 서울에서 제일 비싼 노선이다. 하지만 8호선 단일역 단지의 58%가 송파구에 있었다(나머지는 강동구). 3호선도 36%가 강남·서초였다. 반대로 1호선 단일역 단지는 구로·도봉·동대문·금천에 몰려 있었고, 9호선은 142곳 중 84곳이 강서구였다. 노선 이름에 가격이 붙은 게 아니라, 그 노선이 지나가는 동네의 가격이 붙어 있는 셈이다.</p>
+<p>환승역이 중간쯤에 있는 것도 같은 이유다. 서울 환승역 중 주변 단지가 가장 많은 곳은 대림(2·7호선), 망우(경의중앙·경춘), 창동(1·4호선), 노원(4·7호선)이었다. 평당 3천만 원대 동네다.</p>
+<h2>같은 동네로 맞추면 ±6%</h2>
+<p>그래서 동네를 지웠다. 동(법정동), 5년 단위 준공 시기, 세대수 구간(300세대 미만·300~999·1,000+), 역 5분 안/5~10분을 모두 넣은 회귀분석으로 노선의 효과만 뽑았다. 기준은 단지가 가장 많은 7호선이다. 노선이 하나뿐인 동에서는 노선 차이를 잴 수 없으므로, 실제로 숫자를 만드는 건 한 동에 다른 노선 역세권 단지가 섞여 있는 경우다. 그 수를 같이 적었다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>가장 가까운 역</th>
+<th style="text-align: right;">단지</th>
+<th style="text-align: right;">그중 같은 동에 다른 노선이 있는 단지</th>
+<th style="text-align: right;">7호선 대비 (같은 동·연식·규모)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>환승역</td>
+<td style="text-align: right;">308</td>
+<td style="text-align: right;">225</td>
+<td style="text-align: right;"><strong>+4.8%</strong></td>
+</tr>
+<tr>
+<td>4호선</td>
+<td style="text-align: right;">61</td>
+<td style="text-align: right;">57</td>
+<td style="text-align: right;">+4.4%</td>
+</tr>
+<tr>
+<td>8호선</td>
+<td style="text-align: right;">53</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">+3.8%</td>
+</tr>
+<tr>
+<td>3호선</td>
+<td style="text-align: right;">87</td>
+<td style="text-align: right;">33</td>
+<td style="text-align: right;">+2.8%</td>
+</tr>
+<tr>
+<td>5호선</td>
+<td style="text-align: right;">223</td>
+<td style="text-align: right;">124</td>
+<td style="text-align: right;">+1.0%</td>
+</tr>
+<tr>
+<td>2호선</td>
+<td style="text-align: right;">128</td>
+<td style="text-align: right;">113</td>
+<td style="text-align: right;">+0.3%</td>
+</tr>
+<tr>
+<td>7호선 (기준)</td>
+<td style="text-align: right;">180</td>
+<td style="text-align: right;">146</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>1호선</td>
+<td style="text-align: right;">111</td>
+<td style="text-align: right;">86</td>
+<td style="text-align: right;">-2.0%</td>
+</tr>
+<tr>
+<td>6호선</td>
+<td style="text-align: right;">95</td>
+<td style="text-align: right;">67</td>
+<td style="text-align: right;">-2.8%</td>
+</tr>
+<tr>
+<td>경의중앙선</td>
+<td style="text-align: right;">39</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">-5.2%</td>
+</tr>
+<tr>
+<td>9호선</td>
+<td style="text-align: right;">142</td>
+<td style="text-align: right;">88</td>
+<td style="text-align: right;">-5.5%</td>
+</tr>
+<tr>
+<td>우이신설선</td>
+<td style="text-align: right;">44</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">-5.9%</td>
+</tr>
+</tbody>
+</table></div>
+<p>2배였던 차이가 위아래 10%p 안으로 들어왔다. 8호선은 +3.8%, 1호선은 -2.0%다. 그냥 나눴을 때 꼴찌와 1등이 같은 동네 안에서는 6% 차이였다.</p>
+<p>2호선이 7호선과 거의 같게(+0.3%) 나온 게 나는 가장 의외였다. "2호선 라인"은 그 자체로 하나의 브랜드처럼 말해지는데, 같은 동 안에서 2호선 역 앞과 다른 노선 역 앞을 비교하면 값이 거의 같았다. 신도림동에서는 2호선 도림천역 앞이 1호선 구로역 앞보다 비쌌지만, 구로동에서는 1호선 구로역 앞과 2·7호선 대림역 앞이 비슷했다.</p>
+<p>9호선이 -5.5%로 아래쪽인 것도 의외였다. 급행이 서는 노선이라 비쌀 거라고 생각했다. 다만 9호선 단일역 단지 142곳 중 84곳이 강서구다. 같은 동 안에서 비교가 되는 건 주로 마곡·방화·등촌동에서 9호선 역 앞과 5호선 역 앞을 맞댄 경우라, 서울 전체의 9호선 이야기라기보다 강서구 몇 개 동의 이야기에 가깝다. 우이신설선(-5.9%)은 같은 동에 다른 노선이 있는 단지가 16곳뿐이라 거칠게 읽어야 한다.</p>
+<h2>환승역 프리미엄은 1~5%</h2>
+<p>환승역을 따로 떼서 쌍으로도 비교했다. 단일 노선역(경전철 제외) 앞 단지 하나를 <strong>같은 동, 준공 ±5년, 같은 세대수 구간, 같은 거리 구간(5분 안/5~10분)의 환승역 앞 단지들</strong> 중앙값과 맞댔다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>단일 노선역 단지</th>
+<th style="text-align: right;">비교한 단지</th>
+<th style="text-align: right;">동</th>
+<th style="text-align: right;">환승역 대비</th>
+<th style="text-align: right;">환승역보다 싼 비율</th>
+<th style="text-align: right;">중간 50% 범위</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>서울 전체</td>
+<td style="text-align: right;">130</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;"><strong>-1.4%</strong></td>
+<td style="text-align: right;">54%</td>
+<td style="text-align: right;">-12.3% ~ +11.3%</td>
+</tr>
+<tr>
+<td>역 5분 안</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">+4.5%</td>
+<td style="text-align: right;">43%</td>
+<td style="text-align: right;">-14.5% ~ +11.3%</td>
+</tr>
+<tr>
+<td>역 5~10분</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">-2.1%</td>
+<td style="text-align: right;">57%</td>
+<td style="text-align: right;">-11.9% ~ +11.3%</td>
+</tr>
+<tr>
+<td>강남3구</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">-0.5%</td>
+<td style="text-align: right;">54%</td>
+<td style="text-align: right;">-3.6% ~ +9.8%</td>
+</tr>
+<tr>
+<td>경기 (참고)</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">-3.3%</td>
+<td style="text-align: right;">53%</td>
+<td style="text-align: right;">-14.0% ~ +16.5%</td>
+</tr>
+</tbody>
+</table></div>
+<p>단일 노선역 단지의 54%만 환승역 단지보다 쌌다. 거의 동전 던지기다. 중앙값 차이는 1.4%였고, 회귀분석으로 잰 환승역 +4.8%(7호선 대비)를 단일 노선역 전체 평균(-0.6%, 단지 수 가중)과 비교하면 5% 남짓이다. 그래서 환승역 프리미엄은 <strong>1~5%</strong> 정도로 적는다. 역 10분 밖이 14% 싼 것과 비교하면 작다.</p>
+<p>역 5분 안만 보면 오히려 단일 노선역 앞 단지가 4.5% 비쌌다. 30곳뿐이라 방향을 말하긴 어렵지만, 큰 환승역 바로 앞은 상가·유흥가·소음이 같이 오는 경우가 많다는 점을 떠올리게 했다.</p>
+<p>동별로 풀면 방향이 제각각이었다. 비교 쌍이 많은 서울 동 8곳이다. 평당은 전용 3.3㎡당 중앙값이다. 차이 칸은 단지별 비교값의 중앙값이라, 양쪽 평당 중앙값을 그냥 나눈 값과는 조금 다르다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>동</th>
+<th>환승역 쪽 대표 단지</th>
+<th style="text-align: right;">평당</th>
+<th>단일 노선 쪽</th>
+<th style="text-align: right;">평당</th>
+<th style="text-align: right;">차이</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>상계동</td>
+<td><a href="https://geuttaeneolma.com/#k=11350%7C%EC%83%81%EA%B3%84%EB%8F%99%7C720">상계주공6(고층)</a> (노원역)</td>
+<td style="text-align: right;">3,412만</td>
+<td>27곳 (마들·수락산역)</td>
+<td style="text-align: right;">2,921만</td>
+<td style="text-align: right;">-14.0%</td>
+</tr>
+<tr>
+<td>공릉동</td>
+<td><a href="https://geuttaeneolma.com/#k=11350%7C%EA%B3%B5%EB%A6%89%EB%8F%99%7C751">대주파크빌아파트</a> (태릉입구역)</td>
+<td style="text-align: right;">2,815만</td>
+<td>10곳 (공릉·화랑대역)</td>
+<td style="text-align: right;">2,967만</td>
+<td style="text-align: right;">+5.4%</td>
+</tr>
+<tr>
+<td>면목동</td>
+<td><a href="https://geuttaeneolma.com/#k=11260%7C%EB%A9%B4%EB%AA%A9%EB%8F%99%7C1519">신성</a> (중랑역)</td>
+<td style="text-align: right;">2,841만</td>
+<td>10곳 (사가정·용마산역)</td>
+<td style="text-align: right;">3,186만</td>
+<td style="text-align: right;">+8.2%</td>
+</tr>
+<tr>
+<td>구로동</td>
+<td><a href="https://geuttaeneolma.com/#k=11530%7C%EA%B5%AC%EB%A1%9C%EB%8F%99%7C1256">구로현대</a> (대림역)</td>
+<td style="text-align: right;">2,913만</td>
+<td>8곳 (구로·남구로역)</td>
+<td style="text-align: right;">3,233만</td>
+<td style="text-align: right;">+8.9%</td>
+</tr>
+<tr>
+<td>창동</td>
+<td><a href="https://geuttaeneolma.com/#k=11320%7C%EC%B0%BD%EB%8F%99%7C299">상아1차아파트</a> (창동역)</td>
+<td style="text-align: right;">3,450만</td>
+<td>6곳 (녹천·쌍문역)</td>
+<td style="text-align: right;">3,285만</td>
+<td style="text-align: right;">-9.5%</td>
+</tr>
+<tr>
+<td>묵동</td>
+<td><a href="https://geuttaeneolma.com/#k=11260%7C%EB%AC%B5%EB%8F%99%7C378">한국</a> (태릉입구역)</td>
+<td style="text-align: right;">3,024만</td>
+<td>6곳 (먹골·화랑대역)</td>
+<td style="text-align: right;">3,007만</td>
+<td style="text-align: right;">-3.1%</td>
+</tr>
+<tr>
+<td>천호동</td>
+<td><a href="https://geuttaeneolma.com/#k=11740%7C%EC%B2%9C%ED%98%B8%EB%8F%99%7C333-55">천호e-편한세상</a> (천호역)</td>
+<td style="text-align: right;">4,373만</td>
+<td>5곳 (굽은다리·암사역)</td>
+<td style="text-align: right;">2,955만</td>
+<td style="text-align: right;">-32.4%</td>
+</tr>
+<tr>
+<td>신도림동</td>
+<td><a href="https://geuttaeneolma.com/#k=11530%7C%EC%8B%A0%EB%8F%84%EB%A6%BC%EB%8F%99%7C646">대림e-편한세상4</a> (신도림역)</td>
+<td style="text-align: right;">6,213만</td>
+<td>5곳 (구로·도림천역)</td>
+<td style="text-align: right;">5,926만</td>
+<td style="text-align: right;">+11.4%</td>
+</tr>
+</tbody>
+</table></div>
+<p>상계동은 노원역 쪽이 수락산·마들역 쪽보다 14% 비쌌다. 노원역 주변이 상계동의 중심 상권이라는 걸 생각하면 환승역 효과인지 중심지 효과인지 가르기 어렵다. 공릉동·면목동·구로동은 반대로 환승역 쪽이 더 쌌다. 망우·중랑역처럼 환승은 되지만 배차가 긴 경의중앙·경춘선 역은 "환승역"이라는 이름값을 못 받는 것처럼 보였다. 천호동은 5호선 쪽 소형 단지들이 30% 넘게 싸고 8호선 암사역 쪽 한강변 단지는 30% 넘게 비싸서, 중앙값 하나로 말하기 어려운 동네다.</p>
+<h2>경전철역은?</h2>
+<p>경전철역(우이신설선·신림선)만 가까운 서울 단지를 같은 동의 중전철 역세권과 맞댈 수 있는 경우는 9곳뿐이었다. 우이신설선 쪽(길음·돈암동)은 4호선 쪽보다 3~21% 쌌고, 신림선 쪽(신길·신대방동)은 오히려 2·7호선 쪽보다 비싼 곳이 많았다. 신림선 쪽은 비교된 단지가 6곳이고 그중에는 2022년 준공 단지도 있어서, 결론을 낼 숫자는 아니다.</p>
+<p>경기는 15곳이 맞대졌는데, 거의 다 의정부 호원동이었다. 의정부경전철 범골·발곡역 앞 단지가 1호선 회룡·망월사역 앞 단지보다 중앙값 11.6% 쌌고, 80%가 더 쌌다. 한 동네 이야기지만 방향은 뚜렷했다.</p>
+<h2>감안할 것</h2>
+<ol>
+<li><strong>"가장 가까운 역" 하나만 봤다.</strong> 단일 노선역에서 350m인 단지가 다른 노선 역에서 600m일 수도 있다. 이런 단지는 사실상 두 노선을 쓰지만 여기서는 단일 노선역으로 잡힌다. 환승역 프리미엄이 작게 나온 이유 중 하나일 수 있다.</li>
+<li><strong>역 거리는 직선거리 추정이다(≈).</strong> 실제 걸리는 시간은 출입구, 큰길, 언덕에 따라 다르다.</li>
+<li><strong>환승 노선은 카카오 등록 이름을 모아 만든 것이다.</strong> 이름이 같은 역은 같은 역으로 봤다. 2호선 신촌역과 경의중앙선 신촌역처럼 가깝지만 따로 떨어진 역도 하나로 묶였다. 반대로 이름이 다른 환승 통로(예: 지하로 이어진 다른 이름의 역)는 놓쳤을 수 있다.</li>
+<li><strong>노선 효과는 같은 동 안에서만 잡힌다.</strong> 한 동에 한 노선만 지나가면 그 동은 노선 비교에 기여하지 못한다. 3호선(33곳), 경의중앙선(28곳), 우이신설선(16곳)은 실제로 비교에 쓰인 단지가 적다.</li>
+<li><strong>강남·여의도·광화문까지 몇 분인지는 넣지 않았다.</strong> 같은 동 안의 비교라 출퇴근 거리가 크게 다르지는 않지만, 노선이 도심으로 바로 가는지 여부는 동네 가격에 이미 섞여 있다. 이 글은 "그 동네 안에서" 노선이 얼마를 더 얹는지를 본 것이다.</li>
+<li><strong>전용면적 기준 3.3㎡당 가격이다.</strong> 흔히 말하는 공급면적 기준 평당가보다 높게 나온다.</li>
+</ol>
+<p>정리하면 서울에서 역세권 값은 "몇 호선이냐"보다 "어느 동네냐"와 "역에서 몇 분이냐"가 정했다. 노선을 그대로 늘어놓으면 2배 차이가 났지만, 같은 동네 안에서는 노선 사이 차이가 ±6%, 환승역 프리미엄이 1~5%였다. 역 10분 밖이 14% 싼 것보다 작다. 집을 볼 때 "더블 역세권"이라는 말보다 역까지 걸리는 시간을 먼저 확인하는 게 숫자로는 맞았다.</p>
+<p><em>공개된 실거래·건축물대장 자료를 정리한 글이며 투자 권유가 아니다.</em></p>]]></content:encoded></item>
     <item><title>아파트는 몇 월에 사야 쌀까, 350만 건을 달력에 놓았다</title><link>https://geuttaeneolma.com/blog/2026-11-buy-month/</link><guid>https://geuttaeneolma.com/blog/2026-11-buy-month/</guid><pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate><description>서울·경기 20년 실거래 350만 건을 같은 단지·평형의 앞뒤 3개월 거래와 비교해 계약 월별로 모았다. 12월·1월이 가장 쌌고 9~10월이 가장 비쌌지만, 그 차이는 1.4%포인트였다.</description><content:encoded><![CDATA[<p>"겨울에 사야 싸다", "이사철엔 비싸다"는 말을 자주 듣는다. 그럴듯한데 숫자로 본 적은 없었다. 그래서 그땐 얼마?에 쌓인 20년 치 실거래를 계약한 달별로 다시 모아 봤다.</p>
 <p>결론부터 쓰면, <strong>12월과 1월이 가장 쌌고 9~10월이 가장 비쌌다.</strong> 서울은 연도별 중앙값으로 12월 -0.8%, 10월 +0.5%였다. 차이는 1.4%포인트다. 서울 아파트 거래가 중앙값(2025년 11억 원)으로 치면 1,500만 원쯤 된다. 작지 않은 돈이지만, 같은 단지 같은 평형 안에서 거래 한 건이 이웃 거래와 벌어지는 폭(중앙값 3.1%)의 절반도 안 됐다.</p>
 <h2>어떻게 비교했나</h2>
