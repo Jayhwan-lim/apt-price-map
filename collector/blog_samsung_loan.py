@@ -8,6 +8,9 @@ sites, then the most a buyer can borrow under the current rules:
   15억, 4억 up to 25억, 2억 above.
 - Samsung employee: in-house 5억 with a first-priority lien of 110% of the
   loan (5.5억) + a second-lien bank mortgage = min(40% LTV - lien, cap).
+- Samsung Electronics MG credit union "보증보험구입대출": 3억 (2억 above
+  25억), guaranteed by insurance with no lien on the home, so it sits outside
+  the LTV and price caps (it still counts in DSR).
 - unsecured loans: kept at 1억 or less in total, since more than 1억 bars a
   purchase in a regulated area for a year (and is capped at annual income).
 
@@ -100,6 +103,15 @@ def main():
         ih, bk = s
         print(f"{p:>5}: ordinary {o:.2f} | samsung {ih:.1f}+{bk:.2f}={ih + bk:.2f} | diff {ih + bk - o:+.2f}"
               f" | lien120 {sum(samsung(p, lien=1.2)):.2f}")
+
+    print("\n## cash left to pay at each complex median (share of complexes)")
+    print("| 지역 | 8억 only covers | 8억+bank+1억 credit, cash<=3억 | ordinary (bank+1억), cash<=3억 |")
+    for g in ("서울", "용인 기흥구", "화성 동탄", "수원 영통구", "용인 수지구", "성남 분당구"):
+        m = [x[0] for x in meds[g]]
+        base = [p for p in m if p <= 25 and p <= 8.0]
+        full = [p for p in m if p <= 25 and p - (8.0 + samsung(p)[1] + 1.0) <= 3]
+        ordn = [p for p in m if p - (ordinary(p) + 1.0) <= 3]
+        print(f"| {g} | {len(base) / len(m):.0%} | {len(full) / len(m):.0%} | {len(ordn) / len(m):.0%} |")
 
     print("\n## interest per year at 5억: in-house 1.5% vs bank 4.0~4.5%, tax on the 3.1%p benefit")
     gap = 5e8 * 0.031
