@@ -5,6 +5,355 @@
     <link>https://geuttaeneolma.com/blog/</link>
     <description>그땐 얼마?의 서울·경기 아파트 실거래가 데이터로 단지를 들여다보는 글</description>
     <language>ko</language>
+    <item><title>브랜드 아파트 프리미엄, 경기 9%·서울은 거의 0</title><link>https://geuttaeneolma.com/blog/2026-12-brand-premium/</link><guid>https://geuttaeneolma.com/blog/2026-12-brand-premium/</guid><pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate><description>같은 동네, 비슷한 연식의 래미안·자이·힐스테이트 같은 대형 건설사 브랜드 단지와 그 밖의 단지 실거래가를 맞대 봤다. 경기는 9% 비쌌고, 서울은 거의 차이가 없었다.</description><content:encoded><![CDATA[<p>집 이야기를 하다 보면 "그래도 브랜드는 래미안·자이지"라는 말이 꼭 나온다. 같은 동네라도 이름에 대형 건설사 브랜드가 붙으면 값이 다르다는 얘기다. 나도 그렇게 믿고 있었다. 그런데 얼마나 다른지는 숫자로 본 적이 없었다.</p>
+<p>그래서 그땐 얼마? 실거래로 맞대 봤다. 같은 법정동 안에서, 준공 연도가 3년 이내로 비슷하고 둘 다 300세대 이상인 단지끼리만 비교했다. <strong>경기도에서 대형 건설사 브랜드 단지는 그 밖의 단지보다 전용 3.3㎡당 9.3% 비쌌다.</strong> 240곳 중 69%가 옆 단지보다 비쌌다. <strong>서울은 -0.4%로 사실상 차이가 없었다.</strong> 79곳 중 절반만 더 비쌌다.</p>
+<p>솔직히 서울 숫자는 예상 밖이었다. 그래서 조건을 바꿔 가며 여러 번 다시 쟀다. 서울은 조건에 따라 0~8% 사이를 오갔고, 경기는 4~10% 사이에 머물렀다. 어느 쪽으로 재도 "브랜드값"은 생각보다 작았다.</p>
+<h2>어떻게 비교했나</h2>
+<ul>
+<li><strong>브랜드 단지</strong>는 단지 이름에 래미안, 자이, 힐스테이트(디에이치 포함), 푸르지오(써밋 포함, 호반써밋 제외), e편한세상(아크로 포함), 아이파크, 롯데캐슬(르엘 포함), 더샵, SK뷰가 들어간 곳이다. 흔히 "10대 건설사 브랜드"로 묶이는 이름들이다. 나머지는 모두 <strong>그 밖의 단지</strong>로 묶었다. 중견 건설사 브랜드, LH·SH 공공분양, 회사 이름만 붙은 단지가 여기에 들어간다.</li>
+<li>브랜드는 대부분 2000~2006년에 나왔다. 그 전에 지은 단지는 고를 브랜드가 없었으니, <strong>2005~2023년 준공 단지만</strong> 넣었다.</li>
+<li>가격은 최근 1년(2025년 12월 3일~2026년 12월 2일 계약분, 12월 3일까지 신고된 것) 실거래에서 직거래·해제 건을 뺐다. 원룸형과 대형 평형이 섞이지 않게 <strong>전용 50~100㎡ 거래만</strong> 썼고, 이 구간 거래가 5건 이상인 단지만 넣었다.</li>
+<li>단지마다 전용 3.3㎡당 가격 중앙값을 구했다. 브랜드 단지 하나를 <strong>같은 동, 준공 ±3년, 300세대 이상</strong>인 그 밖의 단지들의 중앙값과 비교했다. 그런 단지가 없으면 비교에서 뺐다.</li>
+<li>용적률 500%가 넘는 주상복합과 토지임대부 아파트는 뺐다. 같은 단지가 이름만 달리 두 번 잡힌 경우는 하나로 합쳤다.</li>
+<li>비교에 쓴 거래는 서울 3,801건, 경기 29,786건이다.</li>
+</ul>
+<h2>경기 9%, 서울 0%</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>지역</th>
+<th style="text-align: right;">비교한 브랜드 단지</th>
+<th style="text-align: right;">상대 단지</th>
+<th style="text-align: right;">동</th>
+<th style="text-align: right;">차이 (중앙값)</th>
+<th style="text-align: right;">더 비싼 비율</th>
+<th style="text-align: right;">중간 50% 범위</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>서울</td>
+<td style="text-align: right;">79곳</td>
+<td style="text-align: right;">63곳</td>
+<td style="text-align: right;">35개</td>
+<td style="text-align: right;"><strong>-0.4%</strong></td>
+<td style="text-align: right;">49%</td>
+<td style="text-align: right;">-9.3% ~ +14.2%</td>
+</tr>
+<tr>
+<td>경기</td>
+<td style="text-align: right;">240곳</td>
+<td style="text-align: right;">404곳</td>
+<td style="text-align: right;">111개</td>
+<td style="text-align: right;"><strong>+9.3%</strong></td>
+<td style="text-align: right;">69%</td>
+<td style="text-align: right;">-1.8% ~ +21.7%</td>
+</tr>
+</tbody>
+</table></div>
+<p>경기 84㎡ 그 밖의 단지가 6억이라면, 같은 동네 비슷한 연식의 브랜드 단지 84㎡는 6억 5,600만 원 안팎이라는 뜻이다.</p>
+<p>서울은 중앙값만 0일 뿐, 단지마다 차이가 컸다. 가운데 절반이 -9%에서 +14% 사이에 퍼져 있었다. 브랜드가 붙었다고 일정하게 비싸지는 게 아니라, 단지마다 입지에 따라 위로도 아래로도 갈렸다는 얘기다.</p>
+<h2>조건을 바꿔 다시 쟀다</h2>
+<p>가장 먼저 걸린 건 단지 크기였다. 지난번 <a href="/blog/2026-11-big-vs-small/">대단지 vs 나홀로 글</a>에서 세대수가 클수록 비싸다는 걸 봤다. 브랜드 단지는 세대수 중앙값이 서울 844세대로, 상대 단지(545세대)보다 컸다. 경기도 810세대 대 706세대였다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>비교 조건</th>
+<th style="text-align: right;">서울 (쌍)</th>
+<th style="text-align: right;">경기 (쌍)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>기본 (같은 동, ±3년, 300세대+)</td>
+<td style="text-align: right;">-0.4% (79)</td>
+<td style="text-align: right;">+9.3% (240)</td>
+</tr>
+<tr>
+<td>+ 세대수 구간도 같게 (300~999 / 1,000+)</td>
+<td style="text-align: right;">+1.0% (64)</td>
+<td style="text-align: right;">+5.6% (187)</td>
+</tr>
+<tr>
+<td>+ 역까지 걸리는 시간 구간도 같게</td>
+<td style="text-align: right;">+8.1% (37)</td>
+<td style="text-align: right;">+7.6% (142)</td>
+</tr>
+<tr>
+<td>+ 세대수·역 거리 둘 다 같게</td>
+<td style="text-align: right;">+8.6% (26)</td>
+<td style="text-align: right;">+4.0% (99)</td>
+</tr>
+<tr>
+<td>연식 ±5년으로 넓히면</td>
+<td style="text-align: right;">+1.5% (94)</td>
+<td style="text-align: right;">+8.3% (269)</td>
+</tr>
+</tbody>
+</table></div>
+<p>경기는 어떻게 재도 4~9% 사이였다. 세대수를 맞추면 9%가 6%로 줄었다. 브랜드값 일부는 "브랜드 단지가 더 크다"는 데서 온 셈이다.</p>
+<p>서울은 역 거리를 맞추면 8% 안팎으로 올라갔다. 다만 남는 쌍이 26~37개라 이 숫자에 큰 무게를 두기는 어렵다. 역 10분 안 비율은 서울 브랜드 단지 53%, 상대 단지 56%로 비슷했다. 경기는 브랜드 단지 30%, 상대 21%로 브랜드 쪽이 역에 더 가까웠다. 경기 브랜드값의 일부는 입지값이기도 하다.</p>
+<p>그래서 이 표를 이렇게 읽었다. <strong>같은 동네, 같은 크기라면 브랜드값은 경기 5% 안팎, 서울 0~8%였다.</strong> "브랜드 하나로 1~2억 차이 난다"는 느낌보다는 훨씬 작다.</p>
+<h2>상대가 누구냐에 따라</h2>
+<p>그 밖의 단지를 셋으로 나눠 봤다. 중견 브랜드는 호반·중흥·우미·한양수자인·코오롱하늘채·한화꿈에그린·금호어울림·두산위브 같은 이름이고, 공공은 휴먼시아·LH·SH 이름이 붙은 곳이다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>상대편</th>
+<th style="text-align: right;">서울 (쌍)</th>
+<th style="text-align: right;">경기 (쌍)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>중견 브랜드</td>
+<td style="text-align: right;">-0.4% (53)</td>
+<td style="text-align: right;">+8.1% (199)</td>
+</tr>
+<tr>
+<td>LH·SH 공공</td>
+<td style="text-align: right;">- (3)</td>
+<td style="text-align: right;">-1.7% (11)</td>
+</tr>
+<tr>
+<td>그 밖의 이름</td>
+<td style="text-align: right;">+7.7% (30)</td>
+<td style="text-align: right;">+8.8% (139)</td>
+</tr>
+</tbody>
+</table></div>
+<p>서울에서 브랜드 단지는 중견 브랜드 단지와 값이 같았다. 경기는 중견 브랜드보다도 8% 비쌌다. 공공분양과는 경기에서도 차이가 없었는데, 11쌍뿐이라 참고만 했다.</p>
+<h2>브랜드별로는</h2>
+<p>서울과 경기를 합쳐 브랜드별 차이를 봤다. 쌍이 20개 남짓인 브랜드가 많아서 순위보다는 대략의 모양만 봐야 한다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>브랜드</th>
+<th style="text-align: right;">서울·경기 차이 (쌍)</th>
+<th style="text-align: right;">더 비싼 비율</th>
+<th style="text-align: right;">서울만 (쌍)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>아이파크</td>
+<td style="text-align: right;">+13.8% (28)</td>
+<td style="text-align: right;">79%</td>
+<td style="text-align: right;">- (6)</td>
+</tr>
+<tr>
+<td>자이</td>
+<td style="text-align: right;">+12.9% (46)</td>
+<td style="text-align: right;">76%</td>
+<td style="text-align: right;">- (6)</td>
+</tr>
+<tr>
+<td>힐스테이트</td>
+<td style="text-align: right;">+10.7% (50)</td>
+<td style="text-align: right;">68%</td>
+<td style="text-align: right;">+4.4% (17)</td>
+</tr>
+<tr>
+<td>e편한세상</td>
+<td style="text-align: right;">+5.6% (52)</td>
+<td style="text-align: right;">67%</td>
+<td style="text-align: right;">- (6)</td>
+</tr>
+<tr>
+<td>푸르지오</td>
+<td style="text-align: right;">+5.4% (69)</td>
+<td style="text-align: right;">61%</td>
+<td style="text-align: right;">-8.9% (13)</td>
+</tr>
+<tr>
+<td>더샵</td>
+<td style="text-align: right;">+3.0% (23)</td>
+<td style="text-align: right;">52%</td>
+<td style="text-align: right;">- (5)</td>
+</tr>
+<tr>
+<td>래미안</td>
+<td style="text-align: right;">+0.7% (24)</td>
+<td style="text-align: right;">50%</td>
+<td style="text-align: right;">-4.2% (13)</td>
+</tr>
+<tr>
+<td>롯데캐슬</td>
+<td style="text-align: right;">-0.0% (29)</td>
+<td style="text-align: right;">45%</td>
+<td style="text-align: right;">-1.3% (13)</td>
+</tr>
+</tbody>
+</table></div>
+<p>의외였던 건 래미안이었다. "브랜드 1위"로 자주 꼽히지만, 같은 동네 같은 연식 단지와 비교하면 차이가 거의 없었다. 비교에 들어간 서울 래미안 13곳 중 8곳은 2007~2011년에 입주한 길음·미아·답십리·은평 같은 강북 뉴타운·재개발 단지였다. 반포·대치 래미안은 같은 동에 비교할 그 밖의 단지가 없어 대부분 빠졌다. 들어간 <a href="https://geuttaeneolma.com/#k=11650%7C%EB%B0%98%ED%8F%AC%EB%8F%99%7C18-1">래미안퍼스티지</a>는 14% 비쌌다. 경기 래미안 11곳은 수원 인계동·광명 철산동처럼 30~50% 비싼 곳과 용인 동천동처럼 차이가 없는 곳으로 갈렸다. 이 표는 "브랜드의 평판"이 아니라 "비교 가능한 동네에서 브랜드가 얹는 값"이다.</p>
+<h2>전세로 봐도 비슷했다</h2>
+<p>대단지 글에서는 매매 차이의 절반이 전세에서는 사라졌다. 그 절반은 사는 값이 아니라 기대의 값이었다. 브랜드도 그런지 궁금해서 같은 쌍을 전세 보증금으로 맞대 봤다. 최근 1년 전세 계약이 3건 이상인 50~100㎡ 평형의 보증금 중앙값을 전용 3.3㎡당으로 바꿔 비교했다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>지역</th>
+<th style="text-align: right;">쌍</th>
+<th style="text-align: right;">매매 차이</th>
+<th style="text-align: right;">전세 차이</th>
+<th style="text-align: right;">브랜드 전세가율</th>
+<th style="text-align: right;">상대 전세가율</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>서울</td>
+<td style="text-align: right;">79</td>
+<td style="text-align: right;">-0.4%</td>
+<td style="text-align: right;">+3.1%</td>
+<td style="text-align: right;">52%</td>
+<td style="text-align: right;">53%</td>
+</tr>
+<tr>
+<td>경기</td>
+<td style="text-align: right;">240</td>
+<td style="text-align: right;">+9.3%</td>
+<td style="text-align: right;">+6.3%</td>
+<td style="text-align: right;">64%</td>
+<td style="text-align: right;">66%</td>
+</tr>
+</tbody>
+</table></div>
+<p>경기 브랜드 단지는 전세도 6% 비쌌다. 매매 차이 9% 중 3분의 2쯤은 실제로 살면서 치르는 값이라는 뜻이다. 조경, 커뮤니티, 마감처럼 사는 사람이 매일 느끼는 차이가 전세에도 붙는다고 읽었다. 서울은 매매도 전세도 차이가 작았다.</p>
+<h2>2019년에도 같았다</h2>
+<p>같은 쌍을 2019년에도 비교할 수 있는 경우만 골라 그때 가격과 맞대 봤다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>지역</th>
+<th style="text-align: right;">쌍</th>
+<th style="text-align: right;">2019년 차이</th>
+<th style="text-align: right;">최근 1년 차이</th>
+<th style="text-align: right;">브랜드 상승률</th>
+<th style="text-align: right;">상대 상승률</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>서울</td>
+<td style="text-align: right;">52</td>
+<td style="text-align: right;">+2.7%</td>
+<td style="text-align: right;">-0.8%</td>
+<td style="text-align: right;">+56.3%</td>
+<td style="text-align: right;">+60.2%</td>
+</tr>
+<tr>
+<td>경기</td>
+<td style="text-align: right;">159</td>
+<td style="text-align: right;">+10.3%</td>
+<td style="text-align: right;">+9.2%</td>
+<td style="text-align: right;">+45.0%</td>
+<td style="text-align: right;">+46.2%</td>
+</tr>
+</tbody>
+</table></div>
+<p>경기는 7년 전에도 10% 비쌌고 지금도 9% 비싸다. 브랜드 단지가 더 오른 것도, 덜 오른 것도 아니었다. 서울도 차이가 거의 그대로였다. 대단지 프리미엄이 7년 새 벌어진 것과는 다른 모양이다. 브랜드값은 처음 붙은 만큼 따라가는, 꽤 고정된 값으로 보였다.</p>
+<h2>서울은 단지마다 갈렸다</h2>
+<p>서울에서 차이가 가장 컸던 쌍과 가장 작았던 쌍이다. 가격은 전용 3.3㎡당이다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>브랜드 단지</th>
+<th>구·동</th>
+<th style="text-align: right;">준공·세대</th>
+<th style="text-align: right;">평당</th>
+<th>비교 단지 (준공·세대)</th>
+<th style="text-align: right;">비교 평당</th>
+<th style="text-align: right;">차이</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11350%7C%EC%9B%94%EA%B3%84%EB%8F%99%7C951">월계센트럴아이파크</a></td>
+<td>노원구 월계동</td>
+<td style="text-align: right;">2020·859</td>
+<td style="text-align: right;">4,668만</td>
+<td><a href="https://geuttaeneolma.com/#k=11350%7C%EC%9B%94%EA%B3%84%EB%8F%99%7C950">녹천역두산위브아파트</a> (2017·326)</td>
+<td style="text-align: right;">2,952만</td>
+<td style="text-align: right;">+58.1%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11410%7C%ED%99%8D%EC%9D%80%EB%8F%99%7C469">e편한세상서대문</a></td>
+<td>서대문구 홍은동</td>
+<td style="text-align: right;">2023·481</td>
+<td style="text-align: right;">6,547만</td>
+<td><a href="https://geuttaeneolma.com/#k=11410%7C%ED%99%8D%EC%9D%80%EB%8F%99%7C467">북한산두산위브</a> (2020·497)</td>
+<td style="text-align: right;">4,163만</td>
+<td style="text-align: right;">+57.3%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11530%7C%EA%B3%A0%EC%B2%99%EB%8F%99%7C339">고척파크푸르지오</a></td>
+<td>구로구 고척동</td>
+<td style="text-align: right;">2009·662</td>
+<td style="text-align: right;">5,465만</td>
+<td><a href="https://geuttaeneolma.com/#k=11530%7C%EA%B3%A0%EC%B2%99%EB%8F%99%7C340">고척LIG리가1차</a> 외 1곳 (2009·421)</td>
+<td style="text-align: right;">3,502만</td>
+<td style="text-align: right;">+56.1%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11380%7C%EC%9D%91%EC%95%94%EB%8F%99%7C769">녹번역e편한세상캐슬</a></td>
+<td>은평구 응암동</td>
+<td style="text-align: right;">2021·2,569</td>
+<td style="text-align: right;">6,835만</td>
+<td><a href="https://geuttaeneolma.com/#k=11380%7C%EC%9D%91%EC%95%94%EB%8F%99%7C768">백련산해모로</a> (2020·760)</td>
+<td style="text-align: right;">4,585만</td>
+<td style="text-align: right;">+49.1%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11380%7C%EC%9D%91%EC%95%94%EB%8F%99%7C771">e편한세상백련산</a></td>
+<td>은평구 응암동</td>
+<td style="text-align: right;">2022·358</td>
+<td style="text-align: right;">3,745만</td>
+<td>백련산해모로 (2020·760)</td>
+<td style="text-align: right;">4,585만</td>
+<td style="text-align: right;">-18.3%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11380%7C%EC%A7%84%EA%B4%80%EB%8F%99%7C92">은평뉴타운 제각말 푸르지오(5-4단지)</a></td>
+<td>은평구 진관동</td>
+<td style="text-align: right;">2010·412</td>
+<td style="text-align: right;">3,427만</td>
+<td><a href="https://geuttaeneolma.com/#k=11380%7C%EC%A7%84%EA%B4%80%EB%8F%99%7C107">마고정3단지센트레빌</a> 외 4곳 (2009·659)</td>
+<td style="text-align: right;">4,183만</td>
+<td style="text-align: right;">-18.1%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11710%7C%EC%9E%A5%EC%A7%80%EB%8F%99%7C895">송파와이즈더샵</a></td>
+<td>송파구 장지동</td>
+<td style="text-align: right;">2016·390</td>
+<td style="text-align: right;">7,486만</td>
+<td><a href="https://geuttaeneolma.com/#k=11710%7C%EC%9E%A5%EC%A7%80%EB%8F%99%7C901">위례24단지(꿈에그린)</a> 외 1곳 (2013·1,810)</td>
+<td style="text-align: right;">9,775만</td>
+<td style="text-align: right;">-23.4%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11230%7C%EB%8B%B5%EC%8B%AD%EB%A6%AC%EB%8F%99%7C1000">래미안엘파인아파트</a></td>
+<td>동대문구 답십리동</td>
+<td style="text-align: right;">2011·472</td>
+<td style="text-align: right;">4,011만</td>
+<td><a href="https://geuttaeneolma.com/#k=11230%7C%EB%8B%B5%EC%8B%AD%EB%A6%AC%EB%8F%99%7C1002">청계한신휴플러스</a> (2010·725)</td>
+<td style="text-align: right;">6,705만</td>
+<td style="text-align: right;">-40.2%</td>
+</tr>
+</tbody>
+</table></div>
+<p>응암동이 이 이야기를 가장 잘 보여 줬다. 같은 e편한세상인데, 2,569세대에 역 5분 안인 녹번역e편한세상캐슬은 옆 <a href="https://geuttaeneolma.com/#k=11380%7C%EC%9D%91%EC%95%94%EB%8F%99%7C768">백련산해모로</a>보다 49% 비쌌다. 358세대인 e편한세상백련산은 같은 해모로보다 18% 쌌다. 브랜드는 같고, 크기와 자리가 달랐다.</p>
+<p>위가 크게 벌어진 쌍들은 대부분 브랜드 단지가 더 새롭고 크거나 역에 더 가까웠다. 아래쪽 은평뉴타운(진관동)은 브랜드 단지와 상대 단지 모두 SH가 분양하고 건설사가 지은 곳이라 브랜드 차이가 원래 작은 동네다. 서울 동 가운데 비교한 브랜드 단지가 가장 많은 곳(10곳)이 진관동이었고, 여기서는 브랜드 단지가 13% 쌌다.</p>
+<h2>감안할 것</h2>
+<ol>
+<li><strong>이름으로 브랜드를 갈랐다.</strong> 시공사 자료가 아니라 단지 이름에 브랜드가 들어갔는지로 나눴다. 브랜드 이름 없이 대형 건설사가 지은 단지, 여러 회사가 함께 지었는데 한 브랜드만 붙은 단지는 잘못 분류됐을 수 있다.</li>
+<li><strong>비교할 짝이 있는 동만 들어갔다.</strong> 반포·잠실·대치처럼 브랜드 신축이 동을 다 채운 곳은 같은 동에 비교할 단지가 없어 빠졌다. 서울 79쌍은 주로 강북·서남권 뉴타운과 재개발 지역이다. 서울 전체의 브랜드값이라고 하기는 어렵다.</li>
+<li><strong>같은 동이라도 입지는 다르다.</strong> 연식, 세대수, 역까지 걸리는 시간 구간까지는 맞춰 봤지만 학군, 언덕, 큰길, 조망 같은 차이는 다 걸러지지 않았다.</li>
+<li><strong>전용면적 기준 3.3㎡당 가격이다.</strong> 흔히 말하는 공급면적 "평당가"보다 높게 나온다.</li>
+<li><strong>서울 숫자는 흔들린다.</strong> 기본 조건에서는 0%지만, 역 거리를 맞추면 8%까지 올라갔다. 쌍이 수십 개 수준이라 한두 단지에 따라 달라질 수 있다. "서울은 브랜드값이 없다"보다 "서울은 브랜드보다 자리와 크기가 훨씬 크게 갈랐다"로 읽는 게 맞다고 본다.</li>
+</ol>
+<p>계산을 끝내고 나니 "브랜드라서 비싸다"는 말의 상당 부분은 "브랜드 단지가 대체로 더 크고, 더 새롭고, 더 좋은 자리에 있어서 비싸다"였다. 그걸 다 맞추고 나면 경기에서 5~9%, 서울에서는 0에 가까운 값이 남았다. 같은 동네에서 브랜드 단지와 중견 단지를 놓고 고민 중이라면, 이름보다 세대수와 역까지 걸리는 시간을 먼저 비교해 보는 게 낫겠다.</p>
+<p>각 단지 이름을 누르면 <a href="https://geuttaeneolma.com/">그땐 얼마? 지도</a>에서 평형별 실거래 추이를 바로 볼 수 있다.</p>
+<p><em>공개된 실거래·건축물대장 자료를 정리한 글이며 투자 권유가 아니다.</em></p>]]></content:encoded></item>
     <item><title>아파트는 몇 월에 사야 쌀까, 350만 건을 달력에 놓았다</title><link>https://geuttaeneolma.com/blog/2026-11-buy-month/</link><guid>https://geuttaeneolma.com/blog/2026-11-buy-month/</guid><pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate><description>서울·경기 20년 실거래 350만 건을 같은 단지·평형의 앞뒤 3개월 거래와 비교해 계약 월별로 모았다. 12월·1월이 가장 쌌고 9~10월이 가장 비쌌지만, 그 차이는 1.4%포인트였다.</description><content:encoded><![CDATA[<p>"겨울에 사야 싸다", "이사철엔 비싸다"는 말을 자주 듣는다. 그럴듯한데 숫자로 본 적은 없었다. 그래서 그땐 얼마?에 쌓인 20년 치 실거래를 계약한 달별로 다시 모아 봤다.</p>
 <p>결론부터 쓰면, <strong>12월과 1월이 가장 쌌고 9~10월이 가장 비쌌다.</strong> 서울은 연도별 중앙값으로 12월 -0.8%, 10월 +0.5%였다. 차이는 1.4%포인트다. 서울 아파트 거래가 중앙값(2025년 11억 원)으로 치면 1,500만 원쯤 된다. 작지 않은 돈이지만, 같은 단지 같은 평형 안에서 거래 한 건이 이웃 거래와 벌어지는 폭(중앙값 3.1%)의 절반도 안 됐다.</p>
 <h2>어떻게 비교했나</h2>
