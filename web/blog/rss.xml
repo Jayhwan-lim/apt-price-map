@@ -5,6 +5,377 @@
     <link>https://geuttaeneolma.com/blog/</link>
     <description>그땐 얼마?의 서울·경기 아파트 실거래가 데이터로 단지를 들여다보는 글</description>
     <language>ko</language>
+    <item><title>신고가 거래는 더 자주 취소될까, 126만 건을 봤다</title><link>https://geuttaeneolma.com/blog/2026-12-cancelled-high/</link><guid>https://geuttaeneolma.com/blog/2026-12-cancelled-high/</guid><pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate><description>2020년 이후 수도권 아파트 중개 거래 126만 건에서 해제 표시를 다시 신고한 건과 실제로 깨진 거래로 나누고, 신고가 거래와 나머지 거래의 해제율을 비교했다. 해제 표시의 90%는 같은 거래의 재신고였다.</description><content:encoded><![CDATA[<p>실거래가에서 단지를 찾아보면 가끔 숫자 옆에 "해제"가 붙어 있다. 계약이 신고된 뒤 취소됐다는 뜻이다. 그리고 그 해제 건이 하필 신고가이면 "집값 띄우기 아니냐"는 말이 따라 붙는다. 높은 값에 계약을 신고해서 호가를 끌어올리고, 나중에 슬쩍 취소한다는 이야기다.</p>
+<p>나도 늘 궁금했다. 신고가 거래는 정말 다른 거래보다 더 자주 취소될까. 그래서 2020년부터 올해 11월까지 서울·경기 아파트 중개 거래를 전부 놓고, 신고가였던 거래와 아니었던 거래의 해제율을 맞대 봤다.</p>
+<p>결론부터 쓰면 이렇다. <strong>해제 표시가 붙은 거래의 대부분은 깨진 거래가 아니었다.</strong> 2025년 계약분 해제 표시 16,013건 중 <strong>92%는 같은 거래를 다시 신고한 흔적</strong>이었다. 실제로 깨진 것으로 볼 만한 거래만 남기면, 2020~2025년 <strong>신고가 거래의 해제율은 1.2%, 나머지 거래도 1.2%</strong>로 같았다. 다만 집값이 떨어지던 2023년에는 신고가 쪽이 <strong>2배</strong>였다.</p>
+<h2>어떻게 셌나</h2>
+<ul>
+<li>국토교통부 실거래 자료의 해제 여부는 2020년 계약분부터 쓸 수 있다. 서울·경기 아파트, 2020년 1월~2026년 11월 계약분을 봤다. 직거래는 뺐다.</li>
+<li>해제 표시가 붙은 거래는 세 갈래로 나눴다.</li>
+<li><strong>같은 날 재신고</strong>: 같은 단지, 같은 계약일, 같은 층, 같은 면적의 해제되지 않은 거래가 따로 있다. 동 번호를 넣거나 금액을 고쳐 다시 신고한 경우로 봤다.</li>
+<li><strong>90일 안 같은 층·같은 값</strong>: 같은 날 짝은 없지만, 앞뒤 90일 안에 같은 층·같은 면적·같은 금액의 거래가 있다. 계약일을 고쳐 다시 신고했을 가능성이 크다.</li>
+<li><strong>나머지</strong>: 위 둘에 해당하지 않는 해제. 이것만 "깨진 거래"로 셌다.</li>
+<li>신고가는 계약 당시 같은 단지, 전용면적 ±2㎡ 안에서 그때까지의 해제되지 않은 중개 거래 최고가보다 비싼 거래다. 앞선 거래가 3건 미만이면 판단하지 않았다. 이렇게 잡은 비교 대상이 <strong>126만 2천 건</strong>, 그중 2020~2025년 신고가가 <strong>16만 7,430건</strong>이었다.</li>
+</ul>
+<h2>해제 표시 10건 중 9건은 같은 거래였다</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>계약 연도</th>
+<th style="text-align: right;">중개 거래</th>
+<th style="text-align: right;">해제 표시</th>
+<th style="text-align: right;">같은 날 재신고</th>
+<th style="text-align: right;">90일 안 같은 층·같은 값</th>
+<th style="text-align: right;">나머지(깨진 거래)</th>
+<th style="text-align: right;">거래 대비</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2020</td>
+<td style="text-align: right;">341,827</td>
+<td style="text-align: right;">14,926 (4.4%)</td>
+<td style="text-align: right;">47.9%</td>
+<td style="text-align: right;">20.3%</td>
+<td style="text-align: right;">4,748 (31.8%)</td>
+<td style="text-align: right;">1.4%</td>
+</tr>
+<tr>
+<td>2021</td>
+<td style="text-align: right;">196,659</td>
+<td style="text-align: right;">8,911 (4.5%)</td>
+<td style="text-align: right;">40.9%</td>
+<td style="text-align: right;">21.4%</td>
+<td style="text-align: right;">3,351 (37.6%)</td>
+<td style="text-align: right;">1.7%</td>
+</tr>
+<tr>
+<td>2022</td>
+<td style="text-align: right;">55,138</td>
+<td style="text-align: right;">3,059 (5.5%)</td>
+<td style="text-align: right;">37.2%</td>
+<td style="text-align: right;">22.4%</td>
+<td style="text-align: right;">1,235 (40.4%)</td>
+<td style="text-align: right;">2.2%</td>
+</tr>
+<tr>
+<td>2023</td>
+<td style="text-align: right;">129,986</td>
+<td style="text-align: right;">5,423 (4.2%)</td>
+<td style="text-align: right;">53.3%</td>
+<td style="text-align: right;">25.1%</td>
+<td style="text-align: right;">1,169 (21.6%)</td>
+<td style="text-align: right;">0.9%</td>
+</tr>
+<tr>
+<td>2024</td>
+<td style="text-align: right;">175,069</td>
+<td style="text-align: right;">9,009 (5.1%)</td>
+<td style="text-align: right;">67.4%</td>
+<td style="text-align: right;">18.7%</td>
+<td style="text-align: right;">1,250 (13.9%)</td>
+<td style="text-align: right;">0.7%</td>
+</tr>
+<tr>
+<td>2025</td>
+<td style="text-align: right;">224,086</td>
+<td style="text-align: right;">16,013 (7.1%)</td>
+<td style="text-align: right;">76.1%</td>
+<td style="text-align: right;">15.7%</td>
+<td style="text-align: right;">1,311 (8.2%)</td>
+<td style="text-align: right;">0.6%</td>
+</tr>
+<tr>
+<td>2026</td>
+<td style="text-align: right;">207,705</td>
+<td style="text-align: right;">7,266 (3.5%)</td>
+<td style="text-align: right;">71.0%</td>
+<td style="text-align: right;">16.5%</td>
+<td style="text-align: right;">907 (12.5%)</td>
+<td style="text-align: right;">0.4%</td>
+</tr>
+</tbody>
+</table></div>
+<p>해제 표시만 세면 2025년은 중개 거래의 7.1%로 최근 6년 중 가장 높다. 그런데 그 76.1%는 같은 날·같은 층 거래가 다시 신고돼 있었고, 15.7%는 90일 안에 같은 층·같은 값으로 다시 나타났다. 둘을 합치면 91.8%다.</p>
+<p>이 숫자는 정부 발표와 거의 같았다. 국토부는 2025년 9월, 그해 상반기 서울 아파트 해제 4,240건 중 3,902건(92%)이 같은 당사자가 같은 가격으로 다시 신고한 거래였다고 밝혔다. 방법은 달랐는데 비율이 맞아서 조금 안심이 됐다.</p>
+<p>남은 "깨진 거래"는 2025년 1,311건, 중개 거래의 0.6%다. 해제 표시 비율은 올라갔는데 실제로 깨진 비율은 2022년 2.2%에서 꾸준히 내려왔다. 해제 표시가 늘어난 건 거래가 더 많이 깨져서가 아니라, 신고를 고쳐 다시 내는 일이 많아져서였다.</p>
+<h2>신고가라고 더 깨지진 않았다</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>계약 연도</th>
+<th style="text-align: right;">신고가 거래</th>
+<th style="text-align: right;">신고가 해제율</th>
+<th style="text-align: right;">그 외 거래</th>
+<th style="text-align: right;">그 외 해제율</th>
+<th style="text-align: right;">배수</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2020</td>
+<td style="text-align: right;">69,346</td>
+<td style="text-align: right;">1.0%</td>
+<td style="text-align: right;">257,502</td>
+<td style="text-align: right;">1.4%</td>
+<td style="text-align: right;">0.7배</td>
+</tr>
+<tr>
+<td>2021</td>
+<td style="text-align: right;">62,558</td>
+<td style="text-align: right;">1.3%</td>
+<td style="text-align: right;">125,241</td>
+<td style="text-align: right;">1.9%</td>
+<td style="text-align: right;">0.7배</td>
+</tr>
+<tr>
+<td>2022</td>
+<td style="text-align: right;">7,715</td>
+<td style="text-align: right;">2.7%</td>
+<td style="text-align: right;">44,320</td>
+<td style="text-align: right;">2.2%</td>
+<td style="text-align: right;">1.2배</td>
+</tr>
+<tr>
+<td>2023</td>
+<td style="text-align: right;">3,623</td>
+<td style="text-align: right;">1.8%</td>
+<td style="text-align: right;">119,984</td>
+<td style="text-align: right;">0.9%</td>
+<td style="text-align: right;">2.0배</td>
+</tr>
+<tr>
+<td>2024</td>
+<td style="text-align: right;">6,596</td>
+<td style="text-align: right;">1.2%</td>
+<td style="text-align: right;">158,728</td>
+<td style="text-align: right;">0.7%</td>
+<td style="text-align: right;">1.7배</td>
+</tr>
+<tr>
+<td>2025</td>
+<td style="text-align: right;">17,592</td>
+<td style="text-align: right;">0.6%</td>
+<td style="text-align: right;">189,668</td>
+<td style="text-align: right;">0.6%</td>
+<td style="text-align: right;">0.9배</td>
+</tr>
+</tbody>
+</table></div>
+<p>6년을 합치면 신고가 거래 16만 7,430건 중 1,965건(1.2%)이 깨졌다. 나머지 거래도 1.2%였다. 깨진 거래 중 신고가 비중도 15.9%로, 전체 거래 중 신고가 비중(15.8%)과 같았다. 평균적으로는 "신고가라서 더 취소된다"는 말이 맞지 않았다.</p>
+<p>해마다 보면 모양이 달랐다. 집값이 오르던 2020~2021년에는 오히려 신고가 거래가 덜 깨졌다(0.7배). 신고가가 너무 흔해서 특별한 거래가 아니었던 때다. 반대로 집값이 꺾인 2022~2024년에는 신고가 쪽이 1.2~2.0배 더 깨졌다. 2023년이 가장 컸다. 신고가 자체가 드물던 해(3,623건)인데, 그중 1.8%가 깨졌다.</p>
+<p>하락기에 신고가가 더 깨진 이유는 이 데이터로는 가릴 수 없다. 매수자가 마음을 바꿨을 수도 있고, 일부러 띄운 거래가 섞였을 수도 있다. 시기가 그랬다는 것까지만 적어 둔다.</p>
+<p>서울과 경기로 나눠도 차이는 작았다. 2020~2025년 서울 신고가 0.9% vs 그 외 0.7%, 경기 1.4% vs 1.3%였다. 가격대로 나누면 6억~15억 구간에서 신고가 쪽이 1.0~1.1%, 그 외가 0.7~0.8%로 조금 벌어졌다.</p>
+<h2>많이 뛴 신고가는 조금 더 깨졌다</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>직전 최고가보다</th>
+<th style="text-align: right;">신고가 거래</th>
+<th style="text-align: right;">해제율</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3% 미만</td>
+<td style="text-align: right;">65,706</td>
+<td style="text-align: right;">1.0%</td>
+</tr>
+<tr>
+<td>3~10%</td>
+<td style="text-align: right;">65,306</td>
+<td style="text-align: right;">1.2%</td>
+</tr>
+<tr>
+<td>10~20%</td>
+<td style="text-align: right;">22,322</td>
+<td style="text-align: right;">1.4%</td>
+</tr>
+<tr>
+<td>20~40%</td>
+<td style="text-align: right;">9,959</td>
+<td style="text-align: right;">1.3%</td>
+</tr>
+<tr>
+<td>40% 넘게</td>
+<td style="text-align: right;">4,137</td>
+<td style="text-align: right;">1.7%</td>
+</tr>
+</tbody>
+</table></div>
+<p>직전 최고가를 살짝 넘긴 신고가는 1.0%가 깨졌고, 40% 넘게 뛴 신고가는 1.7%가 깨졌다. 방향은 의심하는 쪽과 같다. 다만 1.7%라는 건 여전히 60건 중 1건꼴이다. 크게 뛴 신고가도 대부분은 그대로 남았다.</p>
+<h2>깨진 신고가, 그 값은 헛것이었나</h2>
+<p>띄우기용 가격이었다면 취소된 뒤 그 값은 한동안 다시 나오지 않아야 한다. 그래서 신고가 하나하나에 대해, 이후 1년 안에 같은 단지·평형에서 그 값 이상의 거래가 실제로 나왔는지 봤다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>계약 연도</th>
+<th style="text-align: right;">깨진 신고가</th>
+<th style="text-align: right;">1년 안에 그 값 다시</th>
+<th style="text-align: right;">유지된 신고가</th>
+<th style="text-align: right;">1년 안에 그 값 다시</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2020</td>
+<td style="text-align: right;">683</td>
+<td style="text-align: right;">94.7%</td>
+<td style="text-align: right;">68,663</td>
+<td style="text-align: right;">91.4%</td>
+</tr>
+<tr>
+<td>2021</td>
+<td style="text-align: right;">823</td>
+<td style="text-align: right;">76.2%</td>
+<td style="text-align: right;">61,735</td>
+<td style="text-align: right;">74.3%</td>
+</tr>
+<tr>
+<td>2022</td>
+<td style="text-align: right;">211</td>
+<td style="text-align: right;">37.0%</td>
+<td style="text-align: right;">7,504</td>
+<td style="text-align: right;">23.6%</td>
+</tr>
+<tr>
+<td>2023</td>
+<td style="text-align: right;">64</td>
+<td style="text-align: right;">45.3%</td>
+<td style="text-align: right;">3,559</td>
+<td style="text-align: right;">39.6%</td>
+</tr>
+<tr>
+<td>2024</td>
+<td style="text-align: right;">82</td>
+<td style="text-align: right;">54.9%</td>
+<td style="text-align: right;">6,514</td>
+<td style="text-align: right;">59.5%</td>
+</tr>
+<tr>
+<td>2025</td>
+<td style="text-align: right;">87</td>
+<td style="text-align: right;">62.1%</td>
+<td style="text-align: right;">14,793</td>
+<td style="text-align: right;">79.0%</td>
+</tr>
+</tbody>
+</table></div>
+<p>2020~2025년 10월 계약분을 합치면 깨진 신고가의 75.9%, 유지된 신고가의 78.2%가 1년 안에 같은 값을 다시 봤다. 거의 같다. 깨진 신고가가 대부분 "시장이 따라오지 못한 가격"이었다고 보기는 어려웠다.</p>
+<p>한 해만 눈에 걸린다. 2025년 깨진 신고가는 1년 안에 그 값이 다시 나온 비율이 62.1%로, 유지된 신고가(79.0%)보다 17%p 낮았다. 87건뿐이라 단정할 수는 없지만, 다른 해와 방향이 반대였다.</p>
+<h2>해제 표시가 많던 단지들</h2>
+<p>2025년 계약분에서 해제 표시가 가장 많이 붙은 단지 10곳이다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>단지</th>
+<th>지역</th>
+<th style="text-align: right;">중개 거래 신고</th>
+<th style="text-align: right;">해제 표시</th>
+<th style="text-align: right;">재신고·같은 값 다시</th>
+<th style="text-align: right;">나머지</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11200%7C%ED%95%98%EC%99%95%EC%8B%AD%EB%A6%AC%EB%8F%99%7C1070">센트라스</a></td>
+<td>서울 성동구</td>
+<td style="text-align: right;">244</td>
+<td style="text-align: right;">46</td>
+<td style="text-align: right;">46</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=41210%7C%EA%B4%91%EB%AA%85%EB%8F%99%7C787-4">광명아크포레자이위브</a></td>
+<td>경기 광명시</td>
+<td style="text-align: right;">317</td>
+<td style="text-align: right;">46</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11740%7C%EA%B3%A0%EB%8D%95%EB%8F%99%7C693">고덕그라시움</a></td>
+<td>서울 강동구</td>
+<td style="text-align: right;">309</td>
+<td style="text-align: right;">37</td>
+<td style="text-align: right;">37</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11740%7C%EC%83%81%EC%9D%BC%EB%8F%99%7C519">고덕아르테온</a></td>
+<td>서울 강동구</td>
+<td style="text-align: right;">280</td>
+<td style="text-align: right;">34</td>
+<td style="text-align: right;">34</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11740%7C%EA%B3%A0%EB%8D%95%EB%8F%99%7C688">래미안힐스테이트고덕</a></td>
+<td>서울 강동구</td>
+<td style="text-align: right;">257</td>
+<td style="text-align: right;">33</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=41171%7C%EC%95%88%EC%96%91%EB%8F%99%7C1393">래미안안양메가트리아</a></td>
+<td>경기 안양시</td>
+<td style="text-align: right;">457</td>
+<td style="text-align: right;">33</td>
+<td style="text-align: right;">33</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11740%7C%EC%95%94%EC%82%AC%EB%8F%99%7C509">선사현대</a></td>
+<td>서울 강동구</td>
+<td style="text-align: right;">255</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11140%7C%EC%8B%A0%EB%8B%B9%EB%8F%99%7C842">약수하이츠</a></td>
+<td>서울 중구</td>
+<td style="text-align: right;">152</td>
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11410%7C%EB%B6%81%EA%B0%80%EC%A2%8C%EB%8F%99%7C481">DMC래미안e편한세상</a></td>
+<td>서울 서대문구</td>
+<td style="text-align: right;">204</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=41173%7C%ED%98%B8%EA%B3%84%EB%8F%99%7C1296">평촌어바인퍼스트</a></td>
+<td>경기 안양시</td>
+<td style="text-align: right;">404</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">2</td>
+</tr>
+</tbody>
+</table></div>
+<p>중개 거래 신고 건수에는 해제 표시 건도 들어 있다. 센트라스는 해제 표시가 46건이었지만 46건 모두 같은 거래가 다시 신고돼 있었다. 10곳을 합쳐 342건 중 깨진 것으로 볼 만한 거래는 8건이었다. 실거래가 목록에서 해제 표시가 줄줄이 보여도, 바로 옆에 같은 날·같은 층 거래가 있는지 먼저 확인하는 게 좋겠다.</p>
+<h2>규칙은 이렇게 바뀌어 왔다</h2>
+<ul>
+<li>2020년 2월 21일부터 거래 신고 기한이 30일로 줄었고, 신고한 계약이 해제되면 확정된 날부터 30일 안에 해제 신고를 해야 한다.</li>
+<li>국토부는 2021년 1월~2023년 2월 신고가 신고 후 해제된 의심 거래 1,086건을 조사해 541건을 적발했다고 2023년 8월 발표했다. 법인 대표가 자기 1인 법인에 신고가로 3채를 넘긴 뒤 두 달 뒤 해제 신고한 사례가 있었다.</li>
+<li>2023년 7월 25일부터 실거래가 공개시스템의 아파트 매매 정보에 등기 여부가 함께 표시된다. 해제 표시가 없어도 계약 후 오래 등기가 안 된 거래는 한 번 더 볼 만하다.</li>
+<li>2025년 9월에는 2023년 3월~2025년 8월 서울 아파트 해제 건 중 의심 정황 425건에 대한 기획조사가 발표됐다. 허위 신고로 이익을 얻으려 한 경우 3년 이하 징역 또는 3,000만 원 이하 벌금 대상이라고 안내됐다.</li>
+</ul>
+<h2>감안할 것</h2>
+<ol>
+<li><strong>"깨진 거래"는 이 글의 분류다.</strong> 90일 안에 같은 층·같은 값 거래가 있으면 재신고로 봤는데, 큰 단지에서는 다른 동 같은 층이 우연히 같은 값에 팔렸을 수도 있다. 반대로 날짜와 값을 모두 바꿔 다시 신고한 거래는 "깨진 거래"에 남는다.</li>
+<li><strong>해제는 늦게 쌓인다.</strong> 잔금 전 계약이 깨지면 몇 달 뒤에야 해제 신고가 들어온다. 2025년 하반기와 2026년 계약분의 해제율은 더 올라갈 수 있다.</li>
+<li><strong>신고가 기준은 계약 당시까지 확인된 거래다.</strong> 나중에 신고된 앞선 거래는 반영되지 않았고, 층·향·확장 여부 차이도 보지 않았다.</li>
+<li><strong>해제가 곧 불법은 아니다.</strong> 대출이 안 나오거나, 사정이 바뀌거나, 매도인이 계약금 배액을 물고 해제하는 경우도 많다. 위법 여부는 조사기관이 사례별로 판단한다.</li>
+</ol>
+<p>시작할 때는 "신고가 해제 = 띄우기"라는 그림이 데이터에서도 보일 줄 알았다. 실제로는 해제 표시 대부분이 서류를 고친 흔적이었고, 깨진 신고가도 평균적으로는 다른 거래만큼만 깨졌다. 의심해 볼 만한 건 오히려 좁은 구간이었다. 하락기의 신고가, 직전 최고가보다 크게 뛴 신고가, 그리고 깨진 뒤 그 값이 다시 나오지 않는 신고가다. 그땐 얼마? 지도의 단지 상세에서 실거래 목록을 열면 해제 표시와 같은 날 거래를 나란히 볼 수 있다.</p>
+<p><em>공개된 실거래 자료를 정리한 글이며 투자 권유가 아니다. 개별 거래의 위법 여부를 판단한 것이 아니며, 계약과 신고 의무는 공인중개사·법률 전문가와 확인하자.</em></p>]]></content:encoded></item>
     <item><title>브랜드 아파트 프리미엄, 경기 9%·서울은 거의 0</title><link>https://geuttaeneolma.com/blog/2026-12-brand-premium/</link><guid>https://geuttaeneolma.com/blog/2026-12-brand-premium/</guid><pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate><description>같은 동네, 비슷한 연식의 래미안·자이·힐스테이트 같은 대형 건설사 브랜드 단지와 그 밖의 단지 실거래가를 맞대 봤다. 경기는 9% 비쌌고, 서울은 거의 차이가 없었다.</description><content:encoded><![CDATA[<p>집 이야기를 하다 보면 "그래도 브랜드는 래미안·자이지"라는 말이 꼭 나온다. 같은 동네라도 이름에 대형 건설사 브랜드가 붙으면 값이 다르다는 얘기다. 나도 그렇게 믿고 있었다. 그런데 얼마나 다른지는 숫자로 본 적이 없었다.</p>
 <p>그래서 그땐 얼마? 실거래로 맞대 봤다. 같은 법정동 안에서, 준공 연도가 3년 이내로 비슷하고 둘 다 300세대 이상인 단지끼리만 비교했다. <strong>경기도에서 대형 건설사 브랜드 단지는 그 밖의 단지보다 전용 3.3㎡당 9.3% 비쌌다.</strong> 240곳 중 69%가 옆 단지보다 비쌌다. <strong>서울은 -0.4%로 사실상 차이가 없었다.</strong> 79곳 중 절반만 더 비쌌다.</p>
 <p>솔직히 서울 숫자는 예상 밖이었다. 그래서 조건을 바꿔 가며 여러 번 다시 쟀다. 서울은 조건에 따라 0~8% 사이를 오갔고, 경기는 4~10% 사이에 머물렀다. 어느 쪽으로 재도 "브랜드값"은 생각보다 작았다.</p>
