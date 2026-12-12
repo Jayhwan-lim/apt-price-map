@@ -5,6 +5,297 @@
     <link>https://geuttaeneolma.com/blog/</link>
     <description>그땐 얼마?의 서울·경기 아파트 실거래가 데이터로 단지를 들여다보는 글</description>
     <language>ko</language>
+    <item><title>59㎡가 84㎡보다 평당 23% 비쌌다, 같은 단지끼리 봤다</title><link>https://geuttaeneolma.com/blog/2026-12-59-vs-84/</link><guid>https://geuttaeneolma.com/blog/2026-12-59-vs-84/</guid><pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate><description>같은 단지 안에서 전용 59㎡와 84㎡의 평당가를 맞대 봤다. 서울은 59㎡가 22.7%, 경기는 15.6% 비쌌다. 2012년 서울 7.6%였던 차이는 해마다 벌어졌고, 84㎡와 대형 사이도 똑같았다.</description><content:encoded><![CDATA[<p>"평당가로 따지면 작은 평수가 더 비싸다"는 말을 자주 듣는다. 집을 보러 다니면서 나도 어렴풋이 그렇게 느꼈다. 그런데 이걸 동네 평균으로 비교하면 엉터리가 된다. 작은 평수가 많은 동네와 큰 평수가 많은 동네는 애초에 땅값이 다르기 때문이다.</p>
+<p>그래서 <strong>같은 단지 안에서만</strong> 비교했다. 같은 단지라면 위치, 연식, 브랜드, 학군, 역까지 거리가 모두 같다. 남는 차이는 거의 면적 하나다.</p>
+<p>결론부터 쓰면, <strong>같은 단지에서 전용 59㎡의 평당가는 84㎡보다 서울 22.7%, 경기 15.6% 비쌌다.</strong> 서울 863개 단지 중 98%에서 59㎡가 더 비쌌다. 거의 예외가 없는 규칙이었다. 그리고 이 차이는 10년 넘게 계속 벌어지고 있었다.</p>
+<h2>어떻게 비교했나</h2>
+<ul>
+<li>대상은 서울·경기 아파트의 최근 1년(2025년 12월 11일~2026년 12월 10일 계약분) 실거래다. 직거래와 해제된 거래는 뺐다.</li>
+<li>면적은 전용 기준으로 세 무리로 나눴다. 55~66㎡는 "59", 80~90㎡는 "84", 100~150㎡는 "대형"이다.</li>
+<li>단지마다 각 무리의 <strong>전용 3.3㎡(1평)당 가격 중앙값</strong>을 내고, 작은 쪽을 큰 쪽으로 나눴다. 두 무리 모두 1년에 3건 이상 거래된 단지만 셌다.</li>
+<li>용적률 500%가 넘는 주상복합은 뺐다. 같은 단지가 두 이름으로 잡힌 경우(같은 구·동·세대수·용적률)는 하나로 합쳤다.</li>
+<li>이렇게 59㎡와 84㎡를 함께 비교할 수 있었던 단지는 서울 863곳(거래 2만 1천 건), 경기 1,230곳(4만 3천 건)이다.</li>
+</ul>
+<h2>59㎡ vs 84㎡, 그리고 84㎡ vs 대형</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>비교</th>
+<th>지역</th>
+<th style="text-align: right;">단지</th>
+<th style="text-align: right;">작은 쪽 평당가 차이 (중앙값)</th>
+<th style="text-align: right;">작은 쪽이 비싼 단지</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>59㎡ vs 84㎡</td>
+<td>서울</td>
+<td style="text-align: right;">863</td>
+<td style="text-align: right;">+22.7%</td>
+<td style="text-align: right;">98%</td>
+</tr>
+<tr>
+<td>59㎡ vs 84㎡</td>
+<td>경기</td>
+<td style="text-align: right;">1,230</td>
+<td style="text-align: right;">+15.6%</td>
+<td style="text-align: right;">94%</td>
+</tr>
+<tr>
+<td>84㎡ vs 대형</td>
+<td>서울</td>
+<td style="text-align: right;">461</td>
+<td style="text-align: right;">+23.5%</td>
+<td style="text-align: right;">99%</td>
+</tr>
+<tr>
+<td>84㎡ vs 대형</td>
+<td>경기</td>
+<td style="text-align: right;">676</td>
+<td style="text-align: right;">+19.7%</td>
+<td style="text-align: right;">94%</td>
+</tr>
+</tbody>
+</table></div>
+<p>서울에서 59㎡는 같은 단지 84㎡보다 평당 22.7% 비쌌다. 84㎡와 대형 사이도 23.5%로 거의 같은 폭이었다. 면적이 한 단계 커질 때마다 평당가가 20% 안팎씩 내려가는 모양이다.</p>
+<p>혹시 저층 거래가 한쪽에 몰려서 생긴 차이일까 싶어 1~2층 거래를 빼고 다시 냈다. 서울 +22.8%, 경기 +15.8%로 거의 그대로였다. 거래 건수로 가중해도 서울 +22.9%, 경기 +15.9%였다.</p>
+<h2>늘어난 25㎡는 얼마에 팔리나</h2>
+<p>평당가 대신 총액으로 보면 더 실감이 났다.</p>
+<p>전용 84㎡는 59㎡보다 면적이 41.7% 넓다. 그런데 같은 단지 84㎡의 매매가는 59㎡보다 <strong>서울 15.4%, 경기 22.1%</strong> 높았을 뿐이다(단지별 비율의 중앙값).</p>
+<p>이걸 뒤집어 계산하면, 59㎡에서 84㎡로 넘어갈 때 늘어나는 25㎡에는 <strong>서울에서 59㎡ 평당가의 37%, 경기에서 53%</strong>만 값이 붙은 셈이다. 84㎡에서 대형으로 갈 때도 늘어난 면적에는 서울 31%, 경기 37%만 붙었다. 처음 59㎡를 사는 데 드는 돈이 가장 비싸고, 그 위로 넓히는 값은 생각보다 쌌다.</p>
+<p>실제 단지로 보면 이렇다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>단지</th>
+<th>구</th>
+<th style="text-align: right;">준공</th>
+<th style="text-align: right;">59㎡ 중앙값 (건)</th>
+<th style="text-align: right;">84㎡ 중앙값 (건)</th>
+<th style="text-align: right;">평당가 차이</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11710%7C%EC%9E%A0%EC%8B%A4%EB%8F%99%7C19">잠실엘스</a></td>
+<td>송파구</td>
+<td style="text-align: right;">2008</td>
+<td style="text-align: right;">28.60억 (43)</td>
+<td style="text-align: right;">33.00억 (97)</td>
+<td style="text-align: right;">+22.6%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11140%7C%EC%8B%A0%EB%8B%B9%EB%8F%99%7C844">남산타운</a></td>
+<td>중구</td>
+<td style="text-align: right;">2002</td>
+<td style="text-align: right;">15.02억 (49)</td>
+<td style="text-align: right;">17.16억 (50)</td>
+<td style="text-align: right;">+23.9%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11620%7C%EB%B4%89%EC%B2%9C%EB%8F%99%7C1712%2311620-4">관악드림(동아)</a></td>
+<td>관악구</td>
+<td style="text-align: right;">2003</td>
+<td style="text-align: right;">11.20억 (35)</td>
+<td style="text-align: right;">12.10억 (37)</td>
+<td style="text-align: right;">+31.1%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11350%7C%EC%9B%94%EA%B3%84%EB%8F%99%7C18">한진한화그랑빌</a></td>
+<td>노원구</td>
+<td style="text-align: right;">2002</td>
+<td style="text-align: right;">9.70억 (33)</td>
+<td style="text-align: right;">10.88억 (56)</td>
+<td style="text-align: right;">+26.3%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11290%7C%ED%95%98%EC%9B%94%EA%B3%A1%EB%8F%99%7C222">월곡두산위브</a></td>
+<td>성북구</td>
+<td style="text-align: right;">2003</td>
+<td style="text-align: right;">9.45억 (33)</td>
+<td style="text-align: right;">9.70억 (34)</td>
+<td style="text-align: right;">+37.9%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11305%7C%EB%AF%B8%EC%95%84%EB%8F%99%7C1353">에스케이북한산시티</a></td>
+<td>강북구</td>
+<td style="text-align: right;">2004</td>
+<td style="text-align: right;">6.80억 (83)</td>
+<td style="text-align: right;">7.42억 (116)</td>
+<td style="text-align: right;">+29.4%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=41171%7C%EC%95%88%EC%96%91%EB%8F%99%7C1393">래미안안양메가트리아</a></td>
+<td>안양시</td>
+<td style="text-align: right;">2016</td>
+<td style="text-align: right;">9.00억 (114)</td>
+<td style="text-align: right;">10.40억 (102)</td>
+<td style="text-align: right;">+22.8%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=41115%7C%EB%A7%A4%EA%B5%90%EB%8F%99%7C300">매교역푸르지오SKVIEW</a></td>
+<td>수원시</td>
+<td style="text-align: right;">2023</td>
+<td style="text-align: right;">8.20억 (163)</td>
+<td style="text-align: right;">9.90억 (110)</td>
+<td style="text-align: right;">+17.4%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=41190%7C%EC%A4%91%EB%8F%99%7C1288">팰리스카운티</a></td>
+<td>부천시</td>
+<td style="text-align: right;">2009</td>
+<td style="text-align: right;">6.17억 (58)</td>
+<td style="text-align: right;">7.15억 (94)</td>
+<td style="text-align: right;">+22.2%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=41220%7C%EB%8F%99%EC%82%AD%EB%8F%99%7C%EA%B0%80-%2341220-3459">힐스테이트지제역</a></td>
+<td>평택시</td>
+<td style="text-align: right;">2020</td>
+<td style="text-align: right;">4.57억 (59)</td>
+<td style="text-align: right;">6.10억 (59)</td>
+<td style="text-align: right;">+6.3%</td>
+</tr>
+</tbody>
+</table></div>
+<p>1,000세대가 넘고 두 평형 모두 거래가 많은 단지들이다. 잠실엘스에서는 59㎡와 84㎡의 차이가 4.4억이었다. 25㎡를 더 갖는 데 4.4억이니 큰돈이지만, 59㎡ 평당가(약 1.58억)로 그 면적을 샀다면 12억 가까이 들었을 것이다.</p>
+<p>월곡두산위브는 극단적이었다. 59㎡ 9.45억, 84㎡ 9.70억으로 총액 차이가 2,500만 원밖에 안 됐다. 반대로 평택 힐스테이트지제역은 차이가 6.3%로 작아서, 넓은 평형에 거의 면적만큼 값을 쳐줬다. 같은 규칙 안에서도 단지마다 폭은 꽤 달랐다.</p>
+<h2>차이는 해마다 벌어졌다</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>연도</th>
+<th style="text-align: right;">서울 59/84 (단지)</th>
+<th style="text-align: right;">경기 59/84 (단지)</th>
+<th style="text-align: right;">서울 84/대형 (단지)</th>
+<th style="text-align: right;">경기 84/대형 (단지)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2012</td>
+<td style="text-align: right;">+7.6% (496)</td>
+<td style="text-align: right;">+10.8% (854)</td>
+<td style="text-align: right;">+9.0% (285)</td>
+<td style="text-align: right;">+11.0% (498)</td>
+</tr>
+<tr>
+<td>2014</td>
+<td style="text-align: right;">+10.4% (932)</td>
+<td style="text-align: right;">+12.6% (1,102)</td>
+<td style="text-align: right;">+12.4% (605)</td>
+<td style="text-align: right;">+16.0% (740)</td>
+</tr>
+<tr>
+<td>2016</td>
+<td style="text-align: right;">+14.3% (1,056)</td>
+<td style="text-align: right;">+16.2% (1,144)</td>
+<td style="text-align: right;">+15.9% (768)</td>
+<td style="text-align: right;">+18.6% (804)</td>
+</tr>
+<tr>
+<td>2018</td>
+<td style="text-align: right;">+16.3% (939)</td>
+<td style="text-align: right;">+17.1% (1,072)</td>
+<td style="text-align: right;">+19.4% (664)</td>
+<td style="text-align: right;">+18.8% (741)</td>
+</tr>
+<tr>
+<td>2020</td>
+<td style="text-align: right;">+17.5% (973)</td>
+<td style="text-align: right;">+13.1% (1,322)</td>
+<td style="text-align: right;">+20.0% (589)</td>
+<td style="text-align: right;">+18.5% (871)</td>
+</tr>
+<tr>
+<td>2022</td>
+<td style="text-align: right;">+17.0% (66)</td>
+<td style="text-align: right;">+12.5% (377)</td>
+<td style="text-align: right;">+17.8% (30)</td>
+<td style="text-align: right;">+13.8% (141)</td>
+</tr>
+<tr>
+<td>2024</td>
+<td style="text-align: right;">+17.6% (717)</td>
+<td style="text-align: right;">+12.7% (1,026)</td>
+<td style="text-align: right;">+16.0% (388)</td>
+<td style="text-align: right;">+16.3% (545)</td>
+</tr>
+<tr>
+<td>2025</td>
+<td style="text-align: right;">+18.6% (928)</td>
+<td style="text-align: right;">+14.0% (1,113)</td>
+<td style="text-align: right;">+18.8% (544)</td>
+<td style="text-align: right;">+17.5% (608)</td>
+</tr>
+<tr>
+<td>최근 1년</td>
+<td style="text-align: right;">+22.7% (863)</td>
+<td style="text-align: right;">+15.6% (1,230)</td>
+<td style="text-align: right;">+23.5% (461)</td>
+<td style="text-align: right;">+19.7% (676)</td>
+</tr>
+</tbody>
+</table></div>
+<p>서울에서 59㎡의 평당 웃돈은 2012년 7.6%였다. 2016년 14.3%, 2020년 17.5%를 지나 최근 1년에는 22.7%가 됐다. 14년 사이 세 배 가까이 커졌다. 84㎡와 대형 사이도 9.0%에서 23.5%로 같은 길을 걸었다. 2022년은 거래가 끊겨 비교할 단지가 66곳뿐이라 숫자를 믿기 어렵다.</p>
+<p>경기는 달랐다. 2017년 17%대까지 올랐다가 오히려 내려와 지금 15.6%다. 서울처럼 꾸준히 벌어지지 않았다.</p>
+<p>단지 구성이 바뀌어서 생긴 착시일 수도 있어서, 2016년과 최근 1년 모두 비교할 수 있는 같은 단지만 따로 봤다. 서울 661곳은 2016년 +14.4%에서 지금 +22.7%로 벌어졌다. 그 사이 59㎡ 평당가는 2.46배, 84㎡는 2.31배 올랐다. 경기 861곳은 +17.0%에서 +16.5%로 그대로였다. 서울에서만 작은 평형이 더 빨리 오른 것이다.</p>
+<h2>어떤 단지에서 차이가 컸나</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>84㎡ 가격</th>
+<th style="text-align: right;">서울 단지</th>
+<th style="text-align: right;">서울 차이</th>
+<th style="text-align: right;">경기 단지</th>
+<th style="text-align: right;">경기 차이</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5억 미만</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">+18.4%</td>
+<td style="text-align: right;">613</td>
+<td style="text-align: right;">+13.1%</td>
+</tr>
+<tr>
+<td>5억~10억</td>
+<td style="text-align: right;">353</td>
+<td style="text-align: right;">+19.2%</td>
+<td style="text-align: right;">485</td>
+<td style="text-align: right;">+17.4%</td>
+</tr>
+<tr>
+<td>10억~20억</td>
+<td style="text-align: right;">406</td>
+<td style="text-align: right;">+26.2%</td>
+<td style="text-align: right;">118</td>
+<td style="text-align: right;">+21.2%</td>
+</tr>
+<tr>
+<td>20억 이상</td>
+<td style="text-align: right;">98</td>
+<td style="text-align: right;">+21.8%</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">+16.2%</td>
+</tr>
+</tbody>
+</table></div>
+<p>84㎡가 10억~20억인 단지에서 차이가 가장 컸다. 서울 26.2%, 경기 21.2%다. 구별로 봐도 영등포(27.3%), 동작(26.9%), 동대문(26.5%), 성동(26.4%)처럼 84㎡가 10억대 중후반인 곳이 위에 있었다. 반대로 노원(12.7%), 도봉(15.1%), 금천(15.9%)처럼 84㎡가 6억~8억인 곳은 작았다. 강남(19.3%)과 서초(18.3%)도 서울 평균보다 작았다.</p>
+<p>내 짐작은 이렇다. 84㎡가 10억~20억이면 많은 사람에게 84㎡는 손이 안 닿고 59㎡는 닿는 구간이다. 그러면 59㎡로 수요가 몰린다. 84㎡가 7억대인 노원·도봉은 둘 다 닿으니 굳이 59㎡에 웃돈을 줄 이유가 적다. 강남·서초는 둘 다 손이 안 닿는 사람이 많고, 사는 사람은 처음부터 넓은 평형을 찾는다. 데이터로 확인한 건 가격대별로 차이가 이렇게 갈린다는 것까지고, 이유는 해석이다.</p>
+<p>대출 규제도 같은 방향으로 작용했을 것 같다. 2025년 10월 16일부터 수도권·규제지역의 집 사는 주담대는 집값 15억 이하 6억, 15억 초과~25억 4억, 25억 초과 2억으로 한도가 묶였다. 올해 7월에는 KB국민은행이 자체적으로 주택구입 주담대 한도를 최대 3억으로 줄였다는 보도도 있었다. 빌릴 수 있는 돈이 정해져 있으면 한 평이라도 작은 집으로 눈을 낮추게 된다. 다만 서울의 차이는 이런 규제가 나오기 훨씬 전인 2012년부터 벌어지고 있었다. 1~2인 가구가 늘어난 흐름이 더 오래된 바탕이라고 본다.</p>
+<h2>감안할 것</h2>
+<ol>
+<li><strong>전용면적 기준이다.</strong> 59㎡는 대개 84㎡보다 공용면적 비율이 높아서, 공급면적(분양 평수) 기준으로 보면 차이는 이보다 작아진다. 분양 광고의 "평당가"와 이 글의 숫자는 기준이 다르다.</li>
+<li><strong>같은 단지라도 같은 집은 아니다.</strong> 59㎡만 따로 모인 동이 역에서 더 가깝거나, 84㎡ 동이 조망이 좋은 경우가 있다. 동별 위치까지는 맞추지 못했다. 저층을 빼도 숫자가 그대로였다는 것까지만 확인했다.</li>
+<li><strong>거래가 적은 단지는 흔들린다.</strong> 각 평형 3건 이상이면 셌기 때문에, 단지 하나하나의 숫자는 한두 건에 꽤 움직인다. 이 글에서 믿을 만한 건 수백 개 단지의 중앙값이다.</li>
+<li><strong>규제는 바뀐다.</strong> 대출 한도는 2026년 12월 기준으로 알려진 내용이고, 은행마다 자체 한도가 다를 수 있다. 계약 전에 은행에서 직접 확인하자.</li>
+</ol>
+<p>정리하면, 같은 단지 안에서 "작은 집이 평당 더 비싸다"는 말은 거의 언제나 맞았다. 서울에서는 그 웃돈이 23%까지 커졌다. 59㎡를 살지 84㎡를 살지 고민하는 사람이라면, 총액 차이를 늘어나는 면적으로 나눠 보기를 권한다. 서울에서는 그 25㎡가 59㎡ 평당가의 3분의 1 남짓에 붙어 있는 경우가 많았다.</p>
+<p>단지 이름을 누르면 <a href="https://geuttaeneolma.com/">그땐 얼마? 지도</a>에서 평형별 실거래 추이를 바로 볼 수 있다. 관심 있는 단지의 59㎡와 84㎡ 선을 겹쳐 보면 이 글의 숫자가 눈에 들어온다.</p>
+<p><em>공개된 실거래 자료를 정리한 글이며 투자 권유가 아니다. 대출 한도와 세금은 개인 상황에 따라 다르니 금융기관과 세무 전문가에게 확인하자.</em></p>]]></content:encoded></item>
     <item><title>브랜드 아파트 프리미엄, 경기 9%·서울은 거의 0</title><link>https://geuttaeneolma.com/blog/2026-12-brand-premium/</link><guid>https://geuttaeneolma.com/blog/2026-12-brand-premium/</guid><pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate><description>같은 동네, 비슷한 연식의 래미안·자이·힐스테이트 같은 대형 건설사 브랜드 단지와 그 밖의 단지 실거래가를 맞대 봤다. 경기는 9% 비쌌고, 서울은 거의 차이가 없었다.</description><content:encoded><![CDATA[<p>집 이야기를 하다 보면 "그래도 브랜드는 래미안·자이지"라는 말이 꼭 나온다. 같은 동네라도 이름에 대형 건설사 브랜드가 붙으면 값이 다르다는 얘기다. 나도 그렇게 믿고 있었다. 그런데 얼마나 다른지는 숫자로 본 적이 없었다.</p>
 <p>그래서 그땐 얼마? 실거래로 맞대 봤다. 같은 법정동 안에서, 준공 연도가 3년 이내로 비슷하고 둘 다 300세대 이상인 단지끼리만 비교했다. <strong>경기도에서 대형 건설사 브랜드 단지는 그 밖의 단지보다 전용 3.3㎡당 9.3% 비쌌다.</strong> 240곳 중 69%가 옆 단지보다 비쌌다. <strong>서울은 -0.4%로 사실상 차이가 없었다.</strong> 79곳 중 절반만 더 비쌌다.</p>
 <p>솔직히 서울 숫자는 예상 밖이었다. 그래서 조건을 바꿔 가며 여러 번 다시 쟀다. 서울은 조건에 따라 0~8% 사이를 오갔고, 경기는 4~10% 사이에 머물렀다. 어느 쪽으로 재도 "브랜드값"은 생각보다 작았다.</p>
