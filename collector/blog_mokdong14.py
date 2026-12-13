@@ -24,7 +24,7 @@ from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://geuttaeneolma.com/"
-W12 = ("20251130", "20261129")  # last 12 months of data (data ends 2026-11-29)
+W12 = ("20251212", "20261211")  # last 12 months of data (data ends 2026-12-11)
 BASE_YEAR = "2021"
 MIN_BASE = 3  # trades for a band's base-year median
 MIN_N = 5  # trades for a 12-month median
