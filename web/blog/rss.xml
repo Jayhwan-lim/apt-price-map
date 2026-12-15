@@ -5,6 +5,417 @@
     <link>https://geuttaeneolma.com/blog/</link>
     <description>그땐 얼마?의 서울·경기 아파트 실거래가 데이터로 단지를 들여다보는 글</description>
     <language>ko</language>
+    <item><title>전세에서 84㎡ 매매로, 금천은 2.9억·서초는 22억 더</title><link>https://geuttaeneolma.com/blog/2026-12-gap-84/</link><guid>https://geuttaeneolma.com/blog/2026-12-gap-84/</guid><pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate><description>서울 711개 단지 84㎡의 매매·전세 중앙값으로 구별 차액을 계산했다. 서울 중앙값은 6.9억, 금천 2.85억부터 서초 22억까지. 15억 대출 경계 앞뒤로 필요한 현금이 두 배가 됐다.</description><content:encoded><![CDATA[<p>전세 살던 사람이 "이제 사야 하나" 고민할 때 처음 따지는 숫자는 집값이 아니라 차액이다. 보증금을 돌려받아 넣고 나면 얼마가 더 있어야 하나. 이 숫자는 구마다, 같은 가격대 안에서도 꽤 달랐다.</p>
+<p>그래서 서울 84㎡만 모아, 같은 단지 같은 평형의 매매 중앙값과 전세 중앙값 차이를 단지별로 계산하고 구별로 묶어 봤다.</p>
+<h2>어떻게 셌나</h2>
+<ul>
+<li>매매: 국토교통부 실거래가에서 직거래와 해제 건을 뺐다. 전용 83~86㎡, 2025년 12월 1일~2026년 12월 11일 계약분(12월 14일까지 신고된 것)의 중앙값이다. 단지마다 5건 이상인 곳만 남겼다.</li>
+<li>전세: 같은 평형의 최근 12개월 전세 보증금 중앙값이다. 계약 10건 이상인 곳만 썼고, 추정치는 쓰지 않았다.</li>
+<li>84㎡ 타입이 둘 이상인 단지, 토지임대부, 84㎡ 전세가 더 작은 평형보다 싼 단지(공공임대가 섞인 것으로 봤다 8곳)는 뺐다. 이름만 다르게 두 번 잡힌 단지 8묶음은 하나로 합쳤다.</li>
+</ul>
+<p>남은 건 <strong>711개 단지</strong>, 매매 1만 2,083건, 전세 2만 1,024건이다. 서울 전체 중앙값은 매매 13.43억, 전세 6.50억, <strong>차액 6.91억</strong>이었다. 전세가율로는 48.7%다.</p>
+<h2>25개 구, 차액 순서</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>구</th>
+<th style="text-align: right;">단지</th>
+<th style="text-align: right;">매매 중앙값</th>
+<th style="text-align: right;">전세 중앙값</th>
+<th style="text-align: right;">차액 중앙값</th>
+<th style="text-align: right;">전세가율</th>
+<th style="text-align: right;">대출 뒤 현금</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>금천구</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">7.47억</td>
+<td style="text-align: right;">5.30억</td>
+<td style="text-align: right;"><strong>2.85억</strong></td>
+<td style="text-align: right;">64%</td>
+<td style="text-align: right;">≈0</td>
+</tr>
+<tr>
+<td>도봉구</td>
+<td style="text-align: right;">21</td>
+<td style="text-align: right;">7.09억</td>
+<td style="text-align: right;">4.45억</td>
+<td style="text-align: right;"><strong>2.94억</strong></td>
+<td style="text-align: right;">63%</td>
+<td style="text-align: right;">≈0</td>
+</tr>
+<tr>
+<td>중랑구</td>
+<td style="text-align: right;">23</td>
+<td style="text-align: right;">8.70억</td>
+<td style="text-align: right;">5.12억</td>
+<td style="text-align: right;"><strong>3.33억</strong></td>
+<td style="text-align: right;">59%</td>
+<td style="text-align: right;">≈0.31억</td>
+</tr>
+<tr>
+<td>노원구</td>
+<td style="text-align: right;">41</td>
+<td style="text-align: right;">8.90억</td>
+<td style="text-align: right;">5.25억</td>
+<td style="text-align: right;"><strong>3.69억</strong></td>
+<td style="text-align: right;">60%</td>
+<td style="text-align: right;">≈0.14억</td>
+</tr>
+<tr>
+<td>강북구</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">8.84억</td>
+<td style="text-align: right;">5.45억</td>
+<td style="text-align: right;"><strong>3.84억</strong></td>
+<td style="text-align: right;">59%</td>
+<td style="text-align: right;">≈0.37억</td>
+</tr>
+<tr>
+<td>구로구</td>
+<td style="text-align: right;">41</td>
+<td style="text-align: right;">9.33억</td>
+<td style="text-align: right;">5.33억</td>
+<td style="text-align: right;"><strong>4.08억</strong></td>
+<td style="text-align: right;">56%</td>
+<td style="text-align: right;">≈0.69억</td>
+</tr>
+<tr>
+<td>은평구</td>
+<td style="text-align: right;">43</td>
+<td style="text-align: right;">9.80억</td>
+<td style="text-align: right;">5.79억</td>
+<td style="text-align: right;"><strong>4.31억</strong></td>
+<td style="text-align: right;">58%</td>
+<td style="text-align: right;">≈0.53억</td>
+</tr>
+<tr>
+<td>성북구</td>
+<td style="text-align: right;">47</td>
+<td style="text-align: right;">10.80억</td>
+<td style="text-align: right;">6.00억</td>
+<td style="text-align: right;"><strong>4.90억</strong></td>
+<td style="text-align: right;">55%</td>
+<td style="text-align: right;">≈0.90억</td>
+</tr>
+<tr>
+<td>관악구</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">11.00억</td>
+<td style="text-align: right;">5.84억</td>
+<td style="text-align: right;"><strong>5.17억</strong></td>
+<td style="text-align: right;">53%</td>
+<td style="text-align: right;">≈1.12억</td>
+</tr>
+<tr>
+<td>동대문구</td>
+<td style="text-align: right;">33</td>
+<td style="text-align: right;">12.00억</td>
+<td style="text-align: right;">6.22억</td>
+<td style="text-align: right;"><strong>5.91억</strong></td>
+<td style="text-align: right;">50%</td>
+<td style="text-align: right;">≈1.61억</td>
+</tr>
+<tr>
+<td>서대문구</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">12.34억</td>
+<td style="text-align: right;">6.50억</td>
+<td style="text-align: right;"><strong>5.96억</strong></td>
+<td style="text-align: right;">52%</td>
+<td style="text-align: right;">≈1.36억</td>
+</tr>
+<tr>
+<td>양천구</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">13.10억</td>
+<td style="text-align: right;">6.50억</td>
+<td style="text-align: right;"><strong>6.52억</strong></td>
+<td style="text-align: right;">49%</td>
+<td style="text-align: right;">≈1.81억</td>
+</tr>
+<tr>
+<td>강서구</td>
+<td style="text-align: right;">43</td>
+<td style="text-align: right;">12.80억</td>
+<td style="text-align: right;">6.20억</td>
+<td style="text-align: right;"><strong>6.69억</strong></td>
+<td style="text-align: right;">50%</td>
+<td style="text-align: right;">≈1.88억</td>
+</tr>
+<tr>
+<td>종로구</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">15.64억</td>
+<td style="text-align: right;">8.00억</td>
+<td style="text-align: right;"><strong>7.64억</strong></td>
+<td style="text-align: right;">48%</td>
+<td style="text-align: right;">≈4.16억</td>
+</tr>
+<tr>
+<td>영등포구</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">15.34억</td>
+<td style="text-align: right;">6.86억</td>
+<td style="text-align: right;"><strong>8.40억</strong></td>
+<td style="text-align: right;">46%</td>
+<td style="text-align: right;">≈4.75억</td>
+</tr>
+<tr>
+<td>동작구</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">16.95억</td>
+<td style="text-align: right;">7.38억</td>
+<td style="text-align: right;"><strong>9.68억</strong></td>
+<td style="text-align: right;">45%</td>
+<td style="text-align: right;">≈6.23억</td>
+</tr>
+<tr>
+<td>강동구</td>
+<td style="text-align: right;">43</td>
+<td style="text-align: right;">16.60억</td>
+<td style="text-align: right;">6.35억</td>
+<td style="text-align: right;"><strong>9.82억</strong></td>
+<td style="text-align: right;">41%</td>
+<td style="text-align: right;">≈5.87억</td>
+</tr>
+<tr>
+<td>중구</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">17.35억</td>
+<td style="text-align: right;">7.50억</td>
+<td style="text-align: right;"><strong>9.90억</strong></td>
+<td style="text-align: right;">43%</td>
+<td style="text-align: right;">≈6.48억</td>
+</tr>
+<tr>
+<td>마포구</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">18.21억</td>
+<td style="text-align: right;">7.75억</td>
+<td style="text-align: right;"><strong>10.03억</strong></td>
+<td style="text-align: right;">44%</td>
+<td style="text-align: right;">≈6.58억</td>
+</tr>
+<tr>
+<td>광진구</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">20.18억</td>
+<td style="text-align: right;">7.70억</td>
+<td style="text-align: right;"><strong>11.10억</strong></td>
+<td style="text-align: right;">40%</td>
+<td style="text-align: right;">≈7.70억</td>
+</tr>
+<tr>
+<td>송파구</td>
+<td style="text-align: right;">39</td>
+<td style="text-align: right;">19.00억</td>
+<td style="text-align: right;">7.46억</td>
+<td style="text-align: right;"><strong>11.55억</strong></td>
+<td style="text-align: right;">39%</td>
+<td style="text-align: right;">≈8.17억</td>
+</tr>
+<tr>
+<td>성동구</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">19.05억</td>
+<td style="text-align: right;">7.80억</td>
+<td style="text-align: right;"><strong>12.25억</strong></td>
+<td style="text-align: right;">41%</td>
+<td style="text-align: right;">≈8.84억</td>
+</tr>
+<tr>
+<td>용산구</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">22.56억</td>
+<td style="text-align: right;">9.25억</td>
+<td style="text-align: right;"><strong>13.09억</strong></td>
+<td style="text-align: right;">38%</td>
+<td style="text-align: right;">≈9.83억</td>
+</tr>
+<tr>
+<td>강남구</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">31.02억</td>
+<td style="text-align: right;">9.85억</td>
+<td style="text-align: right;"><strong>18.80억</strong></td>
+<td style="text-align: right;">39%</td>
+<td style="text-align: right;">≈17.80억</td>
+</tr>
+<tr>
+<td>서초구</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">34.20억</td>
+<td style="text-align: right;">13.40억</td>
+<td style="text-align: right;"><strong>22.05억</strong></td>
+<td style="text-align: right;">37%</td>
+<td style="text-align: right;">≈21.31억</td>
+</tr>
+</tbody>
+</table></div>
+<p>맨 위와 맨 아래가 7.7배 차이다. 구별 매매 중앙값 차이(도봉 7.09억과 서초 34.20억, 4.8배)보다 크다. 전세는 가장 낮은 도봉 4.45억과 서초 13.40억이 3배 차이인데, 매매는 그보다 훨씬 더 벌어져 있어서다.</p>
+<p><strong>대출 뒤 현금</strong>은 단지마다 "그 집에 전세로 살던 사람이 보증금을 돌려받아 그 집을 산다"고 놓고 계산한 값의 중앙값이다. 매매가에 취득세·지방교육세(85㎡ 이하 1주택 기준)를 더하고, 전세 보증금과 주택담보대출을 뺐다. 대출은 무주택자 규제지역 LTV 40%와 가격별 상한(15억 이하 6억, 25억 이하 4억, 그 위 2억) 가운데 작은 쪽으로 잡았다. 중개수수료와 이사비, DSR은 넣지 않았으니 ≈를 붙였다. 금천·도봉은 0 아래로 나왔는데, 보증금과 대출만으로 집값과 세금이 맞춰진다는 뜻이라 0으로 적었다.</p>
+<h2>같은 가격대로 묶으면 더 잘 보였다</h2>
+<p>구가 아니라 매매가 구간으로 다시 묶어 봤다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>매매 구간</th>
+<th style="text-align: right;">단지</th>
+<th style="text-align: right;">차액 중앙값</th>
+<th style="text-align: right;">전세가율</th>
+<th style="text-align: right;">대출 뒤 현금</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8억 미만</td>
+<td style="text-align: right;">76</td>
+<td style="text-align: right;">2.47억</td>
+<td style="text-align: right;">64%</td>
+<td style="text-align: right;">≈0</td>
+</tr>
+<tr>
+<td>8~10억</td>
+<td style="text-align: right;">111</td>
+<td style="text-align: right;">3.69억</td>
+<td style="text-align: right;">59%</td>
+<td style="text-align: right;">≈0.31억</td>
+</tr>
+<tr>
+<td>10~12억</td>
+<td style="text-align: right;">91</td>
+<td style="text-align: right;">5.13억</td>
+<td style="text-align: right;">54%</td>
+<td style="text-align: right;">≈1.04억</td>
+</tr>
+<tr>
+<td>12~15억</td>
+<td style="text-align: right;">138</td>
+<td style="text-align: right;">6.78억</td>
+<td style="text-align: right;">50%</td>
+<td style="text-align: right;">≈1.81억</td>
+</tr>
+<tr>
+<td>15~20억</td>
+<td style="text-align: right;">173</td>
+<td style="text-align: right;">9.70억</td>
+<td style="text-align: right;">44%</td>
+<td style="text-align: right;">≈6.26억</td>
+</tr>
+</tbody>
+</table></div>
+<p>집값이 9억에서 18억으로 두 배가 되면 차액은 2.6배가 됐다. 비싼 집일수록 전세가율이 낮아서, 차액이 집값보다 빨리 커진다.</p>
+<p>더 눈에 띈 건 15억 언저리였다. 매매 중앙값이 14~15억인 42곳과 15~16억인 43곳을 따로 떼어 봤다.</p>
+<ul>
+<li>14~15억: 매매 14.50억, 차액 7.39억, 대출 뒤 현금 <strong>≈2.10억</strong></li>
+<li>15~16억: 매매 15.34억, 차액 8.20억, 대출 뒤 현금 <strong>≈4.53억</strong></li>
+</ul>
+<p>집값은 8,400만 원, 차액은 8,100만 원 차이인데 들고 있어야 하는 현금은 2억 4천만 원 넘게 차이 났다. 15억을 넘는 순간 대출 상한이 6억에서 4억으로 내려가기 때문이다. 서울 84㎡ 단지의 41%가 이미 15억 위에 있다. 15억 근처 단지를 보는 사람은 이 경계를 먼저 계산해야 한다고 봤다.</p>
+<h2>같은 10~12억인데 차액이 작은 곳</h2>
+<p>같은 가격대 안에서도 차액은 3.8억에서 6억대까지 갈렸다. 10~12억 91곳 가운데 차액이 작은 여덟 곳이다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>단지</th>
+<th>구·동</th>
+<th style="text-align: right;">준공</th>
+<th style="text-align: right;">매매 중앙값 (건)</th>
+<th style="text-align: right;">전세 중앙값 (건)</th>
+<th style="text-align: right;">차액</th>
+<th style="text-align: right;">전세가율</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11110%7C%EB%AA%85%EB%A5%9C2%EA%B0%80%7C4">아남1</a></td>
+<td>종로 명륜2가</td>
+<td style="text-align: right;">1995</td>
+<td style="text-align: right;">11.50억 (25)</td>
+<td style="text-align: right;">7.70억 (20)</td>
+<td style="text-align: right;"><strong>3.80억</strong></td>
+<td style="text-align: right;">67%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11350%7C%EC%A4%91%EA%B3%84%EB%8F%99%7C587">양지마을(대림)1</a></td>
+<td>노원 중계동</td>
+<td style="text-align: right;">1998</td>
+<td style="text-align: right;">10.32억 (16)</td>
+<td style="text-align: right;">6.50억 (13)</td>
+<td style="text-align: right;"><strong>3.83억</strong></td>
+<td style="text-align: right;">63%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11230%7C%EB%8B%B5%EC%8B%AD%EB%A6%AC%EB%8F%99%7C1000">래미안엘파인아파트</a></td>
+<td>동대문 답십리동</td>
+<td style="text-align: right;">2011</td>
+<td style="text-align: right;">10.10억 (21)</td>
+<td style="text-align: right;">6.10억 (10)</td>
+<td style="text-align: right;"><strong>4.00억</strong></td>
+<td style="text-align: right;">60%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11410%7C%ED%99%8D%EC%A0%9C%EB%8F%99%7C460">인왕산현대</a></td>
+<td>서대문 홍제동</td>
+<td style="text-align: right;">2000</td>
+<td style="text-align: right;">10.04억 (18)</td>
+<td style="text-align: right;">6.00억 (13)</td>
+<td style="text-align: right;"><strong>4.04억</strong></td>
+<td style="text-align: right;">60%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11740%7C%EC%B2%9C%ED%98%B8%EB%8F%99%7C217-132">동아하이빌아파트</a></td>
+<td>강동 천호동</td>
+<td style="text-align: right;">2000</td>
+<td style="text-align: right;">10.51억 (8)</td>
+<td style="text-align: right;">6.30억 (11)</td>
+<td style="text-align: right;"><strong>4.21억</strong></td>
+<td style="text-align: right;">60%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11305%7C%EB%AF%B8%EC%95%84%EB%8F%99%7C1369">꿈의숲해링턴플레이스</a></td>
+<td>강북 미아동</td>
+<td style="text-align: right;">2019</td>
+<td style="text-align: right;">10.00억 (37)</td>
+<td style="text-align: right;">5.78억 (24)</td>
+<td style="text-align: right;"><strong>4.22억</strong></td>
+<td style="text-align: right;">58%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11290%7C%EC%82%BC%EC%84%A0%EB%8F%992%EA%B0%80%7C425">삼선푸르지오</a></td>
+<td>성북 삼선동2가</td>
+<td style="text-align: right;">2008</td>
+<td style="text-align: right;">10.25억 (24)</td>
+<td style="text-align: right;">6.00억 (19)</td>
+<td style="text-align: right;"><strong>4.25억</strong></td>
+<td style="text-align: right;">59%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11380%7C%EC%A7%84%EA%B4%80%EB%8F%99%7C62">은평스카이뷰자이</a></td>
+<td>은평 진관동</td>
+<td style="text-align: right;">2019</td>
+<td style="text-align: right;">11.80억 (31)</td>
+<td style="text-align: right;">7.50억 (27)</td>
+<td style="text-align: right;"><strong>4.30억</strong></td>
+<td style="text-align: right;">64%</td>
+</tr>
+</tbody>
+</table></div>
+<p>명륜동 아남1은 대학가라 전세 수요가 두터운 곳이고, 미아·진관·답십리는 2010년 이후 지은 단지다. 실제로 10~12억 안에서 2010년 이후 준공 26곳은 차액 중앙값이 4.80억(전세가율 57%), 2000년 이전 준공 22곳은 5.38억(50%)이었다. 같은 값이면 새 아파트가 전세를 더 잘 받았다.</p>
+<p>반대로 차액이 큰 쪽에는 1980년대 후반 준공 단지가 많았다. 신도림 미성(1987년, 6.25억)이나 상계주공3(1987년, 6.54억)처럼 재건축 기대가 매매가에만 실린 곳이다. 전세가율이 30%대인 단지 가운데는 장기전세 같은 공공임대가 섞여 보증금이 낮게 잡힌 곳도 있어 보여서, 그쪽 순위는 싣지 않았다.</p>
+<h2>감안할 것</h2>
+<ol>
+<li><strong>전세 중앙값에는 갱신 계약이 섞여 있다.</strong> 갱신은 인상률이 묶여 있어 지금 새로 계약하는 값보다 낮다. 실제 새 전세가로 보면 차액은 이보다 조금 작을 수 있다.</li>
+<li><strong>"대출 뒤 현금"은 단순 계산이다.</strong> LTV 40%와 가격별 상한만 넣었다. 실제 한도는 DSR과 소득, 은행이 보는 시세(KB시세·감정가)에 따라 줄 수 있다. 생애최초 같은 우대 조건도 은행에서 확인하자.</li>
+<li><strong>서울은 전세 끼고 사는 방식이 막혀 있다.</strong> 2025년 10월 15일부터 서울 전역 아파트가 토지거래허가구역이라, 허가를 받고 2년을 직접 살아야 한다. 이 글의 차액은 "전세 살다가 내 집으로 옮기는 사람"의 계산이지 갭투자 계산이 아니다. 서울 지정 기한은 올해 12월 31일까지이고, 이 글을 쓰는 지금(12월 15일) 연장 여부는 아직 발표 전이다.</li>
+<li><strong>표본이 작은 구가 있다.</strong> 종로(5곳)·중구(9곳)·용산(10곳)은 단지 수가 적어 한두 곳이 중앙값을 움직인다.</li>
+<li><strong>공공임대가 섞였을 수 있다.</strong> 이상해 보이는 8곳은 뺐지만, 분양과 임대가 같이 있는 단지가 남아 있을 수 있다.</li>
+</ol>
+<p>정리하면, 서울 84㎡에서 전세를 매매로 바꾸는 데 드는 차액은 중앙값 6.9억이었다. 노원·도봉·금천 같은 곳은 3억 안팎, 마포·송파·성동은 10억 넘게, 강남·서초는 20억 안팎이었다. 그리고 같은 가격대라면 15억 경계와 연식이 필요한 현금을 크게 갈랐다.</p>
+<p>단지 이름을 누르면 <a href="https://geuttaeneolma.com/">그땐 얼마? 지도</a>에서 평형별 매매·전세 추이를 바로 볼 수 있다. 강남3구만 따로 본 글은 <a href="https://geuttaeneolma.com/blog/2026-11-gangnam-jeonse/">강남3구에서 전세가율이 가장 높은 84㎡</a>에 있다.</p>
+<p><em>공개된 실거래 자료와 공동주택 관리정보를 정리한 글이며 투자 권유가 아니다. 대출 한도와 세금, 토지거래허가 요건은 개인 상황과 발표 시점에 따라 다르니 금융기관·구청·세무 전문가에게 확인하자.</em></p>]]></content:encoded></item>
     <item><title>역세권 프리미엄 노선별로 보니, 3호선 12%·9호선 2%</title><link>https://geuttaeneolma.com/blog/2026-12-line-premium/</link><guid>https://geuttaeneolma.com/blog/2026-12-line-premium/</guid><pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate><description>서울 아파트 2,036곳을 지하철 노선별로 나눠 실거래가를 봤다. 노선별 시세는 두 배 가까이 갈렸지만, 같은 동네에서 역이 붙여 주는 값은 노선마다 2~12%였고 비싼 노선이 더 붙지도 않았다.</description><content:encoded><![CDATA[<p><a href="https://geuttaeneolma.com/blog/2026-11-station-premium/">역세권 프리미엄 글</a>을 쓰고 나서 가장 많이 남은 질문은 "그럼 노선은?"이었다. 같은 역 5분이라도 2호선이나 9호선 역과 경전철 역은 값이 다를 것 같다. 나도 그 글 끝에 "따로 볼 만한 주제"라고 적어 뒀다.</p>
 <p>그래서 서울 아파트를 가장 가까운 역의 노선으로 나눠 두 가지를 봤다. 하나는 노선별 역세권 아파트가 <strong>얼마에 거래되나</strong>, 다른 하나는 같은 동네 안에서 그 노선 역이 <strong>얼마를 더 붙여 주나</strong>다.</p>
 <p>결과부터 적는다. 노선별 시세는 크게 갈렸다. 3호선 역 10분 이내 단지의 전용 3.3㎡당 중앙값은 6,770만 원, 1호선은 3,503만 원으로 두 배 가까웠다. 그런데 <strong>같은 동에서 역 10분 이내가 10분 밖보다 비싼 정도는 3호선 +12.5%, 9호선 +1.9%였다.</strong> 서울 전체로는 +11.2%였다. 비싼 노선이 프리미엄도 큰 건 아니었다.</p>
