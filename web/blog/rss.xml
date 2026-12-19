@@ -5,6 +5,274 @@
     <link>https://geuttaeneolma.com/blog/</link>
     <description>그땐 얼마?의 서울·경기 아파트 실거래가 데이터로 단지를 들여다보는 글</description>
     <language>ko</language>
+    <item><title>로얄동은 얼마나 더 비쌀까, 2년 뒤엔 1%p 남았다</title><link>https://geuttaeneolma.com/blog/2026-12-royal-dong/</link><guid>https://geuttaeneolma.com/blog/2026-12-royal-dong/</guid><pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate><description>같은 단지·같은 평형 26만 건을 동별로 나눠 봤다. 2023~24년 가장 비싸게 팔린 동과 가장 싸게 팔린 동의 차이는 5.2%p였는데, 2025~26년에 같은 두 동을 다시 재니 1.2%p만 남았다.</description><content:encoded><![CDATA[<p>같은 단지 안에서도 "그 동은 로얄동이라 비싸요"라는 말을 자주 듣는다. 앞이 트인 동, 단지 한가운데 동, 역에서 가까운 동. 지난번 <a href="/blog/2026-11-first-floor/">1층 글</a>을 쓰면서 "동 위치는 반영하지 못했다"고 적어 뒀는데, 그게 계속 마음에 걸렸다.</p>
+<p>마침 국토부 실거래 자료에 2023년부터 동 번호가 들어온다. 그래서 그땐 얼마? 데이터로 같은 단지, 같은 평형을 동별로 나눠서 쟀다.</p>
+<p>결론부터 쓰면, <strong>로얄동처럼 보이는 차이는 대부분 표본이 적어서 생긴 착시였다.</strong> 2023~24년에 가장 비싸게 팔린 동과 가장 싸게 팔린 동의 차이는 단지마다 중앙값 5.2%p였다. 그런데 2025~26년에 <strong>같은 두 동</strong>을 다시 재 보니 차이가 1.2%p로 줄었다. 처음 보인 차이의 5분의 1만 남은 셈이다. 그리고 셋 중 한 곳(34%)은 순서가 아예 뒤집혔다.</p>
+<h2>어떻게 비교했나</h2>
+<ul>
+<li>대상은 서울·경기 아파트의 2023년 1월~2026년 12월 18일 계약분 실거래다. 직거래와 해제된 거래는 뺐다. 동 번호가 비어 있는 거래도 뺐다.</li>
+<li>층 효과를 지우려고 <strong>5층 이상, 그 단지 최상층 아래</strong> 거래만 썼다. 1~4층이 싸다는 건 지난 글에서 확인했으니, 저층이 많은 동이 "싼 동"으로 잡히지 않게 하려는 것이다.</li>
+<li>거래 한 건마다 <strong>같은 단지, 같은 평형(전용 ±2㎡), 계약일 앞뒤 6개월</strong> 안의 다른 거래 중앙값을 "기준가"로 잡고, 기준가보다 몇 % 높게 팔렸는지 계산했다. 기준가에는 모든 동이 섞여 있으니, 한 동의 중앙값은 "그 동이 단지 평균보다 얼마나 비싸게 팔리나"가 된다.</li>
+<li>동마다 거래가 5건 이상, 그런 동이 3개 이상인 단지·평형만 남겼다. 그렇게 <strong>2,932개 단지, 4,195개 단지·평형, 동 23,345개, 거래 25만 8천 건</strong>이 남았다. 동 하나에 거래는 중앙값 9건이다.</li>
+<li>같은 데이터에서 동 이름표만 무작위로 섞어 같은 계산을 20번 했다. 동과 값이 아무 상관이 없어도 "동 간 차이"가 얼마나 생기는지 보려는 것이다.</li>
+</ul>
+<h2>차이는 있었다. 다만 대부분은 우연으로도 생기는 크기였다</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>구분</th>
+<th style="text-align: right;">단지·평형</th>
+<th style="text-align: right;">최고-최저 동</th>
+<th style="text-align: right;">이름표 섞으면</th>
+<th style="text-align: right;">1위 동 (23~24 → 25~26)</th>
+<th style="text-align: right;">꼴찌 동 (23~24 → 25~26)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>전체</td>
+<td style="text-align: right;">4,195</td>
+<td style="text-align: right;">4.5%p</td>
+<td style="text-align: right;">3.7%p</td>
+<td style="text-align: right;">+2.4% → +0.9%</td>
+<td style="text-align: right;">-2.6% → -0.2%</td>
+</tr>
+<tr>
+<td>서울</td>
+<td style="text-align: right;">1,058</td>
+<td style="text-align: right;">4.3%p</td>
+<td style="text-align: right;">3.7%p</td>
+<td style="text-align: right;">+2.3% → +1.2%</td>
+<td style="text-align: right;">-2.8% → +0.1%</td>
+</tr>
+<tr>
+<td>경기</td>
+<td style="text-align: right;">3,137</td>
+<td style="text-align: right;">4.5%p</td>
+<td style="text-align: right;">3.6%p</td>
+<td style="text-align: right;">+2.5% → +0.8%</td>
+<td style="text-align: right;">-2.6% → -0.4%</td>
+</tr>
+<tr>
+<td>서울 84㎡</td>
+<td style="text-align: right;">460</td>
+<td style="text-align: right;">4.9%p</td>
+<td style="text-align: right;">4.1%p</td>
+<td style="text-align: right;">+2.6% → +1.1%</td>
+<td style="text-align: right;">-3.1% → +0.0%</td>
+</tr>
+</tbody>
+</table></div>
+<p>표에서 "최고-최저 동"은 한 단지·평형 안에서 가장 비싸게 팔린 동과 가장 싸게 팔린 동의 차이다. 한 단지·평형 안에서 가장 비싸게 팔린 동과 가장 싸게 팔린 동은 중앙값 4.5%p 차이가 났다. 서울 84㎡로 좁히면 4.9%p, 금액으로 5,400만 원쯤이다. 숫자만 보면 "로얄동 프리미엄 5%"라고 써도 될 것 같았다.</p>
+<p>그런데 동 이름표를 무작위로 섞어도 3.7%p가 나왔다. 동마다 거래가 열 건 안팎이면, 그중 한두 건이 수리된 집이거나 급매이기만 해도 그 동의 중앙값이 몇 % 흔들린다. 동이 많을수록 "제일 비싼 동"과 "제일 싼 동"은 더 극단적인 우연을 뽑게 된다. 실제 차이 4.5%p에서 우연으로 생기는 3.7%p를 빼면, 동 위치가 만든 몫은 1%p 안팎이었다.</p>
+<p>시간을 나눠서 본 결과도 같았다. 2023~24년 거래로 1위 동을 고르면 그 동은 단지보다 2.4% 비쌌다. 같은 동을 2025~26년 거래로 다시 재면 0.9%였다. 꼴찌 동은 -2.6%에서 -0.2%로, 거의 단지 평균으로 돌아왔다. 두 동의 차이는 5.2%p에서 1.2%p가 됐다. 다음에도 그 동이 1위 동보다 싸게 팔린 경우가 34%였다.</p>
+<p>내가 보기에 이게 이 글의 핵심이다. <strong>최근 몇 건만 보고 "이 동이 로얄동"이라고 판단하면, 그 차이의 대부분은 다음 거래에서 사라진다.</strong></p>
+<h2>그래도 큰 단지에서는 조금 더 남았다</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>구분</th>
+<th style="text-align: right;">단지·평형</th>
+<th style="text-align: right;">최고-최저 동</th>
+<th style="text-align: right;">이름표 섞으면</th>
+<th style="text-align: right;">1위 동 (23~24 → 25~26)</th>
+<th style="text-align: right;">꼴찌 동 (23~24 → 25~26)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>동 3~4개</td>
+<td style="text-align: right;">2,017</td>
+<td style="text-align: right;">3.5%p</td>
+<td style="text-align: right;">2.9%p</td>
+<td style="text-align: right;">+1.7% → +0.6%</td>
+<td style="text-align: right;">-1.9% → +0.0%</td>
+</tr>
+<tr>
+<td>동 5~9개</td>
+<td style="text-align: right;">1,804</td>
+<td style="text-align: right;">5.0%p</td>
+<td style="text-align: right;">4.1%p</td>
+<td style="text-align: right;">+2.6% → +0.9%</td>
+<td style="text-align: right;">-2.8% → -0.3%</td>
+</tr>
+<tr>
+<td>동 10개 이상</td>
+<td style="text-align: right;">374</td>
+<td style="text-align: right;">7.2%p</td>
+<td style="text-align: right;">5.2%p</td>
+<td style="text-align: right;">+3.7% → +1.5%</td>
+<td style="text-align: right;">-3.9% → -0.8%</td>
+</tr>
+</tbody>
+</table></div>
+<p>동이 10개 넘는 단지에서는 차이가 7.2%p, 섞었을 때 5.2%p로 실제 몫이 2%p쯤 됐다. 2025~26년에 다시 재도 1위 동과 꼴찌 동 차이가 2.2%p 남았고, 1위 동이 꼴찌 동보다 여전히 비싼 경우가 76%였다. 단지가 크면 한강이나 공원이 보이는 동과 안쪽 동, 역 쪽 출입구 앞 동과 끝 동처럼 위치 차이가 실제로 커진다. 동 3~4개짜리 단지는 거의 차이가 없었다.</p>
+<p>연식이나 값으로 나눈 차이는 크지 않았다. 기준가 20억 이상(123개 단지·평형)이 6.3%p로 가장 컸지만, 섞었을 때도 5.2%p라 남는 몫은 비슷했다.</p>
+<h2>서울 대단지 10곳, 2년 전 1위 동은 지금도 1위일까</h2>
+<p>3,000세대 이상 서울 단지 중 거래가 많은 10곳을 골라 2023~24년 1위 동과 꼴찌 동을 뽑고, 2025~26년 거래로 다시 쟀다. 두 기간 모두 거래가 3건 이상인 동만 비교했다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>단지</th>
+<th style="text-align: right;">평형</th>
+<th style="text-align: right;">비교한 동</th>
+<th style="text-align: right;">거래</th>
+<th style="text-align: right;">2023~24 1위 vs 꼴찌</th>
+<th style="text-align: right;">2025~26 같은 두 동</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11710%7C%EA%B0%80%EB%9D%BD%EB%8F%99%7C913">헬리오시티</a></td>
+<td style="text-align: right;">84㎡</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">471</td>
+<td style="text-align: right;">8.7%p</td>
+<td style="text-align: right;">+7.7%p</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11710%7C%EC%8B%A0%EC%B2%9C%EB%8F%99%7C17">파크리오</a></td>
+<td style="text-align: right;">84㎡</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">459</td>
+<td style="text-align: right;">13.9%p</td>
+<td style="text-align: right;">+7.1%p</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11740%7C%EA%B3%A0%EB%8D%95%EB%8F%99%7C693">고덕그라시움</a></td>
+<td style="text-align: right;">59㎡</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">306</td>
+<td style="text-align: right;">9.4%p</td>
+<td style="text-align: right;">+9.6%p</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11710%7C%EC%9E%A0%EC%8B%A4%EB%8F%99%7C22">리센츠</a></td>
+<td style="text-align: right;">84㎡</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">300</td>
+<td style="text-align: right;">10.9%p</td>
+<td style="text-align: right;"><strong>-5.8%p</strong></td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11740%7C%EC%83%81%EC%9D%BC%EB%8F%99%7C519">고덕아르테온</a></td>
+<td style="text-align: right;">84㎡</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: right;">258</td>
+<td style="text-align: right;">15.4%p</td>
+<td style="text-align: right;">+5.9%p</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11305%7C%EB%AF%B8%EC%95%84%EB%8F%99%7C1353">에스케이북한산시티</a></td>
+<td style="text-align: right;">59㎡</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">244</td>
+<td style="text-align: right;">8.5%p</td>
+<td style="text-align: right;">+8.1%p</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11710%7C%EC%9E%A0%EC%8B%A4%EB%8F%99%7C19">잠실엘스</a></td>
+<td style="text-align: right;">84㎡</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">239</td>
+<td style="text-align: right;">8.0%p</td>
+<td style="text-align: right;"><strong>-6.9%p</strong></td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11740%7C%EA%B3%A0%EB%8D%95%EB%8F%99%7C688">래미안힐스테이트고덕</a></td>
+<td style="text-align: right;">84㎡</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">220</td>
+<td style="text-align: right;">14.5%p</td>
+<td style="text-align: right;">+14.4%p</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11710%7C%EC%9E%A0%EC%8B%A4%EB%8F%99%7C35">트리지움</a></td>
+<td style="text-align: right;">84㎡</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">189</td>
+<td style="text-align: right;">11.5%p</td>
+<td style="text-align: right;">+5.8%p</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11410%7C%EB%82%A8%EA%B0%80%EC%A2%8C%EB%8F%99%7C385%2311410-4479">DMC파크뷰자이1단지</a></td>
+<td style="text-align: right;">84㎡</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">177</td>
+<td style="text-align: right;">12.2%p</td>
+<td style="text-align: right;">+6.7%p</td>
+</tr>
+</tbody>
+</table></div>
+<p>8곳은 2년 뒤에도 1위 동이 꼴찌 동보다 비쌌다. <a href="https://geuttaeneolma.com/#k=11740%7C%EA%B3%A0%EB%8D%95%EB%8F%99%7C688">래미안힐스테이트고덕</a>과 고덕그라시움 59㎡는 차이가 거의 그대로 유지됐다. 큰 단지에서는 로얄동이 실제로 있다고 봐도 될 것 같다.</p>
+<p>반대로 잠실의 리센츠와 잠실엘스는 2년 전 1위 동이 2025~26년에는 꼴찌 동보다 6~7% 싸게 팔렸다. 잠실 대장 단지에서도 동별 순위가 이렇게 흔들린다는 게 나는 꽤 의외였다. 한 동에 1년 거래가 한 손에 꼽히는 수준이면, 그해 어느 집이 나왔느냐가 동 순위를 정해 버린다.</p>
+<p>이 표의 숫자는 동마다 반년~2년 거래 몇 건씩으로 낸 값이라 흔들림이 크다. 어느 동이 로얄동인지 판정하는 표로 쓰지는 않았으면 한다.</p>
+<h2>동 차이가 2년 내내 크게 유지된 곳도 있었다</h2>
+<p>2025~26년에 다시 재도 1위 동과 꼴찌 동 차이가 10%p 이상 남은 단지·평형은 전체의 4%였다. 동마다 거래가 8건 이상이고, 두 기간의 동 순위가 비슷하며, 가장 비싼 동과 가장 싼 동의 층 차이가 3층 이내인 곳 중 몇 곳을 옮긴다. 아래 숫자는 2023~26년 전체 거래 기준이다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>단지</th>
+<th>구·동</th>
+<th style="text-align: right;">평형</th>
+<th>가장 비싼 동</th>
+<th>가장 싼 동</th>
+<th style="text-align: right;">차이</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=41390%7C%EB%B0%B0%EA%B3%A7%EB%8F%99%7C5">시흥배곧중흥에스-클래스</a></td>
+<td>시흥시 배곧동</td>
+<td style="text-align: right;">85㎡</td>
+<td>111동 +14.2% (14건)</td>
+<td>119동 -6.7% (9건)</td>
+<td style="text-align: right;">20.9%p</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11140%7C%EC%8B%A0%EB%8B%B9%EB%8F%99%7C842">약수하이츠</a></td>
+<td>중구 신당동</td>
+<td style="text-align: right;">58㎡</td>
+<td>109동 +12.4% (13건)</td>
+<td>116동 -7.0% (27건)</td>
+<td style="text-align: right;">19.4%p</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=41590%7C%EC%86%A1%EB%8F%99%7C694">동탄린스트라우스더레이크</a></td>
+<td>화성시 송동</td>
+<td style="text-align: right;">99㎡</td>
+<td>103동 +12.9% (8건)</td>
+<td>106동 -5.5% (8건)</td>
+<td style="text-align: right;">18.4%p</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11290%7C%EC%A0%95%EB%A6%89%EB%8F%99%7C239">정릉풍림아이원</a></td>
+<td>성북구 정릉동</td>
+<td style="text-align: right;">60㎡</td>
+<td>122동 +15.4% (11건)</td>
+<td>125동 -2.0% (37건)</td>
+<td style="text-align: right;">17.4%p</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=41465%7C%EC%83%81%ED%98%84%EB%8F%99%7C850">만현마을쌍용1차</a></td>
+<td>용인시 상현동</td>
+<td style="text-align: right;">85㎡</td>
+<td>701동 +8.9% (16건)</td>
+<td>711동 -5.9% (17건)</td>
+<td style="text-align: right;">14.8%p</td>
+</tr>
+</tbody>
+</table></div>
+<p>배곧과 동탄 레이크 단지는 바다나 호수 쪽 조망이 동마다 다를 수 있는 입지다. 111동·103동이 실제로 그런 동인지까지는 확인하지 못했지만, 이런 단지에서는 동 위치가 값을 꽤 크게 나누는 것으로 보인다. 다만 이 표에 오른 단지 중에는 같은 전용면적이라도 동마다 평면(판상형·타워형, 계단식·복도식)이 다른 경우가 섞여 있을 수 있다. 그럴 때는 "동 차이"가 사실은 "타입 차이"다.</p>
+<h2>감안할 것</h2>
+<ol>
+<li><strong>동 번호는 2023년 이후 거래에만 있다.</strong> 그래서 4년이 안 되는 자료이고, 2026년 거래는 아직 동 번호가 빠진 건이 많다.</li>
+<li><strong>같은 동 안에서도 라인(호)과 향이 다르다.</strong> 이 글은 동 단위까지만 봤다. 같은 동의 남향 라인과 북향 라인 차이는 동 평균 안에 섞여 있다.</li>
+<li><strong>같은 전용면적이 같은 집은 아니다.</strong> 평면 타입이 동마다 다르면 그 차이가 동 차이로 잡힌다.</li>
+<li><strong>1위 동을 고르는 순간 우연도 같이 고른다.</strong> 동이 많을수록 "가장 비싼 동"은 운 좋은 몇 건 덕분일 가능성이 커진다. 이 글에서 2년을 나눠 다시 잰 이유다.</li>
+</ol>
+<p>정리하면, 같은 단지 같은 평형에서 동이 다르다고 값이 갈리는 몫은 보통 1%p 안팎이었다. 동이 10개 넘는 대단지에서는 2%p쯤 남았고, 호수·바다처럼 눈에 보이는 조망 차이가 있는 단지는 그보다 훨씬 컸다. 중개사가 "로얄동이라 5천 더"라고 하면, 그 동의 최근 몇 건이 아니라 2~3년 치 거래를 같이 놓고 보는 게 맞겠다.</p>
+<p><em>공개된 실거래 자료를 정리한 글이며 투자 권유가 아니다.</em></p>]]></content:encoded></item>
     <item><title>역세권 프리미엄 노선별로 보니, 3호선 12%·9호선 2%</title><link>https://geuttaeneolma.com/blog/2026-12-line-premium/</link><guid>https://geuttaeneolma.com/blog/2026-12-line-premium/</guid><pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate><description>서울 아파트 2,036곳을 지하철 노선별로 나눠 실거래가를 봤다. 노선별 시세는 두 배 가까이 갈렸지만, 같은 동네에서 역이 붙여 주는 값은 노선마다 2~12%였고 비싼 노선이 더 붙지도 않았다.</description><content:encoded><![CDATA[<p><a href="https://geuttaeneolma.com/blog/2026-11-station-premium/">역세권 프리미엄 글</a>을 쓰고 나서 가장 많이 남은 질문은 "그럼 노선은?"이었다. 같은 역 5분이라도 2호선이나 9호선 역과 경전철 역은 값이 다를 것 같다. 나도 그 글 끝에 "따로 볼 만한 주제"라고 적어 뒀다.</p>
 <p>그래서 서울 아파트를 가장 가까운 역의 노선으로 나눠 두 가지를 봤다. 하나는 노선별 역세권 아파트가 <strong>얼마에 거래되나</strong>, 다른 하나는 같은 동네 안에서 그 노선 역이 <strong>얼마를 더 붙여 주나</strong>다.</p>
 <p>결과부터 적는다. 노선별 시세는 크게 갈렸다. 3호선 역 10분 이내 단지의 전용 3.3㎡당 중앙값은 6,770만 원, 1호선은 3,503만 원으로 두 배 가까웠다. 그런데 <strong>같은 동에서 역 10분 이내가 10분 밖보다 비싼 정도는 3호선 +12.5%, 9호선 +1.9%였다.</strong> 서울 전체로는 +11.2%였다. 비싼 노선이 프리미엄도 큰 건 아니었다.</p>
