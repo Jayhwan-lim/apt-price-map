@@ -5,6 +5,291 @@
     <link>https://geuttaeneolma.com/blog/</link>
     <description>그땐 얼마?의 서울·경기 아파트 실거래가 데이터로 단지를 들여다보는 글</description>
     <language>ko</language>
+    <item><title>대지지분 많은 아파트는 비쌀까, 30년 넘은 단지에서 갈렸다</title><link>https://geuttaeneolma.com/blog/2026-12-land-share/</link><guid>https://geuttaeneolma.com/blog/2026-12-land-share/</guid><pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate><description>같은 동네·비슷한 연식에서 대지지분이 1.5배 많은 단지는 얼마나 비쌀까. 서울·경기 4,196곳을 맞대 보니 30년 넘은 단지만 매매가 6~10% 높았고, 전세는 1~2% 차이였다.</description><content:encoded><![CDATA[<p>구축 아파트를 보러 다니면 꼭 듣는 말이 있다. "여기는 대지지분이 커서 나중에 재건축하면 좋다." 땅을 많이 가진 집이 더 비싸야 한다는 건 직관적으로 맞는 말 같다. 그런데 실제 실거래가에도 그 값이 붙어 있을까. 궁금해서 같은 동네 안에서 땅을 많이 주는 단지와 적게 주는 단지를 맞대 봤다.</p>
+<p>결론부터 쓰면, <strong>값이 붙는 건 30년 넘은 단지뿐이었다.</strong> 같은 동·비슷한 연식에서 대지지분이 1.5배쯤 많은 단지는 매매가가 <strong>경기 +9.7%, 서울 +5.7%</strong> 높았다. 그런데 같은 단지들의 전세는 <strong>+2.3%, +1.0%</strong> 차이에 그쳤다. 살기 좋은 값이 아니라 재건축 기대가 매매가에만 붙어 있다는 뜻으로 읽었다. 1997년 이후 지은 단지로 내려오면 서울은 차이가 거의 0이 됐고, 2011년 이후 신축은 오히려 땅이 많은 쪽이 조금 쌌다.</p>
+<h2>어떻게 쟀나</h2>
+<ul>
+<li><strong>대지지분 비율</strong>은 전용면적 1㎡당 대지지분(㎡)이다. 전용 50~100㎡ 평형의 건축물대장·공동주택관리정보 값을 썼다. 84㎡에 대지지분 12평(약 40㎡)이면 0.47쯤 된다.</li>
+<li>대장에 대지지분이 없어 지도에서 용적률로 거꾸로 추정한 단지(지도에 ≈로 표시되는 곳)는 <strong>전부 뺐다.</strong> 대지지분과 용적률이 서로 맞지 않는 단지(대장의 필지가 엇갈린 경우)도 뺐다. 같은 단지가 이름만 달리 두 번 잡힌 경우는 하나로 합쳤다. 주상복합(용적률 500% 초과)도 뺐다.</li>
+<li><strong>가격</strong>은 최근 1년(2025년 12월 21일~2026년 12월 신고분) 전용 50~100㎡ 거래에서 직거래·해제 건을 뺀 전용 3.3㎡당 중앙값이다. 거래가 5건 이상인 단지만 넣었다.</li>
+<li>남은 건 <strong>서울 1,349곳(거래 2만 3,942건), 경기 2,847곳(8만 3,205건)</strong>이다.</li>
+<li>비교는 <strong>같은 법정동, 준공 ±5년, 같은 세대수 구간(300 미만·300~999·1,000 이상)</strong> 안에서만 했다. 어떤 단지 옆에 대지지분 비율이 1.3배 이상인 단지가 있으면 그 "땅 많은 이웃"이 몇 % 비싼지 쟀다. 30년 넘은 단지의 짝에서 땅 차이는 중앙값 1.5배였다.</li>
+</ul>
+<h2>30년 넘은 단지만 차이가 났다</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>준공</th>
+<th style="text-align: right;">서울 짝</th>
+<th style="text-align: right;">서울 매매</th>
+<th style="text-align: right;">서울 전세</th>
+<th style="text-align: right;">경기 짝</th>
+<th style="text-align: right;">경기 매매</th>
+<th style="text-align: right;">경기 전세</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1996년 이전 (30년+)</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;"><strong>+5.7%</strong></td>
+<td style="text-align: right;">+1.0%</td>
+<td style="text-align: right;">61</td>
+<td style="text-align: right;"><strong>+9.7%</strong></td>
+<td style="text-align: right;">+2.3%</td>
+</tr>
+<tr>
+<td>1997~2010년</td>
+<td style="text-align: right;">230</td>
+<td style="text-align: right;">+1.4%</td>
+<td style="text-align: right;">+1.3%</td>
+<td style="text-align: right;">236</td>
+<td style="text-align: right;">+5.9%</td>
+<td style="text-align: right;">+6.8%</td>
+</tr>
+<tr>
+<td>2011년 이후</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">61</td>
+<td style="text-align: right;">-1.9%</td>
+<td style="text-align: right;">-4.7%</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>땅 많은 이웃 단지가 기준 단지보다 비싼 정도의 중앙값. 서울 2011년 이후는 짝이 7개뿐이라 비웠다.</em></p>
+<p>표에서 두 가지가 눈에 들어왔다.</p>
+<p>첫째, 연식이 내려올수록 대지지분 값이 줄었다. 경기는 30년+ +9.7% → 1997~2010년 +5.9% → 신축 -1.9%였다. 서울은 30년+ +5.7%에서 1997~2010년 +1.4%로 떨어졌다.</p>
+<p>둘째, 30년 넘은 단지는 매매와 전세가 따로 놀았다. 경기에서 매매는 9.7% 비싼데 전세는 2.3%만 비쌌다. 전세는 2년 살아 보는 값이다. 땅이 넓어서 동 간격이 넓고 단지가 쾌적하다면 전세에도 그 값이 붙었어야 한다. 그런데 거의 안 붙었다. 나머지 7%포인트 남짓은 "언젠가 재건축하면 땅이 돈이 된다"는 기대값으로 보는 게 자연스러웠다.</p>
+<p>반대로 경기 1997~2010년 단지는 매매 +5.9%, 전세 +6.8%로 비슷했다. 이쪽은 재건축보다는 저밀도 단지의 살기 좋은 값으로 읽힌다.</p>
+<h2>회귀로 다시 봐도 순서는 같았다</h2>
+<p>짝짓기는 짝이 적으면 몇몇 동네가 결과를 흔든다. 그래서 같은 데이터로 동·준공 5년 구간·세대수 구간을 모두 넣은 회귀도 돌려 봤다. 대지지분이 30% 많을 때 가격이 몇 % 달라지는지다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>준공</th>
+<th style="text-align: right;">서울</th>
+<th style="text-align: right;">경기</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1996년 이전 (30년+)</td>
+<td style="text-align: right;">+2.9% (220곳)</td>
+<td style="text-align: right;"><strong>+8.1%</strong> (421곳)</td>
+</tr>
+<tr>
+<td>1997~2010년</td>
+<td style="text-align: right;">-0.2% (931곳)</td>
+<td style="text-align: right;">+3.2% (1,610곳)</td>
+</tr>
+<tr>
+<td>2011년 이후</td>
+<td style="text-align: right;">-7.4% (198곳)</td>
+<td style="text-align: right;">-2.5% (816곳)</td>
+</tr>
+</tbody>
+</table></div>
+<p>크기는 짝짓기보다 작게 나왔지만 순서는 그대로였다. 30년 넘은 단지에서 가장 크고, 신축으로 갈수록 0 아래로 내려간다. 서울 구축은 +2.9~5.7% 사이로, 생각보다 작았다.</p>
+<p>신축에서 땅이 많은 쪽이 오히려 싼 건 처음엔 의외였다. 짐작하기로는, 같은 동에서 용적률이 낮은 신축은 높이 제한이 걸린 블록이거나 동네 가장자리 쪽인 경우가 많을 것 같다. 어느 쪽이든 재건축까지 수십 년 남은 신축에서는 대지지분보다 위치와 층·조망이 값을 정한다고 보는 게 숫자와 맞았다.</p>
+<h2>일원동: 땅 두 배, 값은 3~5%</h2>
+<p>숫자를 단지로 보면 더 실감이 났다. 강남구 일원동에 비슷한 시기(1993~94년)에 지은 단지 셋이 있다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>단지</th>
+<th style="text-align: right;">준공</th>
+<th style="text-align: right;">세대수</th>
+<th style="text-align: right;">용적률</th>
+<th style="text-align: right;">84㎡ 대지지분</th>
+<th style="text-align: right;">전용 3.3㎡당</th>
+<th style="text-align: right;">거래</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11680%7C%EC%9D%BC%EC%9B%90%EB%8F%99%7C719">푸른마을</a></td>
+<td style="text-align: right;">1994</td>
+<td style="text-align: right;">930</td>
+<td style="text-align: right;">248%</td>
+<td style="text-align: right;">12.7평</td>
+<td style="text-align: right;">1.16억</td>
+<td style="text-align: right;">31</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11680%7C%EC%9D%BC%EC%9B%90%EB%8F%99%7C731">한솔마을</a></td>
+<td style="text-align: right;">1994</td>
+<td style="text-align: right;">570</td>
+<td style="text-align: right;">108%</td>
+<td style="text-align: right;">26.6평</td>
+<td style="text-align: right;">1.19억</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11680%7C%EC%9D%BC%EC%9B%90%EB%8F%99%7C734">상록수</a></td>
+<td style="text-align: right;">1993</td>
+<td style="text-align: right;">740</td>
+<td style="text-align: right;">109%</td>
+<td style="text-align: right;">27.3평</td>
+<td style="text-align: right;">1.22억</td>
+<td style="text-align: right;">5</td>
+</tr>
+</tbody>
+</table></div>
+<p>한솔마을과 상록수는 84㎡ 한 채에 땅이 27평 안팎이다. 푸른마을의 두 배가 넘는다. 그런데 전용 3.3㎡당 가격은 3~5% 높을 뿐이었다. 땅을 15평 더 받는데 값은 84㎡ 기준 1억 안팎 차이다. 이 동네 기준으로 땅 1평 값이 1억을 훌쩍 넘는다는 걸 생각하면, 시장은 "남는 땅"을 거의 액면대로 쳐주지 않고 있었다.</p>
+<p>경기 분당 구미동도 비슷했다. 1995년에 같이 입주한 <a href="https://geuttaeneolma.com/#k=41135%7C%EA%B5%AC%EB%AF%B8%EB%8F%99%7C66">까치마을3단지(신원)</a>는 대지지분 비율이 0.53, <a href="https://geuttaeneolma.com/#k=41135%7C%EA%B5%AC%EB%AF%B8%EB%8F%99%7C77">까치마을1단지(대우롯데선경)</a>는 0.82로 1.5배다. 3.3㎡당 가격은 7,744만 원 대 7,990만 원으로 3% 차이였다. 같은 동 <a href="https://geuttaeneolma.com/#k=41135%7C%EA%B5%AC%EB%AF%B8%EB%8F%99%7C212">무지개12단지(주공)</a>는 비율 0.86으로 땅이 더 많은데 6,200만 원이었다. 땅 말고도 역 거리, 평형 구성, 학교가 값을 가른다.</p>
+<h2>서울 30년+ 단지 중 84㎡ 대지지분이 큰 곳</h2>
+<p>참고로 서울에서 1996년 이전에 지은 300세대 이상 단지 가운데 84㎡ 대지지분이 큰 곳을 뽑아 봤다(대장 값이 있는 곳만).</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>단지</th>
+<th>위치</th>
+<th style="text-align: right;">준공</th>
+<th style="text-align: right;">세대수</th>
+<th style="text-align: right;">용적률</th>
+<th style="text-align: right;">84㎡ 대지지분</th>
+<th style="text-align: right;">전용 3.3㎡당</th>
+<th style="text-align: right;">거래</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>상록수</td>
+<td>강남 일원동</td>
+<td style="text-align: right;">1993</td>
+<td style="text-align: right;">740</td>
+<td style="text-align: right;">109%</td>
+<td style="text-align: right;">27.3평</td>
+<td style="text-align: right;">1.22억</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11170%7C%EC%9D%B4%ED%83%9C%EC%9B%90%EB%8F%99%7C729">남산대림</a></td>
+<td>용산 이태원동</td>
+<td style="text-align: right;">1994</td>
+<td style="text-align: right;">400</td>
+<td style="text-align: right;">107%</td>
+<td style="text-align: right;">26.8평</td>
+<td style="text-align: right;">0.97억</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr>
+<td>한솔마을</td>
+<td>강남 일원동</td>
+<td style="text-align: right;">1994</td>
+<td style="text-align: right;">570</td>
+<td style="text-align: right;">108%</td>
+<td style="text-align: right;">26.6평</td>
+<td style="text-align: right;">1.19억</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11350%7C%EA%B3%B5%EB%A6%89%EB%8F%99%7C742">효성</a></td>
+<td>노원 공릉동</td>
+<td style="text-align: right;">1995</td>
+<td style="text-align: right;">340</td>
+<td style="text-align: right;">120%</td>
+<td style="text-align: right;">23.8평</td>
+<td style="text-align: right;">0.32억</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11380%7C%EC%8B%A0%EC%82%AC%EB%8F%99%7C140-1">미성</a></td>
+<td>은평 신사동</td>
+<td style="text-align: right;">1987</td>
+<td style="text-align: right;">570</td>
+<td style="text-align: right;">185%</td>
+<td style="text-align: right;">17.6평</td>
+<td style="text-align: right;">0.32억</td>
+<td style="text-align: right;">31</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11740%7C%EB%AA%85%EC%9D%BC%EB%8F%99%7C257">고덕주공9</a></td>
+<td>강동 명일동</td>
+<td style="text-align: right;">1985</td>
+<td style="text-align: right;">1,320</td>
+<td style="text-align: right;">181%</td>
+<td style="text-align: right;">16.8평</td>
+<td style="text-align: right;">0.69억</td>
+<td style="text-align: right;">27</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11740%7C%EB%AA%85%EC%9D%BC%EB%8F%99%7C54">한양</a></td>
+<td>강동 명일동</td>
+<td style="text-align: right;">1986</td>
+<td style="text-align: right;">540</td>
+<td style="text-align: right;">175%</td>
+<td style="text-align: right;">16.8평</td>
+<td style="text-align: right;">0.78억</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11350%7C%EC%A4%91%EA%B3%84%EB%8F%99%7C360-2">청구3</a></td>
+<td>노원 중계동</td>
+<td style="text-align: right;">1996</td>
+<td style="text-align: right;">780</td>
+<td style="text-align: right;">195%</td>
+<td style="text-align: right;">16.7평</td>
+<td style="text-align: right;">0.53억</td>
+<td style="text-align: right;">31</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11740%7C%EB%91%94%EC%B4%8C%EB%8F%99%7C603">프라자</a></td>
+<td>강동 둔촌동</td>
+<td style="text-align: right;">1984</td>
+<td style="text-align: right;">354</td>
+<td style="text-align: right;">180%</td>
+<td style="text-align: right;">16.1평</td>
+<td style="text-align: right;">0.55억</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11410%7C%ED%99%8D%EC%9D%80%EB%8F%99%7C186-1">홍은미성</a></td>
+<td>서대문 홍은동</td>
+<td style="text-align: right;">1985</td>
+<td style="text-align: right;">300</td>
+<td style="text-align: right;">179%</td>
+<td style="text-align: right;">16.0평</td>
+<td style="text-align: right;">0.22억</td>
+<td style="text-align: right;">15</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11740%7C%EB%AA%85%EC%9D%BC%EB%8F%99%7C42">명일우성</a></td>
+<td>강동 명일동</td>
+<td style="text-align: right;">1986</td>
+<td style="text-align: right;">572</td>
+<td style="text-align: right;">183%</td>
+<td style="text-align: right;">15.8평</td>
+<td style="text-align: right;">0.76억</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11740%7C%EB%AA%85%EC%9D%BC%EB%8F%99%7C56">현대(고덕)</a></td>
+<td>강동 명일동</td>
+<td style="text-align: right;">1986</td>
+<td style="text-align: right;">524</td>
+<td style="text-align: right;">180%</td>
+<td style="text-align: right;">15.8평</td>
+<td style="text-align: right;">0.72억</td>
+<td style="text-align: right;">7</td>
+</tr>
+</tbody>
+</table></div>
+<p>이번에 본 서울 30년+ 단지 220곳 전체로 보면 84㎡ 대지지분 중앙값은 11.6평이었다. 위 단지들은 그보다 4~16평 많다. 그런데 가격은 땅 크기보다 동네를 따라갔다. 같은 16평대라도 명일동은 3.3㎡당 0.7억대, 홍은동은 0.2억대다.</p>
+<p>하나 더 재미있었던 건, 서울은 2011년 이후 신축의 84㎡ 대지지분 중앙값(14.5평)이 30년 넘은 구축(11.6평)보다 컸다는 점이다. 1990년대 서울 아파트는 용적률 300% 가까이 빽빽하게 지은 곳이 많았다. "구축이니까 땅이 많겠지"는 서울에서는 맞지 않는 경우가 많았다.</p>
+<h2>감안할 것</h2>
+<ol>
+<li><strong>대장 값이 있는 단지만 봤다.</strong> 대지지분을 추정해야 하는 단지는 다 뺐다. 그래서 서울 30년+ 단지는 220곳, 짝은 28개뿐이다. 서울 구축의 +5.7%는 몇몇 동네가 흔들 수 있는 숫자다.</li>
+<li><strong>재건축 진행 단계는 걸러지지 않았다.</strong> 조합 설립이나 사업시행인가가 난 단지는 대지지분과 상관없이 값이 뛴다. 같은 동에서 한쪽만 사업이 앞서 있으면 그 차이가 섞여 들어간다.</li>
+<li><strong>땅이 많은 단지는 용적률이 낮은 단지다.</strong> 일원동 두 곳처럼 용적률 100%대 단지는 층수가 낮고 동 간격이 넓다. 그런 생활 환경 차이도 같이 들어 있다.</li>
+<li><strong>평형 구성이 다르다.</strong> 전용 50~100㎡만 썼지만, 소형 위주 단지는 3.3㎡당 값이 높게 나오는 경향이 있다. 구미동 무지개12단지처럼 소형 주공 단지가 끼면 비교가 흔들린다.</li>
+<li><strong>전세는 지도의 최근 1년 전세 중앙값</strong>(계약 3건 이상)을 썼다. 매매와 계약 시점이 조금 다르다.</li>
+<li><strong>전용면적 기준 3.3㎡당 가격이다.</strong> 흔히 말하는 공급면적 기준 "평당가"보다 높게 나온다.</li>
+</ol>
+<p>정리하면 "대지지분이 크면 비싸다"는 말은 30년 넘은 단지에서만, 그것도 생각보다 작게 맞았다. 땅이 1.5배 많아도 매매가는 서울 3~6%, 경기 8~10% 높은 정도였고, 그 대부분은 전세에는 없는 재건축 기대값이었다. 신축이나 20년 안팎 단지를 고를 때 대지지분을 이유로 웃돈을 낼 근거는 숫자에서 잘 보이지 않았다. 구축이라면 대지지분과 함께 용적률, 사업 단계, 그리고 그 동네 신축 시세를 같이 봐야 한다.</p>
+<p><em>공개된 실거래·건축물대장 자료를 정리한 글이며 투자 권유가 아니다.</em></p>]]></content:encoded></item>
     <item><title>역세권 프리미엄 노선별로 보니, 3호선 12%·9호선 2%</title><link>https://geuttaeneolma.com/blog/2026-12-line-premium/</link><guid>https://geuttaeneolma.com/blog/2026-12-line-premium/</guid><pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate><description>서울 아파트 2,036곳을 지하철 노선별로 나눠 실거래가를 봤다. 노선별 시세는 두 배 가까이 갈렸지만, 같은 동네에서 역이 붙여 주는 값은 노선마다 2~12%였고 비싼 노선이 더 붙지도 않았다.</description><content:encoded><![CDATA[<p><a href="https://geuttaeneolma.com/blog/2026-11-station-premium/">역세권 프리미엄 글</a>을 쓰고 나서 가장 많이 남은 질문은 "그럼 노선은?"이었다. 같은 역 5분이라도 2호선이나 9호선 역과 경전철 역은 값이 다를 것 같다. 나도 그 글 끝에 "따로 볼 만한 주제"라고 적어 뒀다.</p>
 <p>그래서 서울 아파트를 가장 가까운 역의 노선으로 나눠 두 가지를 봤다. 하나는 노선별 역세권 아파트가 <strong>얼마에 거래되나</strong>, 다른 하나는 같은 동네 안에서 그 노선 역이 <strong>얼마를 더 붙여 주나</strong>다.</p>
 <p>결과부터 적는다. 노선별 시세는 크게 갈렸다. 3호선 역 10분 이내 단지의 전용 3.3㎡당 중앙값은 6,770만 원, 1호선은 3,503만 원으로 두 배 가까웠다. 그런데 <strong>같은 동에서 역 10분 이내가 10분 밖보다 비싼 정도는 3호선 +12.5%, 9호선 +1.9%였다.</strong> 서울 전체로는 +11.2%였다. 비싼 노선이 프리미엄도 큰 건 아니었다.</p>
