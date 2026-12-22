@@ -5,6 +5,517 @@
     <link>https://geuttaeneolma.com/blog/</link>
     <description>그땐 얼마?의 서울·경기 아파트 실거래가 데이터로 단지를 들여다보는 글</description>
     <language>ko</language>
+    <item><title>9억이면 서울 59㎡, 수지·영통·광명은 40평대</title><link>https://geuttaeneolma.com/blog/2026-12-59-vs-40py/</link><guid>https://geuttaeneolma.com/blog/2026-12-59-vs-40py/</guid><pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate><description>9억 안팎에 거래되는 서울 은평·성북·강서 59㎡ 64곳과 용인 수지·수원 영통·광명 40평대 46곳을 실거래 중앙값, 넓이, 역 거리, 대지지분, 전세가율, 필요 현금으로 맞대 봤다.</description><content:encoded><![CDATA[<p>9억이라는 돈을 들고 집을 보러 다니면 질문이 하나로 모인다. 서울에 남아 좁게 살까, 경기로 나가 넓게 살까. <a href="https://geuttaeneolma.com/blog/2026-11-9eok-84/">9억 이하 84㎡ 글</a>에서는 같은 84㎡를 놓고 서울 구축과 경기 신축을 비교했다. 이번엔 넓이 자체가 다른 두 선택지를 놓았다.</p>
+<p>서울은 은평·성북·강서의 59㎡(전용 57~61㎡), 경기는 용인 수지·수원 영통·광명의 40평대(전용 110~136㎡)다. 최근 1년 실거래 중앙값이 두 쪽 다 9억 언저리에 있는 곳들이라 골랐다.</p>
+<p>결과부터 쓰면, <strong>같은 9억에 경기 쪽은 넓이가 2.1배였다.</strong> 서울 59㎡ 중앙값 8.95억, 경기 40평대 9.09억이다. 전용 3.3㎡당으로 보면 0.50억 대 0.23억이다. 대신 서울 59㎡는 열에 여덟이 역 10분 안이고, 2021년 이후 값도 더 올랐다.</p>
+<h2>어떻게 골랐나</h2>
+<ul>
+<li>국토교통부 실거래가에서 직거래와 해제 건을 뺐다.</li>
+<li>기간은 2025년 12월 22일~2026년 12월 21일 계약분이다(12월 22일 아침까지 신고된 것).</li>
+<li>이 기간 해당 평형 거래가 5건 이상이고, 단지 중앙값이 8억~10억인 단지만 남겼다. 서울 59㎡ 64곳(973건), 경기 40평대 46곳(572건)이다.</li>
+<li>같은 단지가 이름만 달리 두 번 잡힌 경우는 하나로 합쳤다. 용적률과 맞지 않는 대지지분 값은 비웠다.</li>
+</ul>
+<p>먼저 각 지역에서 그 평형이 어디쯤 있는지 셌다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>지역</th>
+<th>평형</th>
+<th style="text-align: right;">거래 5건+ 단지</th>
+<th style="text-align: right;">8~10억</th>
+<th style="text-align: right;">전체 중앙값</th>
+<th style="text-align: right;">8억 미만</th>
+<th style="text-align: right;">10억 초과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>은평</td>
+<td>59㎡</td>
+<td style="text-align: right;">53</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">8.35억</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr>
+<td>성북</td>
+<td>59㎡</td>
+<td style="text-align: right;">73</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">8.95억</td>
+<td style="text-align: right;">26</td>
+<td style="text-align: right;">22</td>
+</tr>
+<tr>
+<td>강서</td>
+<td>59㎡</td>
+<td style="text-align: right;">62</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">9.32억</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">23</td>
+</tr>
+<tr>
+<td>용인 수지</td>
+<td>40평대</td>
+<td style="text-align: right;">68</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">9.32억</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">26</td>
+</tr>
+<tr>
+<td>수원 영통</td>
+<td>40평대</td>
+<td style="text-align: right;">34</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">9.53억</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">15</td>
+</tr>
+<tr>
+<td>광명</td>
+<td>40평대</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">9.40억</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">6</td>
+</tr>
+</tbody>
+</table></div>
+<p>여섯 곳 모두 단지 중앙값의 한가운데가 8.35억~9.53억에 있었다. 9억이 이 동네들에서는 "보통 가격"이라는 뜻이다. 서울에서 59㎡ 중앙값이 9억 안팎인 구는 이 셋과 양천(8.7억) 정도였고, 경기에서 40평대가 9억 안팎인 곳은 이 셋과 구리·의왕(10억대)이었다.</p>
+<h2>같은 9억, 넓이는 두 배</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th style="text-align: right;">단지</th>
+<th style="text-align: right;">거래</th>
+<th style="text-align: right;">중앙값</th>
+<th style="text-align: right;">전용</th>
+<th style="text-align: right;">전용 3.3㎡당</th>
+<th style="text-align: right;">준공 중앙값</th>
+<th style="text-align: right;">세대수</th>
+<th style="text-align: right;">역까지 (직선 ≈)</th>
+<th style="text-align: right;">역 10분 이내</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>서울 59㎡</td>
+<td style="text-align: right;">64</td>
+<td style="text-align: right;">973</td>
+<td style="text-align: right;"><strong>8.95억</strong></td>
+<td style="text-align: right;">60㎡</td>
+<td style="text-align: right;">0.50억</td>
+<td style="text-align: right;">2005</td>
+<td style="text-align: right;">528</td>
+<td style="text-align: right;">541m</td>
+<td style="text-align: right;">80%</td>
+</tr>
+<tr>
+<td>　은평</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">333</td>
+<td style="text-align: right;">8.90억</td>
+<td style="text-align: right;">60㎡</td>
+<td style="text-align: right;">0.48억</td>
+<td style="text-align: right;">2010</td>
+<td style="text-align: right;">662</td>
+<td style="text-align: right;">632m</td>
+<td style="text-align: right;">63%</td>
+</tr>
+<tr>
+<td>　성북</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">468</td>
+<td style="text-align: right;">8.95억</td>
+<td style="text-align: right;">60㎡</td>
+<td style="text-align: right;">0.50억</td>
+<td style="text-align: right;">2005</td>
+<td style="text-align: right;">714</td>
+<td style="text-align: right;">475m</td>
+<td style="text-align: right;">84%</td>
+</tr>
+<tr>
+<td>　강서</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">172</td>
+<td style="text-align: right;">9.00억</td>
+<td style="text-align: right;">60㎡</td>
+<td style="text-align: right;">0.50억</td>
+<td style="text-align: right;">1998</td>
+<td style="text-align: right;">284</td>
+<td style="text-align: right;">455m</td>
+<td style="text-align: right;">90%</td>
+</tr>
+<tr>
+<td>경기 40평대</td>
+<td style="text-align: right;">46</td>
+<td style="text-align: right;">572</td>
+<td style="text-align: right;"><strong>9.09억</strong></td>
+<td style="text-align: right;">125㎡</td>
+<td style="text-align: right;">0.23억</td>
+<td style="text-align: right;">2003</td>
+<td style="text-align: right;">634</td>
+<td style="text-align: right;">910m</td>
+<td style="text-align: right;">22%</td>
+</tr>
+<tr>
+<td>　용인 수지</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">381</td>
+<td style="text-align: right;">8.90억</td>
+<td style="text-align: right;">130㎡</td>
+<td style="text-align: right;">0.23억</td>
+<td style="text-align: right;">2002</td>
+<td style="text-align: right;">584</td>
+<td style="text-align: right;">1,070m</td>
+<td style="text-align: right;">7%</td>
+</tr>
+<tr>
+<td>　수원 영통</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">124</td>
+<td style="text-align: right;">9.39억</td>
+<td style="text-align: right;">122㎡</td>
+<td style="text-align: right;">0.24억</td>
+<td style="text-align: right;">2008</td>
+<td style="text-align: right;">714</td>
+<td style="text-align: right;">543m</td>
+<td style="text-align: right;">64%</td>
+</tr>
+<tr>
+<td>　광명</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">67</td>
+<td style="text-align: right;">9.25억</td>
+<td style="text-align: right;">116㎡</td>
+<td style="text-align: right;">0.26억</td>
+<td style="text-align: right;">2010</td>
+<td style="text-align: right;">763</td>
+<td style="text-align: right;">880m</td>
+<td style="text-align: right;">14%</td>
+</tr>
+</tbody>
+</table></div>
+<p>역까지 거리는 카카오 지도에서 찾은 가장 가까운 지하철역까지의 직선거리다. 1분에 70m로 잡아 10분(700m)을 끊었다. 실제 걷는 길은 더 기니 ≈로 읽어야 한다.</p>
+<p>넓이 차이는 생각보다 컸다. 전용 60㎡와 125㎡, 방 개수로는 대개 3개와 4개다. 거실과 주방까지 치면 체감은 두 배가 넘는다. 3.3㎡당 가격으로 바꾸면 서울 59㎡가 경기 40평대의 2.2배다.</p>
+<p>연식은 비슷했다. 준공 중앙값이 2005년과 2003년이다. 경기 40평대는 대부분 2000년대 초반 수지·영통에 대형 위주로 지은 단지들이고, 서울 59㎡는 1998년 전후 강서 구축부터 2010년대 은평 뉴타운까지 섞여 있다. "넓은 대신 낡았다"는 비교가 아니라, 둘 다 20년 안팎 된 집이라는 점이 이번 비교를 깔끔하게 만들었다.</p>
+<p>갈린 건 역이다. 서울 59㎡는 80%가 역 10분 안인데, 경기 40평대는 22%다. 수지는 7%뿐이었다. 수지 대형 단지 대부분이 신분당선 역에서 직선으로 1km 넘게 떨어져 있다. 영통은 64%로 서울에 가까웠는데, 그만큼 영통 40평대가 셋 중 가장 비쌌다(9.39억).</p>
+<h2>땅·주차·전세는 경기가 앞섰다</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th style="text-align: right;">대지지분</th>
+<th style="text-align: right;">세대당 주차</th>
+<th style="text-align: right;">전세가율</th>
+<th style="text-align: right;">전세 시세 (중앙값 × 전세가율)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>서울 59㎡</td>
+<td style="text-align: right;">9.8평</td>
+<td style="text-align: right;">1.15대</td>
+<td style="text-align: right;">53%</td>
+<td style="text-align: right;">≈4.7억</td>
+</tr>
+<tr>
+<td>경기 40평대</td>
+<td style="text-align: right;">22.1평</td>
+<td style="text-align: right;">1.69대</td>
+<td style="text-align: right;">69%</td>
+<td style="text-align: right;">≈6.3억</td>
+</tr>
+</tbody>
+</table></div>
+<p>대지지분은 한 채가 깔고 있는 땅이다. 건축물대장에 대지면적이 없는 곳은 용적률로 추정했는데, 서울 쪽은 16%, 경기 쪽은 9%가 추정값이다. 주차는 단지가 등록한 값이 있는 곳만 셌다(서울 58곳, 경기 44곳). 전세가율은 같은 평형 전세 보증금 중앙값(3건 이상)을 매매 중앙값으로 나눴다.</p>
+<p>땅은 2.3배, 주차는 1.5배였다. 넓은 집이니 당연한 결과다. 내가 더 눈여겨본 건 전세가율이다. 서울 59㎡는 53%, 경기 40평대는 69%다. 전세 보증금으로 바꾸면 경기 40평대가 1.6억쯤 더 비싸다. <strong>살기 위해 내는 값(전세)은 경기 40평대가 높고, 사기 위해 내는 값(매매)은 같다.</strong> 서울 59㎡ 매매가에는 거주 가치 말고 다른 것, 그러니까 서울 주소와 앞으로의 기대가 더 많이 들어 있다는 뜻으로 읽었다.</p>
+<h2>값의 움직임은 서울이 앞섰다</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th style="text-align: right;">2021년 대비</th>
+<th style="text-align: right;">최근 반년 (전반기 대비)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>서울 59㎡</td>
+<td style="text-align: right;"><strong>+11%</strong> (54곳)</td>
+<td style="text-align: right;">+13% (36곳)</td>
+</tr>
+<tr>
+<td>　은평</td>
+<td style="text-align: right;">+4% (16곳)</td>
+<td style="text-align: right;">+12% (15곳)</td>
+</tr>
+<tr>
+<td>　성북</td>
+<td style="text-align: right;">+10% (23곳)</td>
+<td style="text-align: right;">+14% (13곳)</td>
+</tr>
+<tr>
+<td>　강서</td>
+<td style="text-align: right;">+21% (15곳)</td>
+<td style="text-align: right;">+13% (8곳)</td>
+</tr>
+<tr>
+<td>경기 40평대</td>
+<td style="text-align: right;"><strong>+2%</strong> (38곳)</td>
+<td style="text-align: right;">+8% (31곳)</td>
+</tr>
+<tr>
+<td>　용인 수지</td>
+<td style="text-align: right;">+0% (25곳)</td>
+<td style="text-align: right;">+10% (22곳)</td>
+</tr>
+<tr>
+<td>　수원 영통</td>
+<td style="text-align: right;">+3% (10곳)</td>
+<td style="text-align: right;">+6% (7곳)</td>
+</tr>
+</tbody>
+</table></div>
+<p>2021년 대비는 같은 단지·같은 평형의 2021년 중앙값(3건 이상)과 비교했다. 최근 반년은 1년 창을 반으로 나눠 뒤 6개월(2026년 6월 22일 이후) 중앙값이 앞 6개월보다 얼마나 높은지 본 것이다. 광명은 2021년 거래가 있던 단지가 3곳뿐이라 따로 적지 않았다.</p>
+<p>2021년 고점 시절과 견주면 서울 59㎡는 11% 위에, 경기 40평대는 거의 제자리에 있다. 수지 40평대는 5년 전 값 그대로다. 최근 반년도 서울 59㎡가 13%, 경기 40평대가 8%로 서울이 더 빨랐다. 소형 선호와 서울 집중이 같은 방향으로 겹친 결과로 보인다. 5년 전에는 이 두 집의 값이 지금보다 경기 쪽으로 기울어 있었다는 얘기도 된다.</p>
+<h2>필요한 현금은 거의 같다</h2>
+<p>서울 25개 구와 용인 수지·수원 영통·광명은 모두 규제지역이자 토지거래허가구역이다. 국토교통부는 12월 18일 이 토허구역 지정을 2027년 6월 30일까지 6개월 연장하고, 규제지역도 그대로 두기로 했다. 그래서 두 선택지의 대출 조건이 같다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th style="text-align: right;">중앙값</th>
+<th style="text-align: right;">취득세 등</th>
+<th style="text-align: right;">대출 (무주택 LTV 40%)</th>
+<th style="text-align: right;">필요 현금</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>서울 59㎡</td>
+<td style="text-align: right;">8.95억</td>
+<td style="text-align: right;">0.29억</td>
+<td style="text-align: right;">3.58억</td>
+<td style="text-align: right;"><strong>5.66억</strong></td>
+</tr>
+<tr>
+<td>경기 40평대</td>
+<td style="text-align: right;">9.09억</td>
+<td style="text-align: right;">0.32억</td>
+<td style="text-align: right;">3.64억</td>
+<td style="text-align: right;"><strong>5.77억</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>취득세는 1주택 기준 6억~9억 구간 세율(취득가액(억) × 2/3 − 3%)에 지방교육세를 더했고, 9억을 넘으면 3%로 잡았다. 전용 85㎡를 넘는 경기 40평대에는 농어촌특별세 0.2%가 더 붙는다. 대출은 무주택자 규제지역 LTV 40%로, 15억 이하 주택 한도 6억 안에 들어온다. 생애최초라면 LTV 70%까지 볼 수 있다.</p>
+<p>현금 차이는 1천만 원 남짓이다. 다만 토허구역이라 허가를 받으면 2년 실거주를 해야 하고, 전세를 끼고 사는 방식은 사실상 막혀 있다. 매수 절차는 <a href="https://geuttaeneolma.com/blog/2026-11-tohu-guide/">토허구역 매수 절차 글</a>에 정리해 뒀다.</p>
+<h2>거래가 많았던 단지</h2>
+<p><strong>서울 59㎡</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>단지</th>
+<th>위치</th>
+<th style="text-align: right;">중앙값 (건수)</th>
+<th style="text-align: right;">준공</th>
+<th style="text-align: right;">세대수</th>
+<th>가까운 역 (직선 ≈)</th>
+<th style="text-align: right;">전세가율</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11290%7C%EB%8F%88%EC%95%94%EB%8F%99%7C609-1%2311290-20">한진</a></td>
+<td>성북 돈암동</td>
+<td style="text-align: right;">8.00억 (64건)</td>
+<td style="text-align: right;">1998</td>
+<td style="text-align: right;">3,929</td>
+<td>성신여대입구 8분</td>
+<td style="text-align: right;">50%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11290%7C%EC%84%9D%EA%B4%80%EB%8F%99%7C10">두산</a></td>
+<td>성북 석관동</td>
+<td style="text-align: right;">9.00억 (40건)</td>
+<td style="text-align: right;">1998</td>
+<td style="text-align: right;">1,998</td>
+<td>석계 5분</td>
+<td style="text-align: right;">50%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11290%7C%EC%83%81%EC%9B%94%EA%B3%A1%EB%8F%99%7C101">동아에코빌</a></td>
+<td>성북 상월곡동</td>
+<td style="text-align: right;">8.10억 (36건)</td>
+<td style="text-align: right;">2003</td>
+<td style="text-align: right;">1,253</td>
+<td>상월곡 5분</td>
+<td style="text-align: right;">50%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11290%7C%ED%95%98%EC%9B%94%EA%B3%A1%EB%8F%99%7C228">꿈의숲푸르지오</a></td>
+<td>성북 하월곡동</td>
+<td style="text-align: right;">8.95억 (36건)</td>
+<td style="text-align: right;">2010</td>
+<td style="text-align: right;">714</td>
+<td>미아사거리 12분</td>
+<td style="text-align: right;">50%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11380%7C%EB%B6%88%EA%B4%91%EB%8F%99%7C641">북한산현대힐스테이트3차</a></td>
+<td>은평 불광동</td>
+<td style="text-align: right;">8.60억 (35건)</td>
+<td style="text-align: right;">2010</td>
+<td style="text-align: right;">1,185</td>
+<td>독바위 2분</td>
+<td style="text-align: right;">56%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11290%7C%EB%8F%88%EC%95%94%EB%8F%99%7C636">이수브라운스톤돈암</a></td>
+<td>성북 돈암동</td>
+<td style="text-align: right;">9.11억 (34건)</td>
+<td style="text-align: right;">2004</td>
+<td style="text-align: right;">1,074</td>
+<td>성신여대입구 8분</td>
+<td style="text-align: right;">54%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11380%7C%EC%9D%91%EC%95%94%EB%8F%99%7C759">백련산힐스테이트1차</a></td>
+<td>은평 응암동</td>
+<td style="text-align: right;">8.00억 (33건)</td>
+<td style="text-align: right;">2011</td>
+<td style="text-align: right;">1,028</td>
+<td>새절 15분</td>
+<td style="text-align: right;">61%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11290%7C%EC%A2%85%EC%95%94%EB%8F%99%7C104-1">종암에스케이</a></td>
+<td>성북 종암동</td>
+<td style="text-align: right;">8.45억 (33건)</td>
+<td style="text-align: right;">1999</td>
+<td style="text-align: right;">1,318</td>
+<td>월곡 6분</td>
+<td style="text-align: right;">55%</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>경기 40평대</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>단지</th>
+<th>위치</th>
+<th style="text-align: right;">중앙값 (건수)</th>
+<th style="text-align: right;">전용</th>
+<th style="text-align: right;">준공</th>
+<th style="text-align: right;">세대수</th>
+<th>가까운 역 (직선 ≈)</th>
+<th style="text-align: right;">전세가율</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=41465%7C%EC%8B%A0%EB%B4%89%EB%8F%99%7C873">신봉마을LG자이1차</a></td>
+<td>수지 신봉동</td>
+<td style="text-align: right;">8.21억 (61건)</td>
+<td style="text-align: right;">123㎡</td>
+<td style="text-align: right;">2004</td>
+<td style="text-align: right;">1,990</td>
+<td>성복 21분</td>
+<td style="text-align: right;">69%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=41465%7C%EC%83%81%ED%98%84%EB%8F%99%7C827">수지금호베스트빌TheEdu</a></td>
+<td>수지 상현동</td>
+<td style="text-align: right;">8.12억 (36건)</td>
+<td style="text-align: right;">136㎡</td>
+<td style="text-align: right;">2001</td>
+<td style="text-align: right;">573</td>
+<td>성복 14분</td>
+<td style="text-align: right;">63%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=41465%7C%EC%A3%BD%EC%A0%84%EB%8F%99%7C1182">내대지마을건영캐스빌</a></td>
+<td>수지 죽전동</td>
+<td style="text-align: right;">8.50억 (33건)</td>
+<td style="text-align: right;">110㎡</td>
+<td style="text-align: right;">2004</td>
+<td style="text-align: right;">1,254</td>
+<td>오리 24분</td>
+<td style="text-align: right;">76%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=41465%7C%EC%84%B1%EB%B3%B5%EB%8F%99%7C726">LG빌리지3</a></td>
+<td>수지 성복동</td>
+<td style="text-align: right;">9.30억 (22건)</td>
+<td style="text-align: right;">135㎡</td>
+<td style="text-align: right;">2002</td>
+<td style="text-align: right;">1,234</td>
+<td>성복 12분</td>
+<td style="text-align: right;">73%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=41117%7C%EC%98%81%ED%86%B5%EB%8F%99%7C1047-1">건영1차</a></td>
+<td>영통 영통동</td>
+<td style="text-align: right;">9.00억 (19건)</td>
+<td style="text-align: right;">135㎡</td>
+<td style="text-align: right;">1999</td>
+<td style="text-align: right;">502</td>
+<td>청명 5분</td>
+<td style="text-align: right;">70%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=41210%7C%EC%86%8C%ED%95%98%EB%8F%99%7C1348">광명소하휴먼시아7단지</a></td>
+<td>광명 소하동</td>
+<td style="text-align: right;">9.40억 (19건)</td>
+<td style="text-align: right;">120㎡</td>
+<td style="text-align: right;">2010</td>
+<td style="text-align: right;">701</td>
+<td>금천구청 19분</td>
+<td style="text-align: right;">64%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=41465%7C%EC%83%81%ED%98%84%EB%8F%99%7C852">수지쌍용파크뷰</a></td>
+<td>수지 상현동</td>
+<td style="text-align: right;">9.35억 (17건)</td>
+<td style="text-align: right;">120㎡</td>
+<td style="text-align: right;">2001</td>
+<td style="text-align: right;">375</td>
+<td>성복 13분</td>
+<td style="text-align: right;">63%</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=41117%7C%ED%95%98%EB%8F%99%7C1001">광교더포레스트</a></td>
+<td>영통 하동</td>
+<td style="text-align: right;">9.56억 (17건)</td>
+<td style="text-align: right;">121㎡</td>
+<td style="text-align: right;">2013</td>
+<td style="text-align: right;">1,702</td>
+<td>상현 20분</td>
+<td style="text-align: right;">66%</td>
+</tr>
+</tbody>
+</table></div>
+<p>서울 쪽 거래 상위는 성북이 휩쓸었다. 돈암동 <a href="https://geuttaeneolma.com/#k=11290%7C%EB%8F%88%EC%95%94%EB%8F%99%7C609-1%2311290-20">한진</a>처럼 역 10분 안에 3천 세대가 넘는 1990년대 단지가 8억에 있다. 경기 쪽은 수지 2000년대 초 대형 단지가 대부분이다. 성복역에서 10~20분 거리, 전용 120~135㎡가 8억~9억대다. 그중 <a href="https://geuttaeneolma.com/#k=41117%7C%EC%98%81%ED%86%B5%EB%8F%99%7C1047-1">건영1차</a>는 수인분당선 청명역 5분 거리 135㎡가 9억이라 눈에 띄었다. 대신 1999년 준공이다.</p>
+<h2>그래서 어느 쪽인가</h2>
+<p>숫자로 정리하면, 9억으로 서울 59㎡는 <strong>역과 서울 주소, 그리고 더 빠른 값의 움직임</strong>을 준다. 경기 40평대는 <strong>두 배의 넓이, 2.3배 땅, 넉넉한 주차, 더 높은 거주 가치(전세)</strong>를 준다. 들어가는 현금은 같다.</p>
+<p>나라면 가족 수를 먼저 보겠다. 둘이 살고 지하철로 서울 도심에 다닌다면 59㎡로 충분하고, 역 거리가 주는 시간이 매일 쌓인다. 아이가 둘이거나 집에서 일하는 시간이 길다면 59㎡는 금방 좁아진다. 그때는 방 하나, 거실 크기가 역 10분보다 더 크게 다가올 것 같다.</p>
+<p>다만 지난 5년 값의 움직임은 분명히 서울 소형 쪽이었다. 경기 대형이 다시 따라잡을지, 이 격차가 굳을지는 이 글이 답할 수 없다. 넓이를 택한다면 "값이 덜 오를 수 있다"는 것까지 감수하고 고르는 게 맞다고 본다.</p>
+<h2>감안할 것</h2>
+<ol>
+<li><strong>비교 지역을 골랐다.</strong> 서울·경기에서 9억이 그 평형의 중간 가격인 곳을 셋씩 골랐다. 다른 구·시를 넣으면 숫자가 달라진다. 표의 중앙값은 방향을 보는 숫자다.</li>
+<li><strong>8~10억으로 자른 효과가 있다.</strong> 같은 수지라도 역에 붙은 40평대는 이미 10억을 넘어 빠졌을 수 있다. "경기 40평대는 역에서 멀다"가 아니라 "9억 안팎 경기 40평대는 역에서 멀다"로 읽어야 한다.</li>
+<li><strong>추정치가 섞여 있다.</strong> 대지지분 일부(서울 16%, 경기 9%)는 용적률로 추정했다. 역까지 거리는 직선거리다. 전세 시세는 중앙값에 전세가율 중앙값을 곱한 ≈값이다.</li>
+<li><strong>관리비는 넣지 않았다.</strong> 넓은 집은 관리비와 난방비가 그만큼 더 나온다. 월 고정비까지 따지면 차이는 더 벌어진다.</li>
+<li><strong>규제는 바뀐다.</strong> 대출·토허 내용은 2026년 12월 22일 기준으로 확인했다. 토허구역은 2027년 6월 30일까지 연장된 상태다. 스트레스 DSR 때문에 소득에 따라 한도가 줄 수 있으니 계약 전에 은행과 해당 시·구청에 꼭 확인하자.</li>
+</ol>
+<p>단지 이름을 누르면 <a href="https://geuttaeneolma.com/">그땐 얼마? 지도</a>에서 평형별 실거래 추이와 대지지분, 역 거리를 바로 볼 수 있다. 계산에 쓴 스크립트는 저장소의 <code>collector/blog_59vs40py.py</code>에 있다.</p>
+<p><em>공개된 실거래 자료와 공동주택 관리정보를 정리한 글이며 투자 권유가 아니다. 대출 한도와 세금은 개인 상황에 따라 다르니 금융기관과 세무 전문가에게 확인하자.</em></p>]]></content:encoded></item>
     <item><title>역세권 프리미엄 노선별로 보니, 3호선 12%·9호선 2%</title><link>https://geuttaeneolma.com/blog/2026-12-line-premium/</link><guid>https://geuttaeneolma.com/blog/2026-12-line-premium/</guid><pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate><description>서울 아파트 2,036곳을 지하철 노선별로 나눠 실거래가를 봤다. 노선별 시세는 두 배 가까이 갈렸지만, 같은 동네에서 역이 붙여 주는 값은 노선마다 2~12%였고 비싼 노선이 더 붙지도 않았다.</description><content:encoded><![CDATA[<p><a href="https://geuttaeneolma.com/blog/2026-11-station-premium/">역세권 프리미엄 글</a>을 쓰고 나서 가장 많이 남은 질문은 "그럼 노선은?"이었다. 같은 역 5분이라도 2호선이나 9호선 역과 경전철 역은 값이 다를 것 같다. 나도 그 글 끝에 "따로 볼 만한 주제"라고 적어 뒀다.</p>
 <p>그래서 서울 아파트를 가장 가까운 역의 노선으로 나눠 두 가지를 봤다. 하나는 노선별 역세권 아파트가 <strong>얼마에 거래되나</strong>, 다른 하나는 같은 동네 안에서 그 노선 역이 <strong>얼마를 더 붙여 주나</strong>다.</p>
 <p>결과부터 적는다. 노선별 시세는 크게 갈렸다. 3호선 역 10분 이내 단지의 전용 3.3㎡당 중앙값은 6,770만 원, 1호선은 3,503만 원으로 두 배 가까웠다. 그런데 <strong>같은 동에서 역 10분 이내가 10분 밖보다 비싼 정도는 3호선 +12.5%, 9호선 +1.9%였다.</strong> 서울 전체로는 +11.2%였다. 비싼 노선이 프리미엄도 큰 건 아니었다.</p>
