@@ -1,1 +1,1 @@
-{"calls":0,"generated":"2026-12-23T00:49:28+09:00","lots":17141,"phases":{"hub":{"done":0,"failed":0,"queued":0,"stopped":null},"supply":{"done":0,"failed":0,"queued":0,"stopped":null}},"stopped":null,"throttled":0}
+{"calls":30,"generated":"2026-12-23T09:23:51+09:00","lots":17145,"phases":{"hub":{"done":0,"failed":4,"queued":4,"stopped":null},"supply":{"done":0,"failed":3,"queued":13,"stopped":"API unreachable from this runner"}},"stopped":"API unreachable from this runner","throttled":0}
