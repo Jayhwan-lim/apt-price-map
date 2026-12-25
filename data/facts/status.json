@@ -1,1 +1,1 @@
-{"calls":0,"generated":"2026-12-26T00:40:27+09:00","lots":17146,"phases":{"hub":{"done":0,"failed":0,"queued":0,"stopped":null},"supply":{"done":0,"failed":0,"queued":0,"stopped":null}},"stopped":null,"throttled":0}
+{"calls":7,"generated":"2026-12-26T08:54:00+09:00","lots":17147,"phases":{"hub":{"done":1,"failed":0,"queued":1,"stopped":null},"supply":{"done":1,"failed":0,"queued":1,"stopped":null}},"stopped":null,"throttled":3}
