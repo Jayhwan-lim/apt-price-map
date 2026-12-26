@@ -5,6 +5,635 @@
     <link>https://geuttaeneolma.com/blog/</link>
     <description>그땐 얼마?의 서울·경기 아파트 실거래가 데이터로 단지를 들여다보는 글</description>
     <language>ko</language>
+    <item><title>서울 40평대는 84㎡보다 얼마나 비쌀까, 11%였다</title><link>https://geuttaeneolma.com/blog/2026-12-40py-vs-84/</link><guid>https://geuttaeneolma.com/blog/2026-12-40py-vs-84/</guid><pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate><description>같은 단지에서 84㎡와 40평대(전용 110~139㎡)를 함께 파는 서울 400곳, 경기 526곳을 맞대 봤다. 최근 1년 서울 40평대는 84㎡보다 11% 비쌌을 뿐이고, 2012년 27%에서 가장 좁아졌다.</description><content:encoded><![CDATA[<p>84㎡에서 한 칸 넓혀 40평대로 가려면 돈이 얼마나 더 들까. 막연히 "몇 억 더"라고 생각했는데, 같은 단지 안에서 두 평형 값을 나란히 놓아 보니 생각보다 훨씬 가까웠다.</p>
+<p>서울에서 84㎡와 40평대를 둘 다 파는 단지 400곳을 봤다. 최근 1년 실거래 중앙값으로 <strong>40평대는 84㎡의 1.11배</strong>였다. 넓이는 1.35배인데 값은 11%만 더 비쌌다. ㎡당으로 바꾸면 40평대가 84㎡의 <strong>79.8%</strong> 값에 팔렸다. 경기(526곳)도 1.16배, ㎡당 80.5%로 크게 다르지 않았다.</p>
+<p>더 눈에 띈 건 흐름이었다. 2012년 서울에서 이 배수는 1.27배였다. 그 뒤로 거의 해마다 좁아졌고, 지금이 내가 본 15년 중 가장 좁다.</p>
+<h2>어떻게 셌나</h2>
+<ul>
+<li>서울·경기 아파트 중 같은 단지 안에 <strong>84㎡급(전용 80~86㎡)</strong>과 <strong>40평대(전용 110~139㎡, 공급 40평대 안팎)</strong>가 둘 다 있는 단지만 골랐다. 서울 40평대의 전용 중앙값은 115㎡다.</li>
+<li>실거래는 직거래와 해제 건을 뺐다. 단지마다 두 평형 각각 중앙값을 내고, 두 평형 모두 거래가 <strong>3건 이상</strong>인 단지만 셌다.</li>
+<li>"최근 1년"은 2025년 12월 22일~2026년 12월 21일 계약분이다. 이 기간에 쓴 거래는 서울 84㎡ 6,287건·40평대 3,103건, 경기 84㎡ 10,608건·40평대 4,493건이다.</li>
+<li>배수(40평대÷84)는 단지별로 낸 뒤 단지들의 중앙값을 적었다. 같은 단지가 이름만 달리 두 번 잡힌 경우(같은 동·세대수·용적률) 29건은 하나로 합쳤다.</li>
+</ul>
+<h2>서울 1.11배, 경기 1.16배</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>구분</th>
+<th style="text-align: right;">단지</th>
+<th style="text-align: right;">84㎡ 중앙값</th>
+<th style="text-align: right;">40평대 중앙값</th>
+<th style="text-align: right;">40평대÷84 (중간 50%)</th>
+<th style="text-align: right;">㎡당 40평대÷84</th>
+<th style="text-align: right;">㎡당 40평대가 더 싼 곳</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>서울</td>
+<td style="text-align: right;">400</td>
+<td style="text-align: right;">12.22억</td>
+<td style="text-align: right;">13.38억</td>
+<td style="text-align: right;"><strong>1.11배</strong> (1.07~1.16)</td>
+<td style="text-align: right;">79.8%</td>
+<td style="text-align: right;">99%</td>
+</tr>
+<tr>
+<td>경기</td>
+<td style="text-align: right;">526</td>
+<td style="text-align: right;">5.60억</td>
+<td style="text-align: right;">6.55억</td>
+<td style="text-align: right;"><strong>1.16배</strong> (1.10~1.24)</td>
+<td style="text-align: right;">80.5%</td>
+<td style="text-align: right;">95%</td>
+</tr>
+</tbody>
+</table></div>
+<p>서울 단지 절반이 1.07~1.16배 사이에 몰려 있었다. 12억짜리 84㎡ 옆 40평대가 13억대라는 얘기다. ㎡당 값으로는 서울 400곳 중 99%에서 40평대가 쌌다. 넓은 집이 ㎡당 싼 건 당연하다 싶었지만, 할인 폭이 20%나 될 줄은 몰랐다.</p>
+<p>배수를 구간으로 나눠 보면 서울은 더 한쪽으로 쏠려 있었다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>40평대÷84</th>
+<th style="text-align: right;">서울</th>
+<th style="text-align: right;">경기</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.1배 미만</td>
+<td style="text-align: right;">173곳 (43%)</td>
+<td style="text-align: right;">124곳 (24%)</td>
+</tr>
+<tr>
+<td>1.1~1.2배</td>
+<td style="text-align: right;">168곳 (42%)</td>
+<td style="text-align: right;">209곳 (40%)</td>
+</tr>
+<tr>
+<td>1.2~1.3배</td>
+<td style="text-align: right;">46곳 (12%)</td>
+<td style="text-align: right;">120곳 (23%)</td>
+</tr>
+<tr>
+<td>1.3~1.4배</td>
+<td style="text-align: right;">9곳 (2%)</td>
+<td style="text-align: right;">42곳 (8%)</td>
+</tr>
+<tr>
+<td>1.4배 이상</td>
+<td style="text-align: right;">4곳 (1%)</td>
+<td style="text-align: right;">31곳 (6%)</td>
+</tr>
+</tbody>
+</table></div>
+<p>서울은 열 곳 중 네 곳이 1.1배 미만이었다. 40평대 중앙값이 84㎡ 중앙값과 같거나 오히려 낮은 단지도 서울 20곳, 경기 16곳 있었다.</p>
+<h2>2012년 1.27배에서 지금 1.11배로</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>연도</th>
+<th style="text-align: right;">서울 단지</th>
+<th style="text-align: right;">서울 40평대÷84</th>
+<th style="text-align: right;">서울 ㎡당</th>
+<th style="text-align: right;">경기 단지</th>
+<th style="text-align: right;">경기 40평대÷84</th>
+<th style="text-align: right;">경기 ㎡당</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2012</td>
+<td style="text-align: right;">259</td>
+<td style="text-align: right;">1.27배</td>
+<td style="text-align: right;">91.0%</td>
+<td style="text-align: right;">420</td>
+<td style="text-align: right;">1.30배</td>
+<td style="text-align: right;">88.9%</td>
+</tr>
+<tr>
+<td>2014</td>
+<td style="text-align: right;">539</td>
+<td style="text-align: right;">1.23배</td>
+<td style="text-align: right;">88.4%</td>
+<td style="text-align: right;">645</td>
+<td style="text-align: right;">1.24배</td>
+<td style="text-align: right;">84.9%</td>
+</tr>
+<tr>
+<td>2016</td>
+<td style="text-align: right;">706</td>
+<td style="text-align: right;">1.20배</td>
+<td style="text-align: right;">85.4%</td>
+<td style="text-align: right;">697</td>
+<td style="text-align: right;">1.21배</td>
+<td style="text-align: right;">82.9%</td>
+</tr>
+<tr>
+<td>2018</td>
+<td style="text-align: right;">607</td>
+<td style="text-align: right;">1.16배</td>
+<td style="text-align: right;">83.2%</td>
+<td style="text-align: right;">639</td>
+<td style="text-align: right;">1.20배</td>
+<td style="text-align: right;">82.5%</td>
+</tr>
+<tr>
+<td>2020</td>
+<td style="text-align: right;">534</td>
+<td style="text-align: right;">1.15배</td>
+<td style="text-align: right;">82.3%</td>
+<td style="text-align: right;">754</td>
+<td style="text-align: right;">1.21배</td>
+<td style="text-align: right;">82.5%</td>
+</tr>
+<tr>
+<td>2021</td>
+<td style="text-align: right;">267</td>
+<td style="text-align: right;">1.16배</td>
+<td style="text-align: right;">83.2%</td>
+<td style="text-align: right;">581</td>
+<td style="text-align: right;">1.19배</td>
+<td style="text-align: right;">81.9%</td>
+</tr>
+<tr>
+<td>2023</td>
+<td style="text-align: right;">188</td>
+<td style="text-align: right;">1.20배</td>
+<td style="text-align: right;">86.8%</td>
+<td style="text-align: right;">309</td>
+<td style="text-align: right;">1.23배</td>
+<td style="text-align: right;">84.5%</td>
+</tr>
+<tr>
+<td>2024</td>
+<td style="text-align: right;">337</td>
+<td style="text-align: right;">1.19배</td>
+<td style="text-align: right;">85.3%</td>
+<td style="text-align: right;">419</td>
+<td style="text-align: right;">1.22배</td>
+<td style="text-align: right;">83.0%</td>
+</tr>
+<tr>
+<td>2025</td>
+<td style="text-align: right;">487</td>
+<td style="text-align: right;">1.17배</td>
+<td style="text-align: right;">83.4%</td>
+<td style="text-align: right;">465</td>
+<td style="text-align: right;">1.19배</td>
+<td style="text-align: right;">82.0%</td>
+</tr>
+<tr>
+<td>2026</td>
+<td style="text-align: right;">392</td>
+<td style="text-align: right;">1.11배</td>
+<td style="text-align: right;">79.7%</td>
+<td style="text-align: right;">517</td>
+<td style="text-align: right;">1.16배</td>
+<td style="text-align: right;">80.4%</td>
+</tr>
+</tbody>
+</table></div>
+<p>(2022년은 거래가 말라 두 평형 모두 3건 이상인 서울 단지가 25곳뿐이라 표에서 뺐다. 그해 서울 배수는 1.17배였다.)</p>
+<p>2012년에 서울 40평대는 ㎡당으로도 84㎡의 91%를 받았다. 지금은 80%다. 2016~2020년에 한 번 좁아졌고, 2023년 잠깐 벌어졌다가 2025년부터 다시 빠르게 좁아졌다. 해마다 잡히는 단지가 달라서 혹시 구성 탓인가 싶어, 2012년부터 2026년까지 짝수 해와 2021년에 모두 거래가 잡힌 단지만 따로 봤다. 서울은 18곳뿐이지만 1.33배 → 1.17배(2016) → 1.19배(2024) → 1.12배(2026)로 같은 방향이었다. 경기 57곳은 1.32배 → 1.21배 → 1.20배 → 1.18배였다.</p>
+<p>최근 2년은 반기로 쪼개 봤다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>기간</th>
+<th style="text-align: right;">서울 단지</th>
+<th style="text-align: right;">서울 40평대÷84</th>
+<th style="text-align: right;">경기 단지</th>
+<th style="text-align: right;">경기 40평대÷84</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2024년 상반기</td>
+<td style="text-align: right;">143</td>
+<td style="text-align: right;">1.18배</td>
+<td style="text-align: right;">219</td>
+<td style="text-align: right;">1.20배</td>
+</tr>
+<tr>
+<td>2024년 하반기</td>
+<td style="text-align: right;">197</td>
+<td style="text-align: right;">1.17배</td>
+<td style="text-align: right;">221</td>
+<td style="text-align: right;">1.20배</td>
+</tr>
+<tr>
+<td>2025년 상반기</td>
+<td style="text-align: right;">310</td>
+<td style="text-align: right;">1.16배</td>
+<td style="text-align: right;">254</td>
+<td style="text-align: right;">1.19배</td>
+</tr>
+<tr>
+<td>2025년 하반기</td>
+<td style="text-align: right;">233</td>
+<td style="text-align: right;">1.13배</td>
+<td style="text-align: right;">228</td>
+<td style="text-align: right;">1.17배</td>
+</tr>
+<tr>
+<td>2026년 상반기</td>
+<td style="text-align: right;">280</td>
+<td style="text-align: right;">1.10배</td>
+<td style="text-align: right;">309</td>
+<td style="text-align: right;">1.15배</td>
+</tr>
+<tr>
+<td>2026년 하반기</td>
+<td style="text-align: right;">97</td>
+<td style="text-align: right;">1.12배</td>
+<td style="text-align: right;">240</td>
+<td style="text-align: right;">1.13배</td>
+</tr>
+</tbody>
+</table></div>
+<p>서울에서 꺾인 건 2025년 하반기였다. 시기가 대출 규제와 겹친다. 2025년 6월 27일 대책 이후 수도권 주택담보대출은 한도 6억으로 묶였고, 10월 16일부터는 수도권·규제지역에서 시가 15억 초과~25억 주택은 4억, 25억 초과는 2억으로 더 줄었다. 같은 단지에서 한 평형 더 넓히는 데 드는 돈을 대출로 메우기 어려워졌으니, 넓은 평형 수요가 먼저 눌렸을 수 있다. 다만 이건 시기가 맞는다는 것까지고, 데이터가 원인을 말해 주지는 않는다. 같은 기간 경기도 같은 방향으로 좁아졌다.</p>
+<h2>2016년부터 84㎡가 더 올랐다</h2>
+<p>두 평형을 같은 단지에서 2016년과 최근 1년 모두 잡을 수 있는 곳만 골라 상승 배수를 비교했다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>기준</th>
+<th>구분</th>
+<th style="text-align: right;">단지</th>
+<th style="text-align: right;">84㎡ 그때→지금</th>
+<th style="text-align: right;">84㎡ 배수</th>
+<th style="text-align: right;">40평대 그때→지금</th>
+<th style="text-align: right;">40평대 배수</th>
+<th style="text-align: right;">40평대가 더 오른 곳</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2016년</td>
+<td>서울</td>
+<td style="text-align: right;">354</td>
+<td style="text-align: right;">4.89억→11.85억</td>
+<td style="text-align: right;"><strong>2.41배</strong></td>
+<td style="text-align: right;">5.80억→12.93억</td>
+<td style="text-align: right;"><strong>2.22배</strong></td>
+<td style="text-align: right;">15%</td>
+</tr>
+<tr>
+<td>2016년</td>
+<td>경기</td>
+<td style="text-align: right;">446</td>
+<td style="text-align: right;">3.30억→5.44억</td>
+<td style="text-align: right;">1.68배</td>
+<td style="text-align: right;">3.97억→6.30억</td>
+<td style="text-align: right;">1.63배</td>
+<td style="text-align: right;">32%</td>
+</tr>
+<tr>
+<td>2021년</td>
+<td>서울</td>
+<td style="text-align: right;">197</td>
+<td style="text-align: right;">11.30억→13.20억</td>
+<td style="text-align: right;">1.17배</td>
+<td style="text-align: right;">13.60억→14.49억</td>
+<td style="text-align: right;">1.09배</td>
+<td style="text-align: right;">26%</td>
+</tr>
+<tr>
+<td>2021년</td>
+<td>경기</td>
+<td style="text-align: right;">392</td>
+<td style="text-align: right;">5.57억→5.17억</td>
+<td style="text-align: right;">0.98배</td>
+<td style="text-align: right;">6.54억→6.10억</td>
+<td style="text-align: right;">0.95배</td>
+<td style="text-align: right;">40%</td>
+</tr>
+</tbody>
+</table></div>
+<p>2016년에 서울에서 84㎡와 40평대 차이는 0.91억이었다. 지금은 1.08억이다. 금액으로는 조금 벌어졌지만 배수로는 줄었다. 서울 354곳 중 85%에서 84㎡가 40평대보다 더 올랐다. 2021년 이후로 좁혀 봐도 서울 84㎡는 17%, 40평대는 9% 올랐다.</p>
+<h2>비싼 동네일수록 40평대 값을 더 받았다</h2>
+<p>최근 1년 서울을 84㎡ 가격대로 나눠 봤다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>84㎡ 값</th>
+<th style="text-align: right;">서울 단지</th>
+<th style="text-align: right;">서울 40평대÷84</th>
+<th style="text-align: right;">서울 ㎡당</th>
+<th style="text-align: right;">경기 단지</th>
+<th style="text-align: right;">경기 40평대÷84</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5억 미만</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">216</td>
+<td style="text-align: right;">1.21배</td>
+</tr>
+<tr>
+<td>5억~10억</td>
+<td style="text-align: right;">136</td>
+<td style="text-align: right;">1.13배</td>
+<td style="text-align: right;">82.0%</td>
+<td style="text-align: right;">240</td>
+<td style="text-align: right;">1.14배</td>
+</tr>
+<tr>
+<td>10억~15억</td>
+<td style="text-align: right;">124</td>
+<td style="text-align: right;"><strong>1.08배</strong></td>
+<td style="text-align: right;">78.8%</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">1.09배</td>
+</tr>
+<tr>
+<td>15억~20억</td>
+<td style="text-align: right;">71</td>
+<td style="text-align: right;">1.10배</td>
+<td style="text-align: right;">77.4%</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">1.14배</td>
+</tr>
+<tr>
+<td>20억~30억</td>
+<td style="text-align: right;">43</td>
+<td style="text-align: right;">1.15배</td>
+<td style="text-align: right;">81.0%</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">1.18배</td>
+</tr>
+<tr>
+<td>30억 이상</td>
+<td style="text-align: right;">26</td>
+<td style="text-align: right;"><strong>1.22배</strong></td>
+<td style="text-align: right;">84.9%</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">-</td>
+</tr>
+</tbody>
+</table></div>
+<p>서울에서 차이가 가장 작은 건 84㎡가 10억~15억인 단지(1.08배)였다. 이 구간에선 40평대 값이 대출 한도가 4억으로 줄어드는 15억 문턱에 걸친다. 반대로 84㎡가 30억 넘는 단지에서는 40평대가 1.22배를 받았다. 이 동네에선 어차피 대출로 사는 집이 아니라서인지, 넓은 집을 원하는 수요가 따로 있는 듯했다.</p>
+<p>구별로도 같은 그림이었다(서울, 단지 8곳 이상인 구).</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>구</th>
+<th style="text-align: right;">단지</th>
+<th style="text-align: right;">84㎡ 중앙값</th>
+<th style="text-align: right;">40평대÷84</th>
+<th style="text-align: right;">㎡당</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>관악구</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">11.12억</td>
+<td style="text-align: right;">1.07배</td>
+<td style="text-align: right;">78.1%</td>
+</tr>
+<tr>
+<td>동대문구</td>
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">10.50억</td>
+<td style="text-align: right;">1.07배</td>
+<td style="text-align: right;">77.8%</td>
+</tr>
+<tr>
+<td>동작구</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">15.45억</td>
+<td style="text-align: right;">1.08배</td>
+<td style="text-align: right;">76.9%</td>
+</tr>
+<tr>
+<td>성동구</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">18.45억</td>
+<td style="text-align: right;">1.08배</td>
+<td style="text-align: right;">78.6%</td>
+</tr>
+<tr>
+<td>성북구</td>
+<td style="text-align: right;">44</td>
+<td style="text-align: right;">10.29억</td>
+<td style="text-align: right;">1.08배</td>
+<td style="text-align: right;">79.9%</td>
+</tr>
+<tr>
+<td>노원구</td>
+<td style="text-align: right;">21</td>
+<td style="text-align: right;">8.68억</td>
+<td style="text-align: right;">1.12배</td>
+<td style="text-align: right;">82.3%</td>
+</tr>
+<tr>
+<td>송파구</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">23.35억</td>
+<td style="text-align: right;">1.14배</td>
+<td style="text-align: right;">79.9%</td>
+</tr>
+<tr>
+<td>강남구</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">31.00억</td>
+<td style="text-align: right;">1.19배</td>
+<td style="text-align: right;">81.6%</td>
+</tr>
+<tr>
+<td>서초구</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">30.55억</td>
+<td style="text-align: right;">1.19배</td>
+<td style="text-align: right;">84.0%</td>
+</tr>
+</tbody>
+</table></div>
+<h2>40평대가 84㎡보다 싸게 팔린 단지들</h2>
+<p>두 평형 모두 최근 1년 거래가 5건 이상인 서울 234곳 중 배수가 가장 낮은 곳과 높은 곳이다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>단지</th>
+<th>구</th>
+<th style="text-align: right;">준공</th>
+<th style="text-align: right;">84㎡ (건)</th>
+<th style="text-align: right;">40평대 (건)</th>
+<th style="text-align: right;">40평대 전용</th>
+<th style="text-align: right;">40평대÷84</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11230%7C%EC%9D%B4%EB%AC%B8%EB%8F%99%7C225">대림e-편한세상</a> (이문동)</td>
+<td>동대문구</td>
+<td style="text-align: right;">2003</td>
+<td style="text-align: right;">12.35억 (14)</td>
+<td style="text-align: right;">11.30억 (11)</td>
+<td style="text-align: right;">115㎡</td>
+<td style="text-align: right;">0.91배</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11290%7C%EC%84%9D%EA%B4%80%EB%8F%99%7C405">코오롱</a> (석관동)</td>
+<td>성북구</td>
+<td style="text-align: right;">1999</td>
+<td style="text-align: right;">8.85억 (7)</td>
+<td style="text-align: right;">8.12억 (6)</td>
+<td style="text-align: right;">115㎡</td>
+<td style="text-align: right;">0.92배</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11290%7C%EB%8F%88%EC%95%94%EB%8F%99%7C15-1">돈암동삼성</a> (돈암동)</td>
+<td>성북구</td>
+<td style="text-align: right;">1999</td>
+<td style="text-align: right;">9.80억 (21)</td>
+<td style="text-align: right;">9.30억 (11)</td>
+<td style="text-align: right;">115㎡</td>
+<td style="text-align: right;">0.95배</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11290%7C%EC%83%81%EC%9B%94%EA%B3%A1%EB%8F%99%7C101">동아에코빌</a> (상월곡동)</td>
+<td>성북구</td>
+<td style="text-align: right;">2003</td>
+<td style="text-align: right;">8.90억 (13)</td>
+<td style="text-align: right;">8.58억 (19)</td>
+<td style="text-align: right;">115㎡</td>
+<td style="text-align: right;">0.96배</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11620%7C%EB%B4%89%EC%B2%9C%EB%8F%99%7C1718">벽산블루밍</a> (봉천동)</td>
+<td>관악구</td>
+<td style="text-align: right;">2005</td>
+<td style="text-align: right;">11.12억 (26)</td>
+<td style="text-align: right;">10.80억 (15)</td>
+<td style="text-align: right;">115㎡</td>
+<td style="text-align: right;">0.97배</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11620%7C%EB%B4%89%EC%B2%9C%EB%8F%99%7C1708">두산</a> (봉천동)</td>
+<td>관악구</td>
+<td style="text-align: right;">2000</td>
+<td style="text-align: right;">13.32억 (20)</td>
+<td style="text-align: right;">13.00억 (22)</td>
+<td style="text-align: right;">115㎡</td>
+<td style="text-align: right;">0.98배</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11140%7C%EC%8B%A0%EB%8B%B9%EB%8F%99%7C851">래미안하이베르</a> (신당동)</td>
+<td>중구</td>
+<td style="text-align: right;">2011</td>
+<td style="text-align: right;">17.35억 (6)</td>
+<td style="text-align: right;">17.25억 (5)</td>
+<td style="text-align: right;">117㎡</td>
+<td style="text-align: right;">0.99배</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11620%7C%EB%B4%89%EC%B2%9C%EB%8F%99%7C1733">e편한세상서울대입구2차</a> (봉천동)</td>
+<td>관악구</td>
+<td style="text-align: right;">2020</td>
+<td style="text-align: right;">14.72억 (14)</td>
+<td style="text-align: right;">14.70억 (5)</td>
+<td style="text-align: right;">117㎡</td>
+<td style="text-align: right;">1.00배</td>
+</tr>
+</tbody>
+</table></div>
+<p>대부분 1999~2005년에 지은 전용 115㎡ 단지였다. 대림e-편한세상 이문동은 84㎡ 14건 중앙값이 12.35억, 115㎡ 11건이 11.30억이었다. 층 구성을 보면 115㎡ 거래 11건 중 4건이 3~5층이라 저층이 더 섞이긴 했지만, 그걸 감안해도 "넓은 평형이 더 비싸다"는 상식이 꼭 맞진 않았다. 이 단지들에선 같은 돈으로 30㎡ 넓은 집을 살 수 있었다는 뜻이기도 하다.</p>
+<p>반대쪽은 이랬다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>단지</th>
+<th>구</th>
+<th style="text-align: right;">준공</th>
+<th style="text-align: right;">84㎡ (건)</th>
+<th style="text-align: right;">40평대 (건)</th>
+<th style="text-align: right;">40평대 전용</th>
+<th style="text-align: right;">40평대÷84</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11650%7C%EB%B0%98%ED%8F%AC%EB%8F%99%7C1">래미안원베일리</a> (반포동)</td>
+<td>서초구</td>
+<td style="text-align: right;">2023</td>
+<td style="text-align: right;">57.50억 (24)</td>
+<td style="text-align: right;">92.00억 (8)</td>
+<td style="text-align: right;">134㎡</td>
+<td style="text-align: right;">1.60배</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11140%7C%EC%B6%A9%EB%AC%B4%EB%A1%9C4%EA%B0%80%7C306">남산센트럴자이</a> (충무로4가)</td>
+<td>중구</td>
+<td style="text-align: right;">2009</td>
+<td style="text-align: right;">12.50억 (5)</td>
+<td style="text-align: right;">19.15억 (6)</td>
+<td style="text-align: right;">132㎡</td>
+<td style="text-align: right;">1.53배</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11650%7C%EB%B0%98%ED%8F%AC%EB%8F%99%7C1341">반포래미안아이파크</a> (반포동)</td>
+<td>서초구</td>
+<td style="text-align: right;">2018</td>
+<td style="text-align: right;">39.00억 (6)</td>
+<td style="text-align: right;">53.00억 (6)</td>
+<td style="text-align: right;">131㎡</td>
+<td style="text-align: right;">1.36배</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11215%7C%EA%B5%AC%EC%9D%98%EB%8F%99%7C680">e편한세상광진그랜드파크</a> (구의동)</td>
+<td>광진구</td>
+<td style="text-align: right;">2021</td>
+<td style="text-align: right;">20.50억 (19)</td>
+<td style="text-align: right;">27.75억 (6)</td>
+<td style="text-align: right;">116㎡</td>
+<td style="text-align: right;">1.35배</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11650%7C%EB%B0%98%ED%8F%AC%EB%8F%99%7C2-12">아크로리버파크</a> (반포동)</td>
+<td>서초구</td>
+<td style="text-align: right;">2016</td>
+<td style="text-align: right;">55.25억 (12)</td>
+<td style="text-align: right;">74.00억 (5)</td>
+<td style="text-align: right;">130㎡</td>
+<td style="text-align: right;">1.34배</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11650%7C%EC%9E%A0%EC%9B%90%EB%8F%99%7C60-3%2311650-6434">메이플자이</a> (잠원동)</td>
+<td>서초구</td>
+<td style="text-align: right;">2025</td>
+<td style="text-align: right;">50.00억 (20)</td>
+<td style="text-align: right;">66.75억 (6)</td>
+<td style="text-align: right;">130㎡</td>
+<td style="text-align: right;">1.33배</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11680%7C%EA%B0%9C%ED%8F%AC%EB%8F%99%7C1284">개포자이프레지던스</a> (개포동)</td>
+<td>강남구</td>
+<td style="text-align: right;">2023</td>
+<td style="text-align: right;">37.10억 (24)</td>
+<td style="text-align: right;">47.80억 (7)</td>
+<td style="text-align: right;">115㎡</td>
+<td style="text-align: right;">1.29배</td>
+</tr>
+</tbody>
+</table></div>
+<p>반포·잠원·개포 신축이 줄을 섰다. 래미안원베일리 134㎡는 ㎡당으로도 84㎡보다 7% 비쌌다. 준공 연도로 봐도 2018년 이후 서울 신축은 1.16배로, 1990~2000년대 단지(1.10~1.11배)보다 높았다. 신축 대형은 귀하고, 구축 대형은 흔하다는 차이로 읽혔다.</p>
+<h2>감안할 것</h2>
+<ul>
+<li><strong>"40평대"는 전용 110~139㎡로 잡았다.</strong> 서울은 115㎡ 근처가 대부분이고, 130㎡ 이상은 많지 않다. 50평대 이상은 따로 보지 않았다.</li>
+<li><strong>단지 안 평형별 동·층·향은 다르다.</strong> 같은 단지라도 대형이 저층동이나 비선호 동에 몰려 있으면 값이 눌린다. 중앙값은 이런 차이를 지우지 못한다. 단지 예시는 거래 5~26건짜리라 한두 건에 따라 순위가 바뀔 수 있다.</li>
+<li><strong>해마다 잡히는 단지가 다르다.</strong> 고정 단지로 다시 봤을 때도 방향은 같았지만, 서울 고정 단지는 18곳뿐이다.</li>
+<li><strong>대출 규제와의 관계는 시기가 겹친다는 것까지다.</strong> 규제 내용은 2025년 10월 발표 기준으로 확인했고, 이후 바뀌었을 수 있다. 실제 한도는 금융기관과 정부 공지로 다시 확인하자.</li>
+<li>최근 1년 끝부분(2026년 12월) 계약은 신고 기한(30일)이 남아 더 들어올 수 있다.</li>
+</ul>
+<p>넓이가 1.35배인 집을 1.11배 값에 살 수 있다는 건, 넓은 집을 원하는 사람에겐 지금이 평형을 키우기 좋은 구간이라는 뜻일 수도 있다. 반대로 나중에 팔 때도 그만큼 덜 받는다는 뜻이기도 하다. 2016년 이후 84㎡가 더 많이 오른 걸 보면, 시장은 한동안 "적당한 넓이"에 돈을 더 얹어 왔다.</p>
+<p><em>공개된 실거래 자료를 정리한 글이며 투자 권유가 아니다. 대출 한도와 규제는 매수 시점에 금융기관과 관할 기관에서 직접 확인하자.</em></p>]]></content:encoded></item>
     <item><title>역세권 프리미엄 노선별로 보니, 3호선 12%·9호선 2%</title><link>https://geuttaeneolma.com/blog/2026-12-line-premium/</link><guid>https://geuttaeneolma.com/blog/2026-12-line-premium/</guid><pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate><description>서울 아파트 2,036곳을 지하철 노선별로 나눠 실거래가를 봤다. 노선별 시세는 두 배 가까이 갈렸지만, 같은 동네에서 역이 붙여 주는 값은 노선마다 2~12%였고 비싼 노선이 더 붙지도 않았다.</description><content:encoded><![CDATA[<p><a href="https://geuttaeneolma.com/blog/2026-11-station-premium/">역세권 프리미엄 글</a>을 쓰고 나서 가장 많이 남은 질문은 "그럼 노선은?"이었다. 같은 역 5분이라도 2호선이나 9호선 역과 경전철 역은 값이 다를 것 같다. 나도 그 글 끝에 "따로 볼 만한 주제"라고 적어 뒀다.</p>
 <p>그래서 서울 아파트를 가장 가까운 역의 노선으로 나눠 두 가지를 봤다. 하나는 노선별 역세권 아파트가 <strong>얼마에 거래되나</strong>, 다른 하나는 같은 동네 안에서 그 노선 역이 <strong>얼마를 더 붙여 주나</strong>다.</p>
 <p>결과부터 적는다. 노선별 시세는 크게 갈렸다. 3호선 역 10분 이내 단지의 전용 3.3㎡당 중앙값은 6,770만 원, 1호선은 3,503만 원으로 두 배 가까웠다. 그런데 <strong>같은 동에서 역 10분 이내가 10분 밖보다 비싼 정도는 3호선 +12.5%, 9호선 +1.9%였다.</strong> 서울 전체로는 +11.2%였다. 비싼 노선이 프리미엄도 큰 건 아니었다.</p>
