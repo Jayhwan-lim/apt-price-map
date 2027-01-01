@@ -5,6 +5,251 @@
     <link>https://geuttaeneolma.com/blog/</link>
     <description>그땐 얼마?의 서울·경기 아파트 실거래가 데이터로 단지를 들여다보는 글</description>
     <language>ko</language>
+    <item><title>신고가는 더 자주 취소될까, 89만 건을 맞대 봤다</title><link>https://geuttaeneolma.com/blog/2027-01-cancel-high/</link><guid>https://geuttaeneolma.com/blog/2027-01-cancel-high/</guid><pubDate>Fri, 01 Jan 2027 00:00:00 +0900</pubDate><description>서울·경기 아파트 거래 89만 건에서 신고가 거래와 나머지 거래의 해제율을 비교했다. 재신고로 보이는 해제를 빼면 둘 다 1.9%였다. 다만 직전 최고가보다 20% 넘게 뛴 거래와 시장이 꺾인 뒤의 신고가는 더 자주 해제됐다.</description><content:encoded><![CDATA[<p>"신고가 찍고 계약 취소"라는 기사는 시장이 달아오를 때마다 나온다. 높은 값에 계약을 신고해 시세를 끌어올린 다음 조용히 해제한다는 이야기다. 실거래가 앱에서 어떤 단지의 최고가를 봤는데 나중에 가 보니 "해제" 딱지가 붙어 있던 경험도 한 번쯤 있을 것이다.</p>
+<p>그래서 궁금했다. 신고가 거래는 정말 다른 거래보다 더 자주 취소될까. 국토교통부 실거래 자료에는 나중에 해제된 계약에 표시가 남는다. 2021년부터 서울·경기 거래를 하나씩 "그때 기준으로 신고가였나"와 "나중에 해제됐나"로 나눠 봤다.</p>
+<p>결론부터 쓰면 이렇다. <strong>해제 표시의 61%는 같은 날, 같은 평형, 같은 층의 거래가 다시 살아 있었다.</strong> 해제 후 재신고로 보이는 이 건들을 빼면 <strong>신고가 거래의 해제율은 1.91%, 나머지 거래는 1.93%였다.</strong> 평균으로는 차이가 없었다. 차이가 난 건 두 경우였다. 직전 최고가보다 20% 넘게 뛴 거래, 그리고 시장이 꺾인 뒤 드물게 나온 신고가였다.</p>
+<h2>어떻게 비교했나</h2>
+<ul>
+<li>2021년 1월 1일~2026년 6월 30일 계약된 서울·경기 아파트 거래를 봤다. 직거래는 뺐다. 해제 신고는 사유가 생긴 뒤에 들어오므로 최근 6개월은 넣지 않았다.</li>
+<li>같은 단지, 같은 평형(전용면적 ±2㎡) 안에서 <strong>그 거래보다 앞선 날짜에 계약되고 해제되지 않은 거래</strong>가 3건 이상 있는 거래만 판정했다. 모두 <strong>89만 2,364건</strong>(서울 25만 4,157건, 경기 63만 8,207건)이다.</li>
+<li>그 앞선 거래들의 최고가보다 비싸면 "신고가"로 셌다. 11만 5,951건(13.0%)이 여기에 들었다.</li>
+<li>해제된 거래와 같은 계약일·같은 평형·같은 층에 해제되지 않은 거래가 있으면 "재신고 추정"으로 따로 뺐다. 분석은 <a href="https://github.com/Jayhwan-lim/apt-price-map/blob/main/collector/blog_cancel_high.py">collector/blog_cancel_high.py</a>로 다시 돌려 볼 수 있다.</li>
+</ul>
+<h2>해제 표시 10건 중 6건은 다시 살아 있었다</h2>
+<p>89만 건 중 해제 표시가 붙은 건 4만 4,545건(5.0%)이었다. 그런데 이 중 2만 7,350건(61.4%)은 같은 날 같은 층에 해제되지 않은 거래가 하나 더 있었다. 따로 확인해 보니 이런 짝은 대부분 금액까지 똑같았다. 계약을 깬 게 아니라 신고 내용을 고치려고 해제하고 다시 신고한 것으로 보인다.</p>
+<p>이 비중은 해마다 올라갔다. 서울에서 재신고로 보이는 해제는 2021년 상반기 54%였는데 2025년 상반기에는 81%였다. 국토교통부도 2025년 9월 같은 숫자를 내놨다. 2025년 상반기 서울 아파트 해제 4,240건 중 3,902건(92%)이 같은 사람이 같은 집을 같은 값에 다시 신고한 건이었고, 재신고가 없는 338건(8%)을 따로 조사한다고 했다. 기준이 달라 내 숫자와 딱 맞지는 않지만 방향은 같다.</p>
+<p>그러니 "해제 건수가 몇 배 늘었다"는 숫자만 보면 착시가 생긴다. 아래부터는 재신고로 보이는 건을 뺀 <strong>진짜 해제</strong>만 센다. 남은 해제는 1만 7,195건, 전체의 1.93%였다.</p>
+<h2>평균으로는 신고가나 아니나 똑같았다</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>지역</th>
+<th style="text-align: right;">신고가 거래</th>
+<th style="text-align: right;">해제</th>
+<th style="text-align: right;">해제율</th>
+<th style="text-align: right;">나머지 거래</th>
+<th style="text-align: right;">해제율</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>서울</td>
+<td style="text-align: right;">51,243</td>
+<td style="text-align: right;">696</td>
+<td style="text-align: right;">1.36%</td>
+<td style="text-align: right;">202,914</td>
+<td style="text-align: right;">1.36%</td>
+</tr>
+<tr>
+<td>경기</td>
+<td style="text-align: right;">64,708</td>
+<td style="text-align: right;">1,523</td>
+<td style="text-align: right;">2.35%</td>
+<td style="text-align: right;">573,499</td>
+<td style="text-align: right;">2.13%</td>
+</tr>
+<tr>
+<td>합계</td>
+<td style="text-align: right;">115,951</td>
+<td style="text-align: right;">2,219</td>
+<td style="text-align: right;">1.91%</td>
+<td style="text-align: right;">776,413</td>
+<td style="text-align: right;">1.93%</td>
+</tr>
+</tbody>
+</table></div>
+<p>서울은 소수점 둘째 자리까지 같았다. 경기만 신고가 쪽이 0.2%p 높았다. 신고가라서 유독 잘 깨진다는 증거는 전체 평균에서는 보이지 않았다.</p>
+<p>가격대로 나눠도 비슷했다. 거래 금액 5억 미만은 신고가 2.64%·나머지 2.39%, 10~20억은 1.32%·1.44%, 20억 이상은 1.49%·1.67%였다. 오히려 해제율은 집값이 낮을수록 높았다.</p>
+<h2>직전 최고가보다 많이 뛸수록 더 깨졌다</h2>
+<p>신고가를 직전 최고가보다 얼마나 높았는지로 나눠 봤다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>직전 최고가 대비</th>
+<th style="text-align: right;">거래</th>
+<th style="text-align: right;">해제율</th>
+<th style="text-align: right;">서울 거래</th>
+<th style="text-align: right;">서울 해제율</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>신고가 아님</td>
+<td style="text-align: right;">776,413</td>
+<td style="text-align: right;">1.93%</td>
+<td style="text-align: right;">202,914</td>
+<td style="text-align: right;">1.36%</td>
+</tr>
+<tr>
+<td>0~3% 높게</td>
+<td style="text-align: right;">43,284</td>
+<td style="text-align: right;">1.66%</td>
+<td style="text-align: right;">17,946</td>
+<td style="text-align: right;">1.04%</td>
+</tr>
+<tr>
+<td>3~10% 높게</td>
+<td style="text-align: right;">44,250</td>
+<td style="text-align: right;">1.92%</td>
+<td style="text-align: right;">18,525</td>
+<td style="text-align: right;">1.31%</td>
+</tr>
+<tr>
+<td>10~20% 높게</td>
+<td style="text-align: right;">16,518</td>
+<td style="text-align: right;">2.22%</td>
+<td style="text-align: right;">7,548</td>
+<td style="text-align: right;">1.62%</td>
+</tr>
+<tr>
+<td>20% 넘게</td>
+<td style="text-align: right;">11,899</td>
+<td style="text-align: right;">2.40%</td>
+<td style="text-align: right;">7,224</td>
+<td style="text-align: right;">2.02%</td>
+</tr>
+</tbody>
+</table></div>
+<p>직전 최고가를 살짝 넘긴 거래는 오히려 평균보다 덜 해제됐다. 20% 넘게 뛴 거래는 서울에서 2.02%로, 신고가가 아닌 거래(1.36%)의 1.5배였다. 한 번에 크게 뛴 숫자일수록 한 번 더 확인해 볼 이유가 있다는 뜻이다. 다만 100건 중 98건은 그대로 유지됐다.</p>
+<h2>신고가가 흔할 때와 드물 때가 달랐다</h2>
+<p>시기로 나누면 그림이 또 달라졌다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>서울 반기</th>
+<th style="text-align: right;">신고가 거래</th>
+<th style="text-align: right;">해제율</th>
+<th style="text-align: right;">나머지 거래</th>
+<th style="text-align: right;">해제율</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2021 상</td>
+<td style="text-align: right;">12,003</td>
+<td style="text-align: right;">1.22%</td>
+<td style="text-align: right;">13,407</td>
+<td style="text-align: right;">1.66%</td>
+</tr>
+<tr>
+<td>2021 하</td>
+<td style="text-align: right;">8,080</td>
+<td style="text-align: right;">1.77%</td>
+<td style="text-align: right;">7,722</td>
+<td style="text-align: right;">1.70%</td>
+</tr>
+<tr>
+<td>2022 상</td>
+<td style="text-align: right;">2,233</td>
+<td style="text-align: right;">3.31%</td>
+<td style="text-align: right;">4,483</td>
+<td style="text-align: right;">3.44%</td>
+</tr>
+<tr>
+<td>2022 하</td>
+<td style="text-align: right;">468</td>
+<td style="text-align: right;">4.91%</td>
+<td style="text-align: right;">2,830</td>
+<td style="text-align: right;">3.32%</td>
+</tr>
+<tr>
+<td>2023 상</td>
+<td style="text-align: right;">817</td>
+<td style="text-align: right;">2.82%</td>
+<td style="text-align: right;">15,277</td>
+<td style="text-align: right;">1.51%</td>
+</tr>
+<tr>
+<td>2023 하</td>
+<td style="text-align: right;">1,222</td>
+<td style="text-align: right;">2.21%</td>
+<td style="text-align: right;">14,849</td>
+<td style="text-align: right;">1.78%</td>
+</tr>
+<tr>
+<td>2024 상</td>
+<td style="text-align: right;">1,593</td>
+<td style="text-align: right;">1.76%</td>
+<td style="text-align: right;">24,626</td>
+<td style="text-align: right;">1.21%</td>
+</tr>
+<tr>
+<td>2024 하</td>
+<td style="text-align: right;">2,888</td>
+<td style="text-align: right;">1.45%</td>
+<td style="text-align: right;">24,896</td>
+<td style="text-align: right;">1.23%</td>
+</tr>
+<tr>
+<td>2025 상</td>
+<td style="text-align: right;">6,546</td>
+<td style="text-align: right;">1.47%</td>
+<td style="text-align: right;">38,366</td>
+<td style="text-align: right;">1.58%</td>
+</tr>
+<tr>
+<td>2025 하</td>
+<td style="text-align: right;">7,066</td>
+<td style="text-align: right;">0.74%</td>
+<td style="text-align: right;">26,356</td>
+<td style="text-align: right;">1.00%</td>
+</tr>
+<tr>
+<td>2026 상</td>
+<td style="text-align: right;">8,327</td>
+<td style="text-align: right;">0.50%</td>
+<td style="text-align: right;">30,102</td>
+<td style="text-align: right;">0.62%</td>
+</tr>
+</tbody>
+</table></div>
+<p>2021년 서울은 거래 둘 중 하나(48.7%)가 신고가였다. 이때 신고가의 해제율(1.44%)은 나머지(1.67%)보다 낮았다. 신고가가 특별한 거래가 아니었던 시기다.</p>
+<p>반대로 2022년 하반기부터 2024년까지는 신고가가 서울 거래의 7.8%, 경기는 2.2%밖에 안 됐다. 이 시기 신고가의 해제율은 서울 2.05%·경기 3.22%로, 나머지 거래의 1.4배·1.6배였다. 시장이 꺾인 뒤 혼자 튀어 오른 신고가는 더 자주 깨졌다.</p>
+<p>2025년 하반기와 2026년 상반기 해제율이 낮은 건 아직 해제 신고가 다 들어오지 않아서일 가능성이 크다. 이 두 줄은 나중에 올라갈 수 있다.</p>
+<h2>취소된 신고가, 그 값은 헛숫자였나</h2>
+<p>"해제된 신고가는 허수"라는 말도 확인해 봤다. 2025년 11월까지 계약된 신고가 중 이후 1년 안에 같은 평형 거래가 한 건이라도 있었던 것만 골라, 그 1년 안에 같은 값 이상의 거래가 실제로 나왔는지 봤다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>구분</th>
+<th style="text-align: right;">건수</th>
+<th style="text-align: right;">1년 안에 그 값 이상 거래</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>해제된 신고가</td>
+<td style="text-align: right;">1,941</td>
+<td style="text-align: right;">85.9%</td>
+</tr>
+<tr>
+<td>유지된 신고가</td>
+<td style="text-align: right;">78,936</td>
+<td style="text-align: right;">82.6%</td>
+</tr>
+<tr>
+<td>해제된 신고가 중 20% 넘게 뛴 것</td>
+<td style="text-align: right;">219</td>
+<td style="text-align: right;">81.3%</td>
+</tr>
+<tr>
+<td>유지된 신고가 중 20% 넘게 뛴 것</td>
+<td style="text-align: right;">4,694</td>
+<td style="text-align: right;">69.6%</td>
+</tr>
+</tbody>
+</table></div>
+<p>해제된 신고가의 86%는 1년 안에 그 값 이상의 거래가 실제로 나왔다. 유지된 신고가와 비슷하거나 조금 높았다. 해제된 값 대부분은 시장이 곧 따라간 값이었다는 얘기다. 다만 해제된 계약이 날짜를 바꿔 다시 신고된 경우도 이 안에 섞였을 수 있어서, 이 비율은 조금 높게 나왔을 수 있다.</p>
+<h2>감안할 것</h2>
+<ol>
+<li><strong>해제 사유는 데이터에 없다.</strong> 잔금 문제, 대출, 변심, 신고 실수 정정 등 사정은 다양하다. 해제됐다고 허위 거래라는 뜻이 아니고, 어떤 거래가 위법인지는 조사 기관이 사례별로 판단한다.</li>
+<li><strong>"재신고 추정"은 이 글의 기준이다.</strong> 같은 날·같은 평형·같은 층으로만 짝을 지었다. 날짜를 바꿔 다시 신고한 건은 진짜 해제로 남고, 우연히 같은 날 같은 층에 다른 집이 팔린 경우는 재신고로 빠졌을 수 있다. 정부의 92%와 내 61~81%가 다른 이유 중 하나다.</li>
+<li><strong>신고가는 단지 안 같은 평형 기준이다.</strong> 층·향·동 차이는 반영하지 않았다. 저층 위주 단지에서 고층 한 건이 나오면 신고가로 잡힐 수 있다.</li>
+<li><strong>최근 거래는 해제가 덜 들어왔다.</strong> 해제는 사유가 생긴 날부터 30일 안에 신고하게 되어 있지만, 해제 자체가 계약 몇 달 뒤에 생기기도 한다. 2025년 하반기 이후 숫자는 바뀔 수 있다.</li>
+<li><strong>허위 신고는 처벌 대상이다.</strong> 국토교통부는 2025년 9월 서울 해제 거래 중 의심 정황이 있는 425건을 기획조사한다고 밝혔고, 부당한 이익을 얻으려는 허위 신고에는 3년 이하 징역 또는 3천만 원 이하 벌금 조항이 있다고 설명했다. 조사 결과와 이후 제도 변화는 따로 확인해야 한다.</li>
+</ol>
+<p>결국 신고가라는 이유만으로 의심할 필요는 없었다. 평균은 똑같았다. 대신 직전 최고가보다 한 번에 20% 넘게 뛴 숫자, 그리고 모두가 주춤할 때 혼자 튀어 오른 숫자는 해제 여부를 한 번 더 보는 게 좋겠다. 그땐 얼마? 지도에서는 단지 상세의 실거래 목록에서 해제 표시를 확인할 수 있다.</p>
+<p><em>공개된 실거래 자료를 정리한 글이며 투자 권유가 아니다. 개별 거래의 적법성은 관계 기관의 판단에 따른다.</em></p>]]></content:encoded></item>
     <item><title>역세권 프리미엄 노선별로 보니, 3호선 12%·9호선 2%</title><link>https://geuttaeneolma.com/blog/2026-12-line-premium/</link><guid>https://geuttaeneolma.com/blog/2026-12-line-premium/</guid><pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate><description>서울 아파트 2,036곳을 지하철 노선별로 나눠 실거래가를 봤다. 노선별 시세는 두 배 가까이 갈렸지만, 같은 동네에서 역이 붙여 주는 값은 노선마다 2~12%였고 비싼 노선이 더 붙지도 않았다.</description><content:encoded><![CDATA[<p><a href="https://geuttaeneolma.com/blog/2026-11-station-premium/">역세권 프리미엄 글</a>을 쓰고 나서 가장 많이 남은 질문은 "그럼 노선은?"이었다. 같은 역 5분이라도 2호선이나 9호선 역과 경전철 역은 값이 다를 것 같다. 나도 그 글 끝에 "따로 볼 만한 주제"라고 적어 뒀다.</p>
 <p>그래서 서울 아파트를 가장 가까운 역의 노선으로 나눠 두 가지를 봤다. 하나는 노선별 역세권 아파트가 <strong>얼마에 거래되나</strong>, 다른 하나는 같은 동네 안에서 그 노선 역이 <strong>얼마를 더 붙여 주나</strong>다.</p>
 <p>결과부터 적는다. 노선별 시세는 크게 갈렸다. 3호선 역 10분 이내 단지의 전용 3.3㎡당 중앙값은 6,770만 원, 1호선은 3,503만 원으로 두 배 가까웠다. 그런데 <strong>같은 동에서 역 10분 이내가 10분 밖보다 비싼 정도는 3호선 +12.5%, 9호선 +1.9%였다.</strong> 서울 전체로는 +11.2%였다. 비싼 노선이 프리미엄도 큰 건 아니었다.</p>
