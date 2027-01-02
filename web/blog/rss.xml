@@ -5,6 +5,331 @@
     <link>https://geuttaeneolma.com/blog/</link>
     <description>그땐 얼마?의 서울·경기 아파트 실거래가 데이터로 단지를 들여다보는 글</description>
     <language>ko</language>
+    <item><title>아파트 값 2배까지 몇 년? 2006년 서울은 13년 걸렸다</title><link>https://geuttaeneolma.com/blog/2027-01-double/</link><guid>https://geuttaeneolma.com/blog/2027-01-double/</guid><pubDate>Sat, 02 Jan 2027 00:00:00 +0900</pubDate><description>서울·경기 아파트 7,315곳의 20년 실거래로 값이 두 배 되는 데 걸린 해를 셌다. 2006년에 산 서울 아파트는 13년, 2013년에 산 아파트는 7년이 걸렸다. 경기는 2008년 이후 산 곳 절반이 아직 두 배가 안 됐다.</description><content:encoded><![CDATA[<p>"집값은 10년이면 두 배"라는 말을 자주 듣는다. 나도 막연히 그렇게 알고 있었다. 그런데 언제 샀느냐에 따라 얘기가 완전히 달라질 것 같았다. 2006년 꼭지에 산 사람과 2013년 바닥에 산 사람이 같은 10년을 보냈을 리 없다.</p>
+<p>그래서 그땐 얼마? 실거래 295만 건으로 직접 셌다. 단지·평형마다 "이 해에 샀다면, 몇 년 뒤에 두 배가 됐나"를 구한 것이다.</p>
+<p>결론부터 쓰면, <strong>2006년에 산 서울 아파트는 두 배가 되기까지 13년(중앙값)이 걸렸다. 10년 안에 두 배가 된 곳은 3%뿐이었다.</strong> 반대로 <strong>2012~2013년에 산 서울 아파트는 7~8년 만에 두 배가 됐고, 열에 여덟은 10년 안에 넘었다.</strong> 경기는 더 극단적이었다. 2008년 이후에 산 경기 아파트는 어느 해를 골라도 절반 넘게 아직 두 배가 안 됐다.</p>
+<h2>어떻게 셌나</h2>
+<ul>
+<li>대상은 그땐 얼마? 지도에 있는 서울·경기 100세대 이상 아파트의 <strong>전용 50~100㎡ 평형</strong>이다. 2006년 1월~2026년 12월 계약분(2027년 1월 2일까지 신고된 것)에서 직거래·해제 건을 뺐다. 서울 2,772곳, 경기 4,543곳, 거래 295만 건이다.</li>
+<li>단지·평형마다 <strong>해마다 거래가 5건 이상인 해만</strong> 연간 중앙값을 냈다. 기준 해의 중앙값보다 두 배 이상인 중앙값이 처음 나온 해까지를 "두 배 걸린 해"로 셌다.</li>
+<li>아직 두 배가 안 된 곳도 빼지 않았다. "지금까지 몇 년째 안 됐다"로 남겨 두고, 그걸 감안해 절반이 두 배를 넘긴 시점을 "걸린 해(중앙값)"로 적었다. 절반이 아직 안 넘었으면 "아직"이다.</li>
+<li>같은 단지가 이름만 달리 두 번 잡힌 경우(같은 구·동·세대수·용적률)는 하나로 합쳤다. 가격은 물가를 빼지 않은 명목 가격이다.</li>
+</ul>
+<h2>서울: 산 해가 10년의 결과를 갈랐다</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>산 해</th>
+<th style="text-align: right;">단지·평형</th>
+<th style="text-align: right;">5년 안에 2배</th>
+<th style="text-align: right;">10년 안에 2배</th>
+<th style="text-align: right;">지금까지 2배</th>
+<th style="text-align: right;">걸린 해(중앙값)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2006</td>
+<td style="text-align: right;">2,878</td>
+<td style="text-align: right;">1%</td>
+<td style="text-align: right;"><strong>3%</strong></td>
+<td style="text-align: right;">88%</td>
+<td style="text-align: right;"><strong>13년</strong></td>
+</tr>
+<tr>
+<td>2008</td>
+<td style="text-align: right;">1,811</td>
+<td style="text-align: right;">0%</td>
+<td style="text-align: right;">3%</td>
+<td style="text-align: right;">85%</td>
+<td style="text-align: right;">13년</td>
+</tr>
+<tr>
+<td>2010</td>
+<td style="text-align: right;">1,695</td>
+<td style="text-align: right;">0%</td>
+<td style="text-align: right;">45%</td>
+<td style="text-align: right;">90%</td>
+<td style="text-align: right;">11년</td>
+</tr>
+<tr>
+<td>2012</td>
+<td style="text-align: right;">1,593</td>
+<td style="text-align: right;">0%</td>
+<td style="text-align: right;"><strong>84%</strong></td>
+<td style="text-align: right;">94%</td>
+<td style="text-align: right;">8년</td>
+</tr>
+<tr>
+<td>2013</td>
+<td style="text-align: right;">2,499</td>
+<td style="text-align: right;">4%</td>
+<td style="text-align: right;">76%</td>
+<td style="text-align: right;">91%</td>
+<td style="text-align: right;"><strong>7년</strong></td>
+</tr>
+<tr>
+<td>2014</td>
+<td style="text-align: right;">2,928</td>
+<td style="text-align: right;">11%</td>
+<td style="text-align: right;">73%</td>
+<td style="text-align: right;">86%</td>
+<td style="text-align: right;">7년</td>
+</tr>
+<tr>
+<td>2016</td>
+<td style="text-align: right;">3,240</td>
+<td style="text-align: right;"><strong>43%</strong></td>
+<td style="text-align: right;">72%</td>
+<td style="text-align: right;">72%</td>
+<td style="text-align: right;">7년</td>
+</tr>
+<tr>
+<td>2017</td>
+<td style="text-align: right;">3,077</td>
+<td style="text-align: right;">25%</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">60%</td>
+<td style="text-align: right;">8년</td>
+</tr>
+<tr>
+<td>2018</td>
+<td style="text-align: right;">2,786</td>
+<td style="text-align: right;">2%</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">31%</td>
+<td style="text-align: right;">아직</td>
+</tr>
+<tr>
+<td>2019</td>
+<td style="text-align: right;">2,581</td>
+<td style="text-align: right;">0%</td>
+<td style="text-align: right;">-</td>
+<td style="text-align: right;">10%</td>
+<td style="text-align: right;">아직</td>
+</tr>
+</tbody>
+</table></div>
+<p>"10년 안에 2배"는 10년이 지난 해만 적었다. 2006년과 2012년은 고작 6년 차이인데, 10년 안에 두 배가 된 비율이 3%와 84%로 갈렸다.</p>
+<p>이유는 표 하나로 보인다. 서울에서 두 배를 찍은 해를 세어 보면 <strong>2019~2021년에 몰려 있다.</strong> 2006~2016년에 산 단지·평형 가운데 두 배가 된 것의 72%가 이 3년 안에 선을 넘었다. 결국 "몇 년 걸렸나"는 산 해부터 2019~2021년까지의 거리였다. 2006년에 산 사람은 2008~2013년 하락·정체기를 다 견디고 나서야 그 상승장에 닿았고, 2013년에 산 사람은 바닥에서 곧장 올라탔다.</p>
+<p>2016년이 재미있다. 5년 안에 두 배가 된 비율이 43%로 가장 높다. 2021년 고점에 닿기까지 딱 5년이었던 셈이다. 그때 못 넘은 곳은 2022년 하락을 맞았고, 나머지 29%p는 2023~2026년에 천천히 채워졌다. 올해로 딱 10년이라 10년 안 비율과 지금까지 비율이 72%로 같다.</p>
+<p>2018년 이후에 산 아파트는 아직 절반이 두 배가 안 됐다. 2021년에 산 곳 가운데 두 배가 된 단지·평형은 사실상 없었다(0%).</p>
+<h2>경기: 2008년 이후는 절반이 아직</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>산 해</th>
+<th style="text-align: right;">단지·평형</th>
+<th style="text-align: right;">10년 안에 2배</th>
+<th style="text-align: right;">지금까지 2배</th>
+<th style="text-align: right;">걸린 해(중앙값)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2006</td>
+<td style="text-align: right;">3,948</td>
+<td style="text-align: right;">11%</td>
+<td style="text-align: right;">74%</td>
+<td style="text-align: right;">15년</td>
+</tr>
+<tr>
+<td>2007</td>
+<td style="text-align: right;">2,986</td>
+<td style="text-align: right;">2%</td>
+<td style="text-align: right;">50%</td>
+<td style="text-align: right;">17년</td>
+</tr>
+<tr>
+<td>2008</td>
+<td style="text-align: right;">3,155</td>
+<td style="text-align: right;">1%</td>
+<td style="text-align: right;">35%</td>
+<td style="text-align: right;">아직</td>
+</tr>
+<tr>
+<td>2010</td>
+<td style="text-align: right;">3,395</td>
+<td style="text-align: right;">7%</td>
+<td style="text-align: right;">43%</td>
+<td style="text-align: right;">아직</td>
+</tr>
+<tr>
+<td>2012</td>
+<td style="text-align: right;">3,602</td>
+<td style="text-align: right;">39%</td>
+<td style="text-align: right;">44%</td>
+<td style="text-align: right;">아직</td>
+</tr>
+<tr>
+<td>2013</td>
+<td style="text-align: right;">4,278</td>
+<td style="text-align: right;">39%</td>
+<td style="text-align: right;">45%</td>
+<td style="text-align: right;">아직</td>
+</tr>
+<tr>
+<td>2014</td>
+<td style="text-align: right;">4,625</td>
+<td style="text-align: right;">31%</td>
+<td style="text-align: right;">36%</td>
+<td style="text-align: right;">아직</td>
+</tr>
+<tr>
+<td>2016</td>
+<td style="text-align: right;">4,778</td>
+<td style="text-align: right;">20%</td>
+<td style="text-align: right;">20%</td>
+<td style="text-align: right;">아직</td>
+</tr>
+</tbody>
+</table></div>
+<p>경기는 서울보다 훨씬 느렸다. 2006년에 산 경기 아파트는 절반이 두 배가 되기까지 15년, 2007년은 17년이 걸렸다. 2008년 이후로는 어느 해를 골라도 지금까지 두 배가 된 곳이 절반이 안 된다. 바닥이었던 2013년에 샀어도 45%다.</p>
+<p>지금 값을 그때 값으로 나눠 보면 차이가 더 분명하다. 2013년에 산 단지·평형의 지금 값은 서울이 그때의 2.88배(중앙값), 경기가 1.79배였다.</p>
+<h2>어디냐에 따라: 성동 92%, 은평 49%, 평택 3%</h2>
+<p>2013~2016년에 산 경우만 모아 지역별로 나눴다. 이 네 해는 모두 10년이 지났거나 거의 지나서, "10년 안에 2배"를 비교하기 좋다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>서울 구</th>
+<th style="text-align: right;">10년 안에 2배</th>
+<th>경기 시</th>
+<th style="text-align: right;">10년 안에 2배</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>성동구</td>
+<td style="text-align: right;"><strong>92%</strong></td>
+<td>하남시</td>
+<td style="text-align: right;"><strong>82%</strong></td>
+</tr>
+<tr>
+<td>중구</td>
+<td style="text-align: right;">92%</td>
+<td>성남시</td>
+<td style="text-align: right;">82%</td>
+</tr>
+<tr>
+<td>용산구</td>
+<td style="text-align: right;">85%</td>
+<td>구리시</td>
+<td style="text-align: right;">73%</td>
+</tr>
+<tr>
+<td>광진구</td>
+<td style="text-align: right;">84%</td>
+<td>광명시</td>
+<td style="text-align: right;">63%</td>
+</tr>
+<tr>
+<td>동작구</td>
+<td style="text-align: right;">83%</td>
+<td>과천시</td>
+<td style="text-align: right;">59%</td>
+</tr>
+<tr>
+<td>…</td>
+<td style="text-align: right;"></td>
+<td>…</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td>관악구</td>
+<td style="text-align: right;">54%</td>
+<td>의정부시</td>
+<td style="text-align: right;">12%</td>
+</tr>
+<tr>
+<td>금천구</td>
+<td style="text-align: right;">49%</td>
+<td>파주시</td>
+<td style="text-align: right;">5%</td>
+</tr>
+<tr>
+<td>은평구</td>
+<td style="text-align: right;"><strong>49%</strong></td>
+<td>평택시</td>
+<td style="text-align: right;"><strong>3%</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>서울은 25개 구 가운데 가장 낮은 은평·금천도 절반 가까이(49%)는 10년 안에 두 배가 됐다. 경기는 성남·하남이 서울 상위권과 비슷했고, 평택·이천·안성처럼 한 곳도(또는 거의) 두 배가 안 된 시도 있었다. 같은 "수도권 아파트"라는 말로 묶기 어려운 차이다.</p>
+<p>산 값으로도 나눠 봤다. 2014~2016년에 산 서울 아파트 중 <strong>3억 미만이던 곳은 66%, 5억~7억이던 곳은 82%가 10년 안에 두 배가 됐다.</strong> "싼 데가 더 잘 오른다"는 말과 반대였다. 적어도 이 시기 서울에서는 비쌌던 곳이 더 자주 두 배를 넘었다.</p>
+<h2>큰 단지 몇 곳을 따라가 보면</h2>
+<p>서울에서 세대수가 가장 많은 단지들 가운데 84㎡ 거래가 2006년·2013년·2026년에 모두 5건 이상인 곳을 봤다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>단지</th>
+<th>2006년 값 → 2배 된 해</th>
+<th>2013년 값 → 2배 된 해</th>
+<th style="text-align: right;">2026년</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11710%7C%EB%B0%A9%EC%9D%B4%EB%8F%99%7C89%2311710-5714">올림픽선수기자촌1단지</a> (송파)</td>
+<td>8.80억 → 2021 (15년)</td>
+<td>6.65억 → 2018 (5년)</td>
+<td style="text-align: right;">27.5억</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11680%7C%EB%8C%80%EC%B9%98%EB%8F%99%7C316">은마</a> (강남)</td>
+<td>12.30억 → 2021 (15년)</td>
+<td>8.77억 → 2019 (6년)</td>
+<td style="text-align: right;">35.5억</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11680%7C%EB%8F%84%EA%B3%A1%EB%8F%99%7C527">도곡렉슬</a> (강남)</td>
+<td>13.70억 → 2021 (15년)</td>
+<td>10.74억 → 2019 (6년)</td>
+<td style="text-align: right;">36.0억</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11200%7C%ED%96%89%EB%8B%B9%EB%8F%99%7C347">대림e-편한세상</a> (성동 행당)</td>
+<td>4.15억 → 2019 (13년)</td>
+<td>4.76억 → 2020 (7년)</td>
+<td style="text-align: right;">17.6억</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11620%7C%EB%B4%89%EC%B2%9C%EB%8F%99%7C1712%2311620-4">관악드림(동아)</a> (관악)</td>
+<td>3.10억 → 2019 (13년)</td>
+<td>3.81억 → 2020 (7년)</td>
+<td style="text-align: right;">12.2억</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11350%7C%EC%9B%94%EA%B3%84%EB%8F%99%7C18">한진한화그랑빌</a> (노원)</td>
+<td>2.75억 → 2019 (13년)</td>
+<td>3.64억 → 2020 (7년)</td>
+<td style="text-align: right;">11.0억</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11305%7C%EB%AF%B8%EC%95%84%EB%8F%99%7C1353">SK북한산시티</a> (강북)</td>
+<td>2.67억 → 2020 (14년)</td>
+<td>3.20억 → 2021 (8년)</td>
+<td style="text-align: right;">7.5억</td>
+</tr>
+<tr>
+<td><a href="https://geuttaeneolma.com/#k=11545%7C%EC%8B%9C%ED%9D%A5%EB%8F%99%7C1013">관악산벽산타운5</a> (금천)</td>
+<td>2.60억 → 2021 (15년)</td>
+<td>3.00억 → 2021 (8년)</td>
+<td style="text-align: right;">5.7억</td>
+</tr>
+</tbody>
+</table></div>
+<p>가격은 그해 84㎡ 거래 중앙값이다. 여기서 눈에 띈 게 하나 있다. 강남·송파 단지는 2006년보다 2013년이 오히려 <strong>22~29% 쌌다.</strong> 그래서 2006년에 산 사람은 15년, 2013년에 산 사람은 5~6년이 걸렸다. 반면 행당·봉천·월계·미아·시흥 단지는 2006년보다 2013년이 15~32% 더 비쌌다. 2006년 값이 낮았고 그 뒤 강남만큼 빠지지 않았다는 뜻이다. 그래서 같은 2006년 매수라도 행당·봉천·월계 단지는 강남·송파보다 2년 먼저 두 배가 됐다.</p>
+<h2>감안할 것</h2>
+<ol>
+<li><strong>명목 가격이다.</strong> 물가를 빼지 않았다. 20년 동안 돈 가치도 떨어졌으니, 실질로 두 배가 되는 데는 이보다 더 걸렸다.</li>
+<li><strong>연간 중앙값 기준이다.</strong> 해마다 5건 이상 거래된 평형만 셌고, 그해 거래가 적으면 그 해는 건너뛰었다. 한 해 중앙값이 두 배를 넘었다는 뜻이지, 그해 모든 거래가 두 배였다는 뜻은 아니다.</li>
+<li><strong>세금·이자·수리비는 안 넣었다.</strong> 두 배가 됐다고 손에 두 배가 남는 건 아니다. 대출 이자와 보유세, 취득세를 빼면 실제 수익은 훨씬 작다. 반대로 그동안 살았던 가치(또는 전세금)도 빠져 있다.</li>
+<li><strong>살아남은 단지만 남는다.</strong> 재건축으로 헐린 단지는 중간에 거래가 끊겨 "아직"으로 남거나 빠진다. 가장 많이 오른 재건축 단지 일부가 통계에서 사라졌을 수 있다.</li>
+<li><strong>과거가 미래를 말해 주지 않는다.</strong> 2019~2021년 같은 급등기가 또 온다는 보장은 없다. 이 표는 "두 배 걸린 해"가 산 해와 그 뒤 시장에 얼마나 크게 좌우됐는지를 보여 줄 뿐이다.</li>
+</ol>
+<p>숫자를 다 세고 나니 "10년이면 두 배"는 반만 맞는 말이었다. 서울에서 2010년대 초중반에 산 경우에는 대체로 맞았다. 2006~2009년에 산 서울, 2008년 이후에 산 경기 아파트에는 맞지 않았다. 몇 년 걸리느냐는 어디를 샀느냐만큼, 언제 샀느냐에 달려 있었다.</p>
+<p>단지 이름을 누르면 <a href="https://geuttaeneolma.com/">그땐 얼마? 지도</a>에서 평형별 20년 실거래 추이를 바로 볼 수 있다. 내가 산 해에 점을 찍고 두 배 선을 그어 보면 이 표가 훨씬 실감 난다.</p>
+<p><em>공개된 실거래 자료를 정리한 글이며 투자 권유가 아니다. 과거 가격 흐름이 앞으로의 수익을 보장하지 않는다.</em></p>]]></content:encoded></item>
     <item><title>역세권 프리미엄 노선별로 보니, 3호선 12%·9호선 2%</title><link>https://geuttaeneolma.com/blog/2026-12-line-premium/</link><guid>https://geuttaeneolma.com/blog/2026-12-line-premium/</guid><pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate><description>서울 아파트 2,036곳을 지하철 노선별로 나눠 실거래가를 봤다. 노선별 시세는 두 배 가까이 갈렸지만, 같은 동네에서 역이 붙여 주는 값은 노선마다 2~12%였고 비싼 노선이 더 붙지도 않았다.</description><content:encoded><![CDATA[<p><a href="https://geuttaeneolma.com/blog/2026-11-station-premium/">역세권 프리미엄 글</a>을 쓰고 나서 가장 많이 남은 질문은 "그럼 노선은?"이었다. 같은 역 5분이라도 2호선이나 9호선 역과 경전철 역은 값이 다를 것 같다. 나도 그 글 끝에 "따로 볼 만한 주제"라고 적어 뒀다.</p>
 <p>그래서 서울 아파트를 가장 가까운 역의 노선으로 나눠 두 가지를 봤다. 하나는 노선별 역세권 아파트가 <strong>얼마에 거래되나</strong>, 다른 하나는 같은 동네 안에서 그 노선 역이 <strong>얼마를 더 붙여 주나</strong>다.</p>
 <p>결과부터 적는다. 노선별 시세는 크게 갈렸다. 3호선 역 10분 이내 단지의 전용 3.3㎡당 중앙값은 6,770만 원, 1호선은 3,503만 원으로 두 배 가까웠다. 그런데 <strong>같은 동에서 역 10분 이내가 10분 밖보다 비싼 정도는 3호선 +12.5%, 9호선 +1.9%였다.</strong> 서울 전체로는 +11.2%였다. 비싼 노선이 프리미엄도 큰 건 아니었다.</p>
