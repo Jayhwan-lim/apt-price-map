@@ -1,10 +1,10 @@
 {
-  "started": "2027-01-01T09:24:42+09:00",
+  "started": "2027-01-02T09:39:39+09:00",
   "written": 222,
-  "rows": 24823,
+  "rows": 24821,
   "failures": [],
   "result": "complete",
   "calls": 222,
   "remaining": 0,
-  "finished": "2027-01-01T09:25:33+09:00"
+  "finished": "2027-01-02T09:40:28+09:00"
 }
